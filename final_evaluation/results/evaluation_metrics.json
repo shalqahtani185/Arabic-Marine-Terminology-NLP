@@ -1,0 +1,29 @@
+{
+  "evaluation": "multiword term-type exact normalized match (2-4 words)",
+  "top_k": 100,
+  "document_level_split": true,
+  "reviewer_count": 1,
+  "systems": {
+    "TFIDF_baseline": {
+      "selected": 10,
+      "gold_types": 26,
+      "tp": 3,
+      "fp": 7,
+      "fn": 23,
+      "precision": 0.3,
+      "recall": 0.11538,
+      "f1": 0.16667
+    },
+    "CAMeL_POS_CValue": {
+      "selected": 100,
+      "gold_types": 26,
+      "tp": 1,
+      "fp": 99,
+      "fn": 25,
+      "precision": 0.01,
+      "recall": 0.03846,
+      "f1": 0.01587
+    }
+  },
+  "warning": "Single-reviewer reference is candidate-seeded, incomplete reference risk; scores are narrow exploratory measurements, not independent generalization."
+}

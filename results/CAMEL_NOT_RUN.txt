@@ -1,0 +1,1 @@
+CAMeL pretrained CALIMA MSA model unavailable. Install camel-tools and model data; see README. No POS results were produced. Original error: [Errno 2] No such file or directory: '/home/codespace/.camel_tools/data/morphology_db/calima-msa-r13/morphology.db'

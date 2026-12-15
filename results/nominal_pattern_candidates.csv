@@ -1,0 +1,1812 @@
+﻿candidate_term,pos_pattern,lemma_pattern,keep_nominal_pattern,source_unit_id,analysis_status
+المادة الاولي,noun+adj,مادَّة أَوَّل,True,BOAT_RENTAL-P0043,real_CAMeL_MLE_disambiguation
+الاولي التعريفات,adj+noun,أَوَّل تَعْرِيف,True,BOAT_RENTAL-P0043,real_CAMeL_MLE_disambiguation
+المادة الاولي التعريفات,noun+adj+noun,مادَّة أَوَّل تَعْرِيف,True,BOAT_RENTAL-P0043,real_CAMeL_MLE_disambiguation
+بالعبارات والالفاظ,noun+noun,عِبارَة لَفْظ,True,BOAT_RENTAL-P0044,real_CAMeL_MLE_disambiguation
+والالفاظ الاتية,noun+noun,لَفْظ آتِي,True,BOAT_RENTAL-P0044,real_CAMeL_MLE_disambiguation
+المتطلبات والاشتراطات,noun+noun,مُتَطَلَّبات ٱِشْتِراط,True,BOAT_RENTAL-P0044,real_CAMeL_MLE_disambiguation
+والاشتراطات المعاني,noun+noun,ٱِشْتِراط مَعْنَى,True,BOAT_RENTAL-P0044,real_CAMeL_MLE_disambiguation
+المعاني المبينة,noun+noun,مَعْنَى مُبَيِّن,True,BOAT_RENTAL-P0044,real_CAMeL_MLE_disambiguation
+المبينة امام,noun+noun,مُبَيِّن أَمام,True,BOAT_RENTAL-P0044,real_CAMeL_MLE_disambiguation
+امام كل,noun+noun,أَمام كُلّ,True,BOAT_RENTAL-P0044,real_CAMeL_MLE_disambiguation
+سياق النص,noun+noun,سِياق نَصّ,True,BOAT_RENTAL-P0044,real_CAMeL_MLE_disambiguation
+النص غير,noun+noun,نَصّ غَيْر,True,BOAT_RENTAL-P0044,real_CAMeL_MLE_disambiguation
+بالعبارات والالفاظ الاتية,noun+noun+noun,عِبارَة لَفْظ آتِي,True,BOAT_RENTAL-P0044,real_CAMeL_MLE_disambiguation
+المتطلبات والاشتراطات المعاني,noun+noun+noun,مُتَطَلَّبات ٱِشْتِراط مَعْنَى,True,BOAT_RENTAL-P0044,real_CAMeL_MLE_disambiguation
+والاشتراطات المعاني المبينة,noun+noun+noun,ٱِشْتِراط مَعْنَى مُبَيِّن,True,BOAT_RENTAL-P0044,real_CAMeL_MLE_disambiguation
+المعاني المبينة امام,noun+noun+noun,مَعْنَى مُبَيِّن أَمام,True,BOAT_RENTAL-P0044,real_CAMeL_MLE_disambiguation
+المبينة امام كل,noun+noun+noun,مُبَيِّن أَمام كُلّ,True,BOAT_RENTAL-P0044,real_CAMeL_MLE_disambiguation
+سياق النص غير,noun+noun+noun,سِياق نَصّ غَيْر,True,BOAT_RENTAL-P0044,real_CAMeL_MLE_disambiguation
+المتطلبات والاشتراطات المعاني المبينة,noun+noun+noun+noun,مُتَطَلَّبات ٱِشْتِراط مَعْنَى مُبَيِّن,True,BOAT_RENTAL-P0044,real_CAMeL_MLE_disambiguation
+والاشتراطات المعاني المبينة امام,noun+noun+noun+noun,ٱِشْتِراط مَعْنَى مُبَيِّن أَمام,True,BOAT_RENTAL-P0044,real_CAMeL_MLE_disambiguation
+المعاني المبينة امام كل,noun+noun+noun+noun,مَعْنَى مُبَيِّن أَمام كُلّ,True,BOAT_RENTAL-P0044,real_CAMeL_MLE_disambiguation
+المادة الثانية,noun+adj,مادَّة ثانِي,True,BOAT_RENTAL-P0048,real_CAMeL_MLE_disambiguation
+الثانية الغرض,adj+noun,ثانِي غَرَض,True,BOAT_RENTAL-P0048,real_CAMeL_MLE_disambiguation
+المادة الثانية الغرض,noun+adj+noun,مادَّة ثانِي غَرَض,True,BOAT_RENTAL-P0048,real_CAMeL_MLE_disambiguation
+تنظيم ممارسة,noun+noun,تَنْظِيم مُمارَسَة,True,BOAT_RENTAL-P0049,real_CAMeL_MLE_disambiguation
+ممارسة نشاط,noun+noun,مُمارَسَة نَشاط,True,BOAT_RENTAL-P0049,real_CAMeL_MLE_disambiguation
+نشاط تاجير,noun+noun,نَشاط تَأْجِير,True,BOAT_RENTAL-P0049,real_CAMeL_MLE_disambiguation
+تاجير قوارب,noun+noun,تَأْجِير قارِب,True,BOAT_RENTAL-P0049,real_CAMeL_MLE_disambiguation
+قوارب النزهة,noun+noun,قارِب نُزْهَة,True,BOAT_RENTAL-P0049,real_CAMeL_MLE_disambiguation
+النطاق الجغرافي,noun+adj,نِطاق جُغْرافِيّ,True,BOAT_RENTAL-P0049,real_CAMeL_MLE_disambiguation
+الجغرافي والخدمات,adj+noun,جُغْرافِيّ خِدْمَة,True,BOAT_RENTAL-P0049,real_CAMeL_MLE_disambiguation
+والخدمات والانشطة,noun+noun,خِدْمَة نَشاط,True,BOAT_RENTAL-P0049,real_CAMeL_MLE_disambiguation
+والانشطة المرتبطة,noun+adj,نَشاط مُرْتَبِط,True,BOAT_RENTAL-P0049,real_CAMeL_MLE_disambiguation
+تنظيم ممارسة نشاط,noun+noun+noun,تَنْظِيم مُمارَسَة نَشاط,True,BOAT_RENTAL-P0049,real_CAMeL_MLE_disambiguation
+ممارسة نشاط تاجير,noun+noun+noun,مُمارَسَة نَشاط تَأْجِير,True,BOAT_RENTAL-P0049,real_CAMeL_MLE_disambiguation
+نشاط تاجير قوارب,noun+noun+noun,نَشاط تَأْجِير قارِب,True,BOAT_RENTAL-P0049,real_CAMeL_MLE_disambiguation
+تاجير قوارب النزهة,noun+noun+noun,تَأْجِير قارِب نُزْهَة,True,BOAT_RENTAL-P0049,real_CAMeL_MLE_disambiguation
+النطاق الجغرافي والخدمات,noun+adj+noun,نِطاق جُغْرافِيّ خِدْمَة,True,BOAT_RENTAL-P0049,real_CAMeL_MLE_disambiguation
+الجغرافي والخدمات والانشطة,adj+noun+noun,جُغْرافِيّ خِدْمَة نَشاط,True,BOAT_RENTAL-P0049,real_CAMeL_MLE_disambiguation
+والخدمات والانشطة المرتبطة,noun+noun+adj,خِدْمَة نَشاط مُرْتَبِط,True,BOAT_RENTAL-P0049,real_CAMeL_MLE_disambiguation
+تنظيم ممارسة نشاط تاجير,noun+noun+noun+noun,تَنْظِيم مُمارَسَة نَشاط تَأْجِير,True,BOAT_RENTAL-P0049,real_CAMeL_MLE_disambiguation
+ممارسة نشاط تاجير قوارب,noun+noun+noun+noun,مُمارَسَة نَشاط تَأْجِير قارِب,True,BOAT_RENTAL-P0049,real_CAMeL_MLE_disambiguation
+نشاط تاجير قوارب النزهة,noun+noun+noun+noun,نَشاط تَأْجِير قارِب نُزْهَة,True,BOAT_RENTAL-P0049,real_CAMeL_MLE_disambiguation
+النطاق الجغرافي والخدمات والانشطة,noun+adj+noun+noun,نِطاق جُغْرافِيّ خِدْمَة نَشاط,True,BOAT_RENTAL-P0049,real_CAMeL_MLE_disambiguation
+الجغرافي والخدمات والانشطة المرتبطة,adj+noun+noun+adj,جُغْرافِيّ خِدْمَة نَشاط مُرْتَبِط,True,BOAT_RENTAL-P0049,real_CAMeL_MLE_disambiguation
+المادة الثالثة,noun+adj,مادَّة ثالِث,True,BOAT_RENTAL-P0051,real_CAMeL_MLE_disambiguation
+الثالثة نطاق,adj+noun,ثالِث نِطاق,True,BOAT_RENTAL-P0051,real_CAMeL_MLE_disambiguation
+نطاق التطبيق,noun+noun,نِطاق تَطْبِيق,True,BOAT_RENTAL-P0051,real_CAMeL_MLE_disambiguation
+المادة الثالثة نطاق,noun+adj+noun,مادَّة ثالِث نِطاق,True,BOAT_RENTAL-P0051,real_CAMeL_MLE_disambiguation
+الثالثة نطاق التطبيق,adj+noun+noun,ثالِث نِطاق تَطْبِيق,True,BOAT_RENTAL-P0051,real_CAMeL_MLE_disambiguation
+المادة الثالثة نطاق التطبيق,noun+adj+noun+noun,مادَّة ثالِث نِطاق تَطْبِيق,True,BOAT_RENTAL-P0051,real_CAMeL_MLE_disambiguation
+مشغلي الانشطة,noun+noun,مَشْغَل نَشاط,True,BOAT_RENTAL-P0052,real_CAMeL_MLE_disambiguation
+الانشطة البحرية,noun+noun,نَشاط بَحْرِيَّة,True,BOAT_RENTAL-P0052,real_CAMeL_MLE_disambiguation
+البحرية السياحية,noun+adj,بَحْرِيَّة سِياحِيّ,True,BOAT_RENTAL-P0052,real_CAMeL_MLE_disambiguation
+السياحية وعلي,adj+noun_prop,سِياحِيّ عَلِيّ,True,BOAT_RENTAL-P0052,real_CAMeL_MLE_disambiguation
+وعلي قوارب,noun_prop+noun,عَلِيّ قارِب,True,BOAT_RENTAL-P0052,real_CAMeL_MLE_disambiguation
+النزهة المستخدمة,noun+adj,نُزْهَة مُسْتَخْدَم,True,BOAT_RENTAL-P0052,real_CAMeL_MLE_disambiguation
+النشاط للاغراض,noun+noun,نَشاط غَرَض,True,BOAT_RENTAL-P0052,real_CAMeL_MLE_disambiguation
+للاغراض السياحية,noun+adj,غَرَض سِياحِيّ,True,BOAT_RENTAL-P0052,real_CAMeL_MLE_disambiguation
+خدمات الغوص,noun+noun,خِدْمَة غَوْص,True,BOAT_RENTAL-P0052,real_CAMeL_MLE_disambiguation
+الغوص بانواعه,noun+noun,غَوْص نَوْع,True,BOAT_RENTAL-P0052,real_CAMeL_MLE_disambiguation
+مشغلي الانشطة البحرية,noun+noun+noun,مَشْغَل نَشاط بَحْرِيَّة,True,BOAT_RENTAL-P0052,real_CAMeL_MLE_disambiguation
+الانشطة البحرية السياحية,noun+noun+adj,نَشاط بَحْرِيَّة سِياحِيّ,True,BOAT_RENTAL-P0052,real_CAMeL_MLE_disambiguation
+البحرية السياحية وعلي,noun+adj+noun_prop,بَحْرِيَّة سِياحِيّ عَلِيّ,True,BOAT_RENTAL-P0052,real_CAMeL_MLE_disambiguation
+السياحية وعلي قوارب,adj+noun_prop+noun,سِياحِيّ عَلِيّ قارِب,True,BOAT_RENTAL-P0052,real_CAMeL_MLE_disambiguation
+وعلي قوارب النزهة,noun_prop+noun+noun,عَلِيّ قارِب نُزْهَة,True,BOAT_RENTAL-P0052,real_CAMeL_MLE_disambiguation
+قوارب النزهة المستخدمة,noun+noun+adj,قارِب نُزْهَة مُسْتَخْدَم,True,BOAT_RENTAL-P0052,real_CAMeL_MLE_disambiguation
+النشاط للاغراض السياحية,noun+noun+adj,نَشاط غَرَض سِياحِيّ,True,BOAT_RENTAL-P0052,real_CAMeL_MLE_disambiguation
+خدمات الغوص بانواعه,noun+noun+noun,خِدْمَة غَوْص نَوْع,True,BOAT_RENTAL-P0052,real_CAMeL_MLE_disambiguation
+مشغلي الانشطة البحرية السياحية,noun+noun+noun+adj,مَشْغَل نَشاط بَحْرِيَّة سِياحِيّ,True,BOAT_RENTAL-P0052,real_CAMeL_MLE_disambiguation
+الانشطة البحرية السياحية وعلي,noun+noun+adj+noun_prop,نَشاط بَحْرِيَّة سِياحِيّ عَلِيّ,True,BOAT_RENTAL-P0052,real_CAMeL_MLE_disambiguation
+البحرية السياحية وعلي قوارب,noun+adj+noun_prop+noun,بَحْرِيَّة سِياحِيّ عَلِيّ قارِب,True,BOAT_RENTAL-P0052,real_CAMeL_MLE_disambiguation
+السياحية وعلي قوارب النزهة,adj+noun_prop+noun+noun,سِياحِيّ عَلِيّ قارِب نُزْهَة,True,BOAT_RENTAL-P0052,real_CAMeL_MLE_disambiguation
+وعلي قوارب النزهة المستخدمة,noun_prop+noun+noun+adj,عَلِيّ قارِب نُزْهَة مُسْتَخْدَم,True,BOAT_RENTAL-P0052,real_CAMeL_MLE_disambiguation
+المادة الرابعة,noun+adj,مادَّة رابِع,True,BOAT_RENTAL-P0054,real_CAMeL_MLE_disambiguation
+الرابعة احكام,adj+noun,رابِع حُكْم,True,BOAT_RENTAL-P0054,real_CAMeL_MLE_disambiguation
+احكام عامة,noun+adj,حُكْم عامّ,True,BOAT_RENTAL-P0054,real_CAMeL_MLE_disambiguation
+المادة الرابعة احكام,noun+adj+noun,مادَّة رابِع حُكْم,True,BOAT_RENTAL-P0054,real_CAMeL_MLE_disambiguation
+الرابعة احكام عامة,adj+noun+adj,رابِع حُكْم عامّ,True,BOAT_RENTAL-P0054,real_CAMeL_MLE_disambiguation
+المادة الرابعة احكام عامة,noun+adj+noun+adj,مادَّة رابِع حُكْم عامّ,True,BOAT_RENTAL-P0054,real_CAMeL_MLE_disambiguation
+مشغل انشطة,noun+noun,مَشْغَل نَشاط,True,BOAT_RENTAL-P0055,real_CAMeL_MLE_disambiguation
+انشطة بحرية,noun+noun,نَشاط حُرِّيَّة,True,BOAT_RENTAL-P0055,real_CAMeL_MLE_disambiguation
+بحرية سياحية,noun+adj,حُرِّيَّة سِياحِيّ,True,BOAT_RENTAL-P0055,real_CAMeL_MLE_disambiguation
+مشغل انشطة بحرية,noun+noun+noun,مَشْغَل نَشاط حُرِّيَّة,True,BOAT_RENTAL-P0055,real_CAMeL_MLE_disambiguation
+انشطة بحرية سياحية,noun+noun+adj,نَشاط حُرِّيَّة سِياحِيّ,True,BOAT_RENTAL-P0055,real_CAMeL_MLE_disambiguation
+بحرية سياحية مرخص,noun+adj+adj,حُرِّيَّة سِياحِيّ مُرَخَّص,True,BOAT_RENTAL-P0055,real_CAMeL_MLE_disambiguation
+مشغل انشطة بحرية سياحية,noun+noun+noun+adj,مَشْغَل نَشاط حُرِّيَّة سِياحِيّ,True,BOAT_RENTAL-P0055,real_CAMeL_MLE_disambiguation
+انشطة بحرية سياحية مرخص,noun+noun+adj+adj,نَشاط حُرِّيَّة سِياحِيّ مُرَخَّص,True,BOAT_RENTAL-P0055,real_CAMeL_MLE_disambiguation
+مالكي قوارب,noun+noun,مالِك قارِب,True,BOAT_RENTAL-P0056,real_CAMeL_MLE_disambiguation
+الافراد الراغبين,noun+noun,فَرْد راغِب,True,BOAT_RENTAL-P0056,real_CAMeL_MLE_disambiguation
+تاجيرها التعاقد,noun+noun,تَأْجِير تَعاقُد,True,BOAT_RENTAL-P0056,real_CAMeL_MLE_disambiguation
+الهيئة بموجب,noun+noun,هَيْئَة مُوجِب,True,BOAT_RENTAL-P0056,real_CAMeL_MLE_disambiguation
+بموجب عقد,noun+noun,مُوجِب عَقْد,True,BOAT_RENTAL-P0056,real_CAMeL_MLE_disambiguation
+عقد تشغيل,noun+noun,عَقْد تَشْغِيل,True,BOAT_RENTAL-P0056,real_CAMeL_MLE_disambiguation
+طبيعة العلاقة,noun+noun,طَبِيعَة عَلاقَة,True,BOAT_RENTAL-P0056,real_CAMeL_MLE_disambiguation
+العلاقة التعاقدية,noun+adj,عَلاقَة تَعاقُدِيّ,True,BOAT_RENTAL-P0056,real_CAMeL_MLE_disambiguation
+التعاقدية بين,adj+noun,تَعاقُدِيّ بَيِّن,True,BOAT_RENTAL-P0056,real_CAMeL_MLE_disambiguation
+بين الطرفين,noun+noun,بَيِّن طَرَف,True,BOAT_RENTAL-P0056,real_CAMeL_MLE_disambiguation
+مسؤولية المشغل,noun+noun,مَسْؤُولِيَّة مَشْغَل,True,BOAT_RENTAL-P0056,real_CAMeL_MLE_disambiguation
+ادارة القارب,noun+noun,إِدارَة قارِب,True,BOAT_RENTAL-P0056,real_CAMeL_MLE_disambiguation
+القارب وتشغيله,noun+noun,قارِب تَشْغِيل,True,BOAT_RENTAL-P0056,real_CAMeL_MLE_disambiguation
+وتشغيله ومزاولة,noun+noun,تَشْغِيل مُزاوَلَة,True,BOAT_RENTAL-P0056,real_CAMeL_MLE_disambiguation
+ومزاولة النشاط,noun+noun,مُزاوَلَة نَشاط,True,BOAT_RENTAL-P0056,real_CAMeL_MLE_disambiguation
+والاشتراطات دون,noun+noun,ٱِشْتِراط دُون,True,BOAT_RENTAL-P0056,real_CAMeL_MLE_disambiguation
+دون اخلال,noun+noun,دُون إِخْلال,True,BOAT_RENTAL-P0056,real_CAMeL_MLE_disambiguation
+التزامات نظامية,noun+adj,ٱِلْتِزام نِظامِيّ,True,BOAT_RENTAL-P0056,real_CAMeL_MLE_disambiguation
+مالك القارب,noun+noun,مالِك قارِب,True,BOAT_RENTAL-P0056,real_CAMeL_MLE_disambiguation
+الاطراف ذات,noun+noun,طَرَف ذات,True,BOAT_RENTAL-P0056,real_CAMeL_MLE_disambiguation
+ذات العلاقة,noun+noun,ذات عَلاقَة,True,BOAT_RENTAL-P0056,real_CAMeL_MLE_disambiguation
+مالكي قوارب النزهة,noun+noun+noun,مالِك قارِب نُزْهَة,True,BOAT_RENTAL-P0056,real_CAMeL_MLE_disambiguation
+الهيئة بموجب عقد,noun+noun+noun,هَيْئَة مُوجِب عَقْد,True,BOAT_RENTAL-P0056,real_CAMeL_MLE_disambiguation
+بموجب عقد تشغيل,noun+noun+noun,مُوجِب عَقْد تَشْغِيل,True,BOAT_RENTAL-P0056,real_CAMeL_MLE_disambiguation
+طبيعة العلاقة التعاقدية,noun+noun+adj,طَبِيعَة عَلاقَة تَعاقُدِيّ,True,BOAT_RENTAL-P0056,real_CAMeL_MLE_disambiguation
+العلاقة التعاقدية بين,noun+adj+noun,عَلاقَة تَعاقُدِيّ بَيِّن,True,BOAT_RENTAL-P0056,real_CAMeL_MLE_disambiguation
+التعاقدية بين الطرفين,adj+noun+noun,تَعاقُدِيّ بَيِّن طَرَف,True,BOAT_RENTAL-P0056,real_CAMeL_MLE_disambiguation
+ادارة القارب وتشغيله,noun+noun+noun,إِدارَة قارِب تَشْغِيل,True,BOAT_RENTAL-P0056,real_CAMeL_MLE_disambiguation
+القارب وتشغيله ومزاولة,noun+noun+noun,قارِب تَشْغِيل مُزاوَلَة,True,BOAT_RENTAL-P0056,real_CAMeL_MLE_disambiguation
+وتشغيله ومزاولة النشاط,noun+noun+noun,تَشْغِيل مُزاوَلَة نَشاط,True,BOAT_RENTAL-P0056,real_CAMeL_MLE_disambiguation
+المتطلبات والاشتراطات دون,noun+noun+noun,مُتَطَلَّبات ٱِشْتِراط دُون,True,BOAT_RENTAL-P0056,real_CAMeL_MLE_disambiguation
+والاشتراطات دون اخلال,noun+noun+noun,ٱِشْتِراط دُون إِخْلال,True,BOAT_RENTAL-P0056,real_CAMeL_MLE_disambiguation
+الاطراف ذات العلاقة,noun+noun+noun,طَرَف ذات عَلاقَة,True,BOAT_RENTAL-P0056,real_CAMeL_MLE_disambiguation
+الهيئة بموجب عقد تشغيل,noun+noun+noun+noun,هَيْئَة مُوجِب عَقْد تَشْغِيل,True,BOAT_RENTAL-P0056,real_CAMeL_MLE_disambiguation
+طبيعة العلاقة التعاقدية بين,noun+noun+adj+noun,طَبِيعَة عَلاقَة تَعاقُدِيّ بَيِّن,True,BOAT_RENTAL-P0056,real_CAMeL_MLE_disambiguation
+العلاقة التعاقدية بين الطرفين,noun+adj+noun+noun,عَلاقَة تَعاقُدِيّ بَيِّن طَرَف,True,BOAT_RENTAL-P0056,real_CAMeL_MLE_disambiguation
+ادارة القارب وتشغيله ومزاولة,noun+noun+noun+noun,إِدارَة قارِب تَشْغِيل مُزاوَلَة,True,BOAT_RENTAL-P0056,real_CAMeL_MLE_disambiguation
+القارب وتشغيله ومزاولة النشاط,noun+noun+noun+noun,قارِب تَشْغِيل مُزاوَلَة نَشاط,True,BOAT_RENTAL-P0056,real_CAMeL_MLE_disambiguation
+المتطلبات والاشتراطات دون اخلال,noun+noun+noun+noun,مُتَطَلَّبات ٱِشْتِراط دُون إِخْلال,True,BOAT_RENTAL-P0056,real_CAMeL_MLE_disambiguation
+العلاقة بين,noun+noun,عَلاقَة بَيِّن,True,BOAT_RENTAL-P0057,real_CAMeL_MLE_disambiguation
+بين مشغل,noun+noun,بَيِّن مَشْغَل,True,BOAT_RENTAL-P0057,real_CAMeL_MLE_disambiguation
+مشغل المرسي,noun+noun,مَشْغَل مَرْسَى,True,BOAT_RENTAL-P0057,real_CAMeL_MLE_disambiguation
+المرسي البحري,noun+adj,مَرْسَى بَحْرِيّ,True,BOAT_RENTAL-P0057,real_CAMeL_MLE_disambiguation
+السياحي ومشغل,adj+noun,سِياحِيّ مَشْغَل,True,BOAT_RENTAL-P0057,real_CAMeL_MLE_disambiguation
+ومشغل الانشطة,noun+noun,مَشْغَل نَشاط,True,BOAT_RENTAL-P0057,real_CAMeL_MLE_disambiguation
+اتفاقية تشغيل,noun+noun,ٱِتِّفاقِيَّة تَشْغِيل,True,BOAT_RENTAL-P0057,real_CAMeL_MLE_disambiguation
+العلاقة بين مشغل,noun+noun+noun,عَلاقَة بَيِّن مَشْغَل,True,BOAT_RENTAL-P0057,real_CAMeL_MLE_disambiguation
+بين مشغل المرسي,noun+noun+noun,بَيِّن مَشْغَل مَرْسَى,True,BOAT_RENTAL-P0057,real_CAMeL_MLE_disambiguation
+مشغل المرسي البحري,noun+noun+adj,مَشْغَل مَرْسَى بَحْرِيّ,True,BOAT_RENTAL-P0057,real_CAMeL_MLE_disambiguation
+المرسي البحري السياحي,noun+adj+adj,مَرْسَى بَحْرِيّ سِياحِيّ,True,BOAT_RENTAL-P0057,real_CAMeL_MLE_disambiguation
+البحري السياحي ومشغل,adj+adj+noun,بَحْرِيّ سِياحِيّ مَشْغَل,True,BOAT_RENTAL-P0057,real_CAMeL_MLE_disambiguation
+السياحي ومشغل الانشطة,adj+noun+noun,سِياحِيّ مَشْغَل نَشاط,True,BOAT_RENTAL-P0057,real_CAMeL_MLE_disambiguation
+ومشغل الانشطة البحرية,noun+noun+noun,مَشْغَل نَشاط بَحْرِيَّة,True,BOAT_RENTAL-P0057,real_CAMeL_MLE_disambiguation
+العلاقة بين مشغل المرسي,noun+noun+noun+noun,عَلاقَة بَيِّن مَشْغَل مَرْسَى,True,BOAT_RENTAL-P0057,real_CAMeL_MLE_disambiguation
+بين مشغل المرسي البحري,noun+noun+noun+adj,بَيِّن مَشْغَل مَرْسَى بَحْرِيّ,True,BOAT_RENTAL-P0057,real_CAMeL_MLE_disambiguation
+مشغل المرسي البحري السياحي,noun+noun+adj+adj,مَشْغَل مَرْسَى بَحْرِيّ سِياحِيّ,True,BOAT_RENTAL-P0057,real_CAMeL_MLE_disambiguation
+المرسي البحري السياحي ومشغل,noun+adj+adj+noun,مَرْسَى بَحْرِيّ سِياحِيّ مَشْغَل,True,BOAT_RENTAL-P0057,real_CAMeL_MLE_disambiguation
+البحري السياحي ومشغل الانشطة,adj+adj+noun+noun,بَحْرِيّ سِياحِيّ مَشْغَل نَشاط,True,BOAT_RENTAL-P0057,real_CAMeL_MLE_disambiguation
+السياحي ومشغل الانشطة البحرية,adj+noun+noun+noun,سِياحِيّ مَشْغَل نَشاط بَحْرِيَّة,True,BOAT_RENTAL-P0057,real_CAMeL_MLE_disambiguation
+ومشغل الانشطة البحرية السياحية,noun+noun+noun+adj,مَشْغَل نَشاط بَحْرِيَّة سِياحِيّ,True,BOAT_RENTAL-P0057,real_CAMeL_MLE_disambiguation
+المراسي البحرية,noun+noun,مَرْسَى بَحْرِيَّة,True,BOAT_RENTAL-P0058,real_CAMeL_MLE_disambiguation
+المراسي البحرية السياحية,noun+noun+adj,مَرْسَى بَحْرِيَّة سِياحِيّ,True,BOAT_RENTAL-P0058,real_CAMeL_MLE_disambiguation
+البحرية السياحية المرخصة,noun+adj+adj,بَحْرِيَّة سِياحِيّ مُرَخَّص,True,BOAT_RENTAL-P0058,real_CAMeL_MLE_disambiguation
+المراسي البحرية السياحية المرخصة,noun+noun+adj+adj,مَرْسَى بَحْرِيَّة سِياحِيّ مُرَخَّص,True,BOAT_RENTAL-P0058,real_CAMeL_MLE_disambiguation
+مشغل الانشطة,noun+noun,مَشْغَل نَشاط,True,BOAT_RENTAL-P0059,real_CAMeL_MLE_disambiguation
+البحرية بتنفيذ,noun+noun,بَحْرِيَّة تَنْفِيذ,True,BOAT_RENTAL-P0059,real_CAMeL_MLE_disambiguation
+بتنفيذ الرحلات,noun+noun,تَنْفِيذ رِحْلَة,True,BOAT_RENTAL-P0059,real_CAMeL_MLE_disambiguation
+الرحلات والانشطة,noun+noun,رِحْلَة نَشاط,True,BOAT_RENTAL-P0059,real_CAMeL_MLE_disambiguation
+المناطق البحرية,noun+noun,مِنْطَقَة بَحْرِيَّة,True,BOAT_RENTAL-P0059,real_CAMeL_MLE_disambiguation
+حدود الانشطة,noun+noun,حَدّ نَشاط,True,BOAT_RENTAL-P0059,real_CAMeL_MLE_disambiguation
+الانشطة المصرح,noun+adj,نَشاط مُصَرَّح,True,BOAT_RENTAL-P0059,real_CAMeL_MLE_disambiguation
+مشغل الانشطة البحرية,noun+noun+noun,مَشْغَل نَشاط بَحْرِيَّة,True,BOAT_RENTAL-P0059,real_CAMeL_MLE_disambiguation
+الانشطة البحرية بتنفيذ,noun+noun+noun,نَشاط بَحْرِيَّة تَنْفِيذ,True,BOAT_RENTAL-P0059,real_CAMeL_MLE_disambiguation
+البحرية بتنفيذ الرحلات,noun+noun+noun,بَحْرِيَّة تَنْفِيذ رِحْلَة,True,BOAT_RENTAL-P0059,real_CAMeL_MLE_disambiguation
+بتنفيذ الرحلات والانشطة,noun+noun+noun,تَنْفِيذ رِحْلَة نَشاط,True,BOAT_RENTAL-P0059,real_CAMeL_MLE_disambiguation
+حدود الانشطة المصرح,noun+noun+adj,حَدّ نَشاط مُصَرَّح,True,BOAT_RENTAL-P0059,real_CAMeL_MLE_disambiguation
+مشغل الانشطة البحرية بتنفيذ,noun+noun+noun+noun,مَشْغَل نَشاط بَحْرِيَّة تَنْفِيذ,True,BOAT_RENTAL-P0059,real_CAMeL_MLE_disambiguation
+الانشطة البحرية بتنفيذ الرحلات,noun+noun+noun+noun,نَشاط بَحْرِيَّة تَنْفِيذ رِحْلَة,True,BOAT_RENTAL-P0059,real_CAMeL_MLE_disambiguation
+البحرية بتنفيذ الرحلات والانشطة,noun+noun+noun+noun,بَحْرِيَّة تَنْفِيذ رِحْلَة نَشاط,True,BOAT_RENTAL-P0059,real_CAMeL_MLE_disambiguation
+البحرية بالحصول,noun+noun,بَحْرِيَّة حُصُول,True,BOAT_RENTAL-P0060,real_CAMeL_MLE_disambiguation
+تصريح ابحار,noun+noun,تَصْرِيح بَحْر,True,BOAT_RENTAL-P0060,real_CAMeL_MLE_disambiguation
+ابحار عبر,noun+noun,بَحْر عَبْر,True,BOAT_RENTAL-P0060,real_CAMeL_MLE_disambiguation
+عبر بوابة,noun+noun,عَبْر بَوّابَة,True,BOAT_RENTAL-P0060,real_CAMeL_MLE_disambiguation
+الانشطة البحرية بالحصول,noun+noun+noun,نَشاط بَحْرِيَّة حُصُول,True,BOAT_RENTAL-P0060,real_CAMeL_MLE_disambiguation
+تصريح ابحار عبر,noun+noun+noun,تَصْرِيح بَحْر عَبْر,True,BOAT_RENTAL-P0060,real_CAMeL_MLE_disambiguation
+ابحار عبر بوابة,noun+noun+noun,بَحْر عَبْر بَوّابَة,True,BOAT_RENTAL-P0060,real_CAMeL_MLE_disambiguation
+مشغل الانشطة البحرية بالحصول,noun+noun+noun+noun,مَشْغَل نَشاط بَحْرِيَّة حُصُول,True,BOAT_RENTAL-P0060,real_CAMeL_MLE_disambiguation
+تصريح ابحار عبر بوابة,noun+noun+noun+noun,تَصْرِيح بَحْر عَبْر بَوّابَة,True,BOAT_RENTAL-P0060,real_CAMeL_MLE_disambiguation
+البحرية بجميع,noun+noun,بَحْرِيَّة جَمِيع,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+بجميع الانظمة,noun+noun,جَمِيع نِظام,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+الانظمة واللوائح,noun+noun,نِظام لائِحَة,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+واللوائح والتعليمات,noun+noun,لائِحَة تَعْلِيم,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+والتعليمات والاشتراطات,noun+noun,تَعْلِيم ٱِشْتِراط,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+والاشتراطات الصادرة,noun+adj,ٱِشْتِراط صادِر,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+الهيئة والجهات,noun+noun,هَيْئَة جِهَة,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+والجهات ذات,noun+noun,جِهَة ذات,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+العلاقة كل,noun+noun,عَلاقَة كُلّ,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+كل بحسب,noun+noun,كُلّ حَسَب,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+بحسب اختصاصه,noun+noun,حَسَب ٱِخْتِصاص,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+نظام امن,noun+noun,نِظام أَمْن,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+امن الحدود,noun+noun,أَمْن حَدّ,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+الحدود ولائحته,noun+noun,حَدّ لائِحَة,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+ولائحته التنفيذية,noun+adj,لائِحَة تَنْفِيذِيّ,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+التنفيذية ولائحة,adj+noun,تَنْفِيذِيّ لائِحَة,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+ولائحة الامن,noun+noun,لائِحَة أَمْن,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+الامن والسلامة,noun+noun,أَمْن سَلامَة,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+والسلامة لمزاولي,noun+noun,سَلامَة مِزْوَلَة,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+لمزاولي الانشطة,noun+noun,مِزْوَلَة نَشاط,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+البحرية للمملكة,noun+noun,بَحْرِيَّة مَمْلَكَة,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+للمملكة الصادرة,noun+adj,مَمْلَكَة صادِر,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+وزارة الداخلية,noun+noun,وِزارَة داخِلِيّ,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+الداخلية والانظمة,noun+noun,داخِلِيّ نِظام,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+والانظمة واللوائح,noun+noun,نِظام لائِحَة,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+واللوائح ذات,noun+noun,لائِحَة ذات,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+العلاقة الصادرة,noun+adj,عَلاقَة صادِر,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+وزارة الرياضة,noun+noun,وِزارَة رِياضَة,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+الرياضة ووزارة,noun+noun,رِياضَة وِزارَة,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+ووزارة السياحة,noun+noun,وِزارَة سِياحَة,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+السياحة ووزارة,noun+noun,سِياحَة وِزارَة,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+ووزارة البيئة,noun+noun,وِزارَة بِيئَة,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+البيئة والمياه,noun+noun,بِيئَة ماء,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+والمياه والزراعة,noun+noun,ماء زِراعَة,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+والزراعة والهيئة,noun+noun,زِراعَة هَيْئَة,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+والهيئة العامة,noun+adj,هَيْئَة عامّ,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+العامة للنقل,adj+noun,عامّ نَقْل,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+للنقل وضوابط,noun+noun,نَقْل ضابِط,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+وضوابط الاتحاد,noun+noun,ضابِط ٱِتِّحاد,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+الاتحاد السعودي,noun+adj,ٱِتِّحاد سَعُودِيّ,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+السعودي للرياضات,adj+noun,سَعُودِيّ رِياضَة,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+للرياضات البحرية,noun+noun,رِياضَة بَحْرِيَّة,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+البحرية والغوص,noun+noun,بَحْرِيَّة غَوْص,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+الانشطة البحرية بجميع,noun+noun+noun,نَشاط بَحْرِيَّة جَمِيع,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+البحرية بجميع الانظمة,noun+noun+noun,بَحْرِيَّة جَمِيع نِظام,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+بجميع الانظمة واللوائح,noun+noun+noun,جَمِيع نِظام لائِحَة,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+الانظمة واللوائح والتعليمات,noun+noun+noun,نِظام لائِحَة تَعْلِيم,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+واللوائح والتعليمات والاشتراطات,noun+noun+noun,لائِحَة تَعْلِيم ٱِشْتِراط,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+والتعليمات والاشتراطات الصادرة,noun+noun+adj,تَعْلِيم ٱِشْتِراط صادِر,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+الهيئة والجهات ذات,noun+noun+noun,هَيْئَة جِهَة ذات,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+والجهات ذات العلاقة,noun+noun+noun,جِهَة ذات عَلاقَة,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+ذات العلاقة كل,noun+noun+noun,ذات عَلاقَة كُلّ,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+العلاقة كل بحسب,noun+noun+noun,عَلاقَة كُلّ حَسَب,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+كل بحسب اختصاصه,noun+noun+noun,كُلّ حَسَب ٱِخْتِصاص,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+نظام امن الحدود,noun+noun+noun,نِظام أَمْن حَدّ,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+امن الحدود ولائحته,noun+noun+noun,أَمْن حَدّ لائِحَة,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+الحدود ولائحته التنفيذية,noun+noun+adj,حَدّ لائِحَة تَنْفِيذِيّ,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+ولائحته التنفيذية ولائحة,noun+adj+noun,لائِحَة تَنْفِيذِيّ لائِحَة,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+التنفيذية ولائحة الامن,adj+noun+noun,تَنْفِيذِيّ لائِحَة أَمْن,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+ولائحة الامن والسلامة,noun+noun+noun,لائِحَة أَمْن سَلامَة,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+الامن والسلامة لمزاولي,noun+noun+noun,أَمْن سَلامَة مِزْوَلَة,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+والسلامة لمزاولي الانشطة,noun+noun+noun,سَلامَة مِزْوَلَة نَشاط,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+لمزاولي الانشطة البحرية,noun+noun+noun,مِزْوَلَة نَشاط بَحْرِيَّة,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+المناطق البحرية للمملكة,noun+noun+noun,مِنْطَقَة بَحْرِيَّة مَمْلَكَة,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+البحرية للمملكة الصادرة,noun+noun+adj,بَحْرِيَّة مَمْلَكَة صادِر,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+وزارة الداخلية والانظمة,noun+noun+noun,وِزارَة داخِلِيّ نِظام,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+الداخلية والانظمة واللوائح,noun+noun+noun,داخِلِيّ نِظام لائِحَة,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+والانظمة واللوائح ذات,noun+noun+noun,نِظام لائِحَة ذات,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+واللوائح ذات العلاقة,noun+noun+noun,لائِحَة ذات عَلاقَة,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+ذات العلاقة الصادرة,noun+noun+adj,ذات عَلاقَة صادِر,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+وزارة الرياضة ووزارة,noun+noun+noun,وِزارَة رِياضَة وِزارَة,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+الرياضة ووزارة السياحة,noun+noun+noun,رِياضَة وِزارَة سِياحَة,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+ووزارة السياحة ووزارة,noun+noun+noun,وِزارَة سِياحَة وِزارَة,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+السياحة ووزارة البيئة,noun+noun+noun,سِياحَة وِزارَة بِيئَة,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+ووزارة البيئة والمياه,noun+noun+noun,وِزارَة بِيئَة ماء,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+البيئة والمياه والزراعة,noun+noun+noun,بِيئَة ماء زِراعَة,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+والمياه والزراعة والهيئة,noun+noun+noun,ماء زِراعَة هَيْئَة,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+والزراعة والهيئة العامة,noun+noun+adj,زِراعَة هَيْئَة عامّ,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+والهيئة العامة للنقل,noun+adj+noun,هَيْئَة عامّ نَقْل,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+العامة للنقل وضوابط,adj+noun+noun,عامّ نَقْل ضابِط,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+للنقل وضوابط الاتحاد,noun+noun+noun,نَقْل ضابِط ٱِتِّحاد,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+وضوابط الاتحاد السعودي,noun+noun+adj,ضابِط ٱِتِّحاد سَعُودِيّ,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+الاتحاد السعودي للرياضات,noun+adj+noun,ٱِتِّحاد سَعُودِيّ رِياضَة,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+السعودي للرياضات البحرية,adj+noun+noun,سَعُودِيّ رِياضَة بَحْرِيَّة,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+للرياضات البحرية والغوص,noun+noun+noun,رِياضَة بَحْرِيَّة غَوْص,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+مشغل الانشطة البحرية بجميع,noun+noun+noun+noun,مَشْغَل نَشاط بَحْرِيَّة جَمِيع,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+الانشطة البحرية بجميع الانظمة,noun+noun+noun+noun,نَشاط بَحْرِيَّة جَمِيع نِظام,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+البحرية بجميع الانظمة واللوائح,noun+noun+noun+noun,بَحْرِيَّة جَمِيع نِظام لائِحَة,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+بجميع الانظمة واللوائح والتعليمات,noun+noun+noun+noun,جَمِيع نِظام لائِحَة تَعْلِيم,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+الانظمة واللوائح والتعليمات والاشتراطات,noun+noun+noun+noun,نِظام لائِحَة تَعْلِيم ٱِشْتِراط,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+واللوائح والتعليمات والاشتراطات الصادرة,noun+noun+noun+adj,لائِحَة تَعْلِيم ٱِشْتِراط صادِر,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+الهيئة والجهات ذات العلاقة,noun+noun+noun+noun,هَيْئَة جِهَة ذات عَلاقَة,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+والجهات ذات العلاقة كل,noun+noun+noun+noun,جِهَة ذات عَلاقَة كُلّ,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+ذات العلاقة كل بحسب,noun+noun+noun+noun,ذات عَلاقَة كُلّ حَسَب,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+العلاقة كل بحسب اختصاصه,noun+noun+noun+noun,عَلاقَة كُلّ حَسَب ٱِخْتِصاص,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+نظام امن الحدود ولائحته,noun+noun+noun+noun,نِظام أَمْن حَدّ لائِحَة,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+امن الحدود ولائحته التنفيذية,noun+noun+noun+adj,أَمْن حَدّ لائِحَة تَنْفِيذِيّ,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+الحدود ولائحته التنفيذية ولائحة,noun+noun+adj+noun,حَدّ لائِحَة تَنْفِيذِيّ لائِحَة,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+ولائحته التنفيذية ولائحة الامن,noun+adj+noun+noun,لائِحَة تَنْفِيذِيّ لائِحَة أَمْن,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+التنفيذية ولائحة الامن والسلامة,adj+noun+noun+noun,تَنْفِيذِيّ لائِحَة أَمْن سَلامَة,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+ولائحة الامن والسلامة لمزاولي,noun+noun+noun+noun,لائِحَة أَمْن سَلامَة مِزْوَلَة,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+الامن والسلامة لمزاولي الانشطة,noun+noun+noun+noun,أَمْن سَلامَة مِزْوَلَة نَشاط,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+والسلامة لمزاولي الانشطة البحرية,noun+noun+noun+noun,سَلامَة مِزْوَلَة نَشاط بَحْرِيَّة,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+المناطق البحرية للمملكة الصادرة,noun+noun+noun+adj,مِنْطَقَة بَحْرِيَّة مَمْلَكَة صادِر,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+وزارة الداخلية والانظمة واللوائح,noun+noun+noun+noun,وِزارَة داخِلِيّ نِظام لائِحَة,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+الداخلية والانظمة واللوائح ذات,noun+noun+noun+noun,داخِلِيّ نِظام لائِحَة ذات,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+والانظمة واللوائح ذات العلاقة,noun+noun+noun+noun,نِظام لائِحَة ذات عَلاقَة,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+واللوائح ذات العلاقة الصادرة,noun+noun+noun+adj,لائِحَة ذات عَلاقَة صادِر,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+وزارة الرياضة ووزارة السياحة,noun+noun+noun+noun,وِزارَة رِياضَة وِزارَة سِياحَة,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+الرياضة ووزارة السياحة ووزارة,noun+noun+noun+noun,رِياضَة وِزارَة سِياحَة وِزارَة,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+ووزارة السياحة ووزارة البيئة,noun+noun+noun+noun,وِزارَة سِياحَة وِزارَة بِيئَة,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+السياحة ووزارة البيئة والمياه,noun+noun+noun+noun,سِياحَة وِزارَة بِيئَة ماء,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+ووزارة البيئة والمياه والزراعة,noun+noun+noun+noun,وِزارَة بِيئَة ماء زِراعَة,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+البيئة والمياه والزراعة والهيئة,noun+noun+noun+noun,بِيئَة ماء زِراعَة هَيْئَة,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+والمياه والزراعة والهيئة العامة,noun+noun+noun+adj,ماء زِراعَة هَيْئَة عامّ,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+والزراعة والهيئة العامة للنقل,noun+noun+adj+noun,زِراعَة هَيْئَة عامّ نَقْل,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+والهيئة العامة للنقل وضوابط,noun+adj+noun+noun,هَيْئَة عامّ نَقْل ضابِط,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+العامة للنقل وضوابط الاتحاد,adj+noun+noun+noun,عامّ نَقْل ضابِط ٱِتِّحاد,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+للنقل وضوابط الاتحاد السعودي,noun+noun+noun+adj,نَقْل ضابِط ٱِتِّحاد سَعُودِيّ,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+وضوابط الاتحاد السعودي للرياضات,noun+noun+adj+noun,ضابِط ٱِتِّحاد سَعُودِيّ رِياضَة,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+الاتحاد السعودي للرياضات البحرية,noun+adj+noun+noun,ٱِتِّحاد سَعُودِيّ رِياضَة بَحْرِيَّة,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+السعودي للرياضات البحرية والغوص,adj+noun+noun+noun,سَعُودِيّ رِياضَة بَحْرِيَّة غَوْص,True,BOAT_RENTAL-P0061,real_CAMeL_MLE_disambiguation
+المادة الخامسة,noun+adj,مادَّة خامِس,True,BOAT_RENTAL-P0063,real_CAMeL_MLE_disambiguation
+الخامسة اشتراطات,adj+noun,خامِس ٱِشْتِراط,True,BOAT_RENTAL-P0063,real_CAMeL_MLE_disambiguation
+اشتراطات اصدار,noun+noun,ٱِشْتِراط إِصْدار,True,BOAT_RENTAL-P0063,real_CAMeL_MLE_disambiguation
+اصدار ترخيص,noun+noun,إِصْدار تَرْخِيص,True,BOAT_RENTAL-P0063,real_CAMeL_MLE_disambiguation
+ترخيص مشغل,noun+noun,تَرْخِيص مَشْغَل,True,BOAT_RENTAL-P0063,real_CAMeL_MLE_disambiguation
+البحرية لنشاط,noun+noun,بَحْرِيَّة نَشاط,True,BOAT_RENTAL-P0063,real_CAMeL_MLE_disambiguation
+لنشاط تاجير,noun+noun,نَشاط تَأْجِير,True,BOAT_RENTAL-P0063,real_CAMeL_MLE_disambiguation
+المادة الخامسة اشتراطات,noun+adj+noun,مادَّة خامِس ٱِشْتِراط,True,BOAT_RENTAL-P0063,real_CAMeL_MLE_disambiguation
+الخامسة اشتراطات اصدار,adj+noun+noun,خامِس ٱِشْتِراط إِصْدار,True,BOAT_RENTAL-P0063,real_CAMeL_MLE_disambiguation
+اشتراطات اصدار ترخيص,noun+noun+noun,ٱِشْتِراط إِصْدار تَرْخِيص,True,BOAT_RENTAL-P0063,real_CAMeL_MLE_disambiguation
+اصدار ترخيص مشغل,noun+noun+noun,إِصْدار تَرْخِيص مَشْغَل,True,BOAT_RENTAL-P0063,real_CAMeL_MLE_disambiguation
+ترخيص مشغل الانشطة,noun+noun+noun,تَرْخِيص مَشْغَل نَشاط,True,BOAT_RENTAL-P0063,real_CAMeL_MLE_disambiguation
+الانشطة البحرية لنشاط,noun+noun+noun,نَشاط بَحْرِيَّة نَشاط,True,BOAT_RENTAL-P0063,real_CAMeL_MLE_disambiguation
+البحرية لنشاط تاجير,noun+noun+noun,بَحْرِيَّة نَشاط تَأْجِير,True,BOAT_RENTAL-P0063,real_CAMeL_MLE_disambiguation
+لنشاط تاجير قوارب,noun+noun+noun,نَشاط تَأْجِير قارِب,True,BOAT_RENTAL-P0063,real_CAMeL_MLE_disambiguation
+المادة الخامسة اشتراطات اصدار,noun+adj+noun+noun,مادَّة خامِس ٱِشْتِراط إِصْدار,True,BOAT_RENTAL-P0063,real_CAMeL_MLE_disambiguation
+الخامسة اشتراطات اصدار ترخيص,adj+noun+noun+noun,خامِس ٱِشْتِراط إِصْدار تَرْخِيص,True,BOAT_RENTAL-P0063,real_CAMeL_MLE_disambiguation
+اشتراطات اصدار ترخيص مشغل,noun+noun+noun+noun,ٱِشْتِراط إِصْدار تَرْخِيص مَشْغَل,True,BOAT_RENTAL-P0063,real_CAMeL_MLE_disambiguation
+اصدار ترخيص مشغل الانشطة,noun+noun+noun+noun,إِصْدار تَرْخِيص مَشْغَل نَشاط,True,BOAT_RENTAL-P0063,real_CAMeL_MLE_disambiguation
+ترخيص مشغل الانشطة البحرية,noun+noun+noun+noun,تَرْخِيص مَشْغَل نَشاط بَحْرِيَّة,True,BOAT_RENTAL-P0063,real_CAMeL_MLE_disambiguation
+مشغل الانشطة البحرية لنشاط,noun+noun+noun+noun,مَشْغَل نَشاط بَحْرِيَّة نَشاط,True,BOAT_RENTAL-P0063,real_CAMeL_MLE_disambiguation
+الانشطة البحرية لنشاط تاجير,noun+noun+noun+noun,نَشاط بَحْرِيَّة نَشاط تَأْجِير,True,BOAT_RENTAL-P0063,real_CAMeL_MLE_disambiguation
+البحرية لنشاط تاجير قوارب,noun+noun+noun+noun,بَحْرِيَّة نَشاط تَأْجِير قارِب,True,BOAT_RENTAL-P0063,real_CAMeL_MLE_disambiguation
+لنشاط تاجير قوارب النزهة,noun+noun+noun+noun,نَشاط تَأْجِير قارِب نُزْهَة,True,BOAT_RENTAL-P0063,real_CAMeL_MLE_disambiguation
+نشاط مشغل,noun+noun,نَشاط مَشْغَل,True,BOAT_RENTAL-P0064,real_CAMeL_MLE_disambiguation
+السياحية لنشاط,adj+noun,سِياحِيّ نَشاط,True,BOAT_RENTAL-P0064,real_CAMeL_MLE_disambiguation
+النزهة دون,noun+noun,نُزْهَة دُون,True,BOAT_RENTAL-P0064,real_CAMeL_MLE_disambiguation
+دون الحصول,noun+noun,دُون حُصُول,True,BOAT_RENTAL-P0064,real_CAMeL_MLE_disambiguation
+بعد انتهائه,noun+noun,بُعْد ٱِنْتِهاء,True,BOAT_RENTAL-P0064,real_CAMeL_MLE_disambiguation
+فترة تعليقه,noun+noun,فَتْرَة تَعْلِيق,True,BOAT_RENTAL-P0064,real_CAMeL_MLE_disambiguation
+ممارسة نشاط مشغل,noun+noun+noun,مُمارَسَة نَشاط مَشْغَل,True,BOAT_RENTAL-P0064,real_CAMeL_MLE_disambiguation
+نشاط مشغل الانشطة,noun+noun+noun,نَشاط مَشْغَل نَشاط,True,BOAT_RENTAL-P0064,real_CAMeL_MLE_disambiguation
+البحرية السياحية لنشاط,noun+adj+noun,بَحْرِيَّة سِياحِيّ نَشاط,True,BOAT_RENTAL-P0064,real_CAMeL_MLE_disambiguation
+السياحية لنشاط تاجير,adj+noun+noun,سِياحِيّ نَشاط تَأْجِير,True,BOAT_RENTAL-P0064,real_CAMeL_MLE_disambiguation
+قوارب النزهة دون,noun+noun+noun,قارِب نُزْهَة دُون,True,BOAT_RENTAL-P0064,real_CAMeL_MLE_disambiguation
+النزهة دون الحصول,noun+noun+noun,نُزْهَة دُون حُصُول,True,BOAT_RENTAL-P0064,real_CAMeL_MLE_disambiguation
+ممارسة نشاط مشغل الانشطة,noun+noun+noun+noun,مُمارَسَة نَشاط مَشْغَل نَشاط,True,BOAT_RENTAL-P0064,real_CAMeL_MLE_disambiguation
+نشاط مشغل الانشطة البحرية,noun+noun+noun+noun,نَشاط مَشْغَل نَشاط بَحْرِيَّة,True,BOAT_RENTAL-P0064,real_CAMeL_MLE_disambiguation
+مشغل الانشطة البحرية السياحية,noun+noun+noun+adj,مَشْغَل نَشاط بَحْرِيَّة سِياحِيّ,True,BOAT_RENTAL-P0064,real_CAMeL_MLE_disambiguation
+الانشطة البحرية السياحية لنشاط,noun+noun+adj+noun,نَشاط بَحْرِيَّة سِياحِيّ نَشاط,True,BOAT_RENTAL-P0064,real_CAMeL_MLE_disambiguation
+البحرية السياحية لنشاط تاجير,noun+adj+noun+noun,بَحْرِيَّة سِياحِيّ نَشاط تَأْجِير,True,BOAT_RENTAL-P0064,real_CAMeL_MLE_disambiguation
+السياحية لنشاط تاجير قوارب,adj+noun+noun+noun,سِياحِيّ نَشاط تَأْجِير قارِب,True,BOAT_RENTAL-P0064,real_CAMeL_MLE_disambiguation
+تاجير قوارب النزهة دون,noun+noun+noun+noun,تَأْجِير قارِب نُزْهَة دُون,True,BOAT_RENTAL-P0064,real_CAMeL_MLE_disambiguation
+قوارب النزهة دون الحصول,noun+noun+noun+noun,قارِب نُزْهَة دُون حُصُول,True,BOAT_RENTAL-P0064,real_CAMeL_MLE_disambiguation
+لاصدار ترخيص,noun+noun,إِصْدار تَرْخِيص,True,BOAT_RENTAL-P0065,real_CAMeL_MLE_disambiguation
+الترخيص بطلب,noun+noun,تَرْخِيص طَلَب,True,BOAT_RENTAL-P0065,real_CAMeL_MLE_disambiguation
+الهيئة عبر,noun+noun,هَيْئَة عَبْر,True,BOAT_RENTAL-P0065,real_CAMeL_MLE_disambiguation
+عبر المنصة,noun+noun,عَبْر مِنَصَّة,True,BOAT_RENTAL-P0065,real_CAMeL_MLE_disambiguation
+المنصة الالكترونية,noun+adj,مِنَصَّة إِلِكْترُونِيّ,True,BOAT_RENTAL-P0065,real_CAMeL_MLE_disambiguation
+استيفاء المتطلبات,noun+noun,ٱِسْتِيفاء مُتَطَلَّبات,True,BOAT_RENTAL-P0065,real_CAMeL_MLE_disambiguation
+المتطلبات الاتية,noun+noun,مُتَطَلَّبات آتِي,True,BOAT_RENTAL-P0065,real_CAMeL_MLE_disambiguation
+لاصدار ترخيص مشغل,noun+noun+noun,إِصْدار تَرْخِيص مَشْغَل,True,BOAT_RENTAL-P0065,real_CAMeL_MLE_disambiguation
+الهيئة عبر المنصة,noun+noun+noun,هَيْئَة عَبْر مِنَصَّة,True,BOAT_RENTAL-P0065,real_CAMeL_MLE_disambiguation
+عبر المنصة الالكترونية,noun+noun+adj,عَبْر مِنَصَّة إِلِكْترُونِيّ,True,BOAT_RENTAL-P0065,real_CAMeL_MLE_disambiguation
+استيفاء المتطلبات الاتية,noun+noun+noun,ٱِسْتِيفاء مُتَطَلَّبات آتِي,True,BOAT_RENTAL-P0065,real_CAMeL_MLE_disambiguation
+لاصدار ترخيص مشغل الانشطة,noun+noun+noun+noun,إِصْدار تَرْخِيص مَشْغَل نَشاط,True,BOAT_RENTAL-P0065,real_CAMeL_MLE_disambiguation
+الهيئة عبر المنصة الالكترونية,noun+noun+noun+adj,هَيْئَة عَبْر مِنَصَّة إِلِكْترُونِيّ,True,BOAT_RENTAL-P0065,real_CAMeL_MLE_disambiguation
+قيد المتقدم,noun+adj,قَيْد مُتَقَدِّم,True,BOAT_RENTAL-P0067,real_CAMeL_MLE_disambiguation
+السجل التجاري,noun+adj,سِجِلّ تِجارِيّ,True,BOAT_RENTAL-P0067,real_CAMeL_MLE_disambiguation
+للمنشاة رقما,noun+noun,مُنْشَأَة رَقْم,True,BOAT_RENTAL-P0067,real_CAMeL_MLE_disambiguation
+رقما وطنيا,noun+adj,رَقْم وَطَنِيّ,True,BOAT_RENTAL-P0067,real_CAMeL_MLE_disambiguation
+انشطتها الاقتصادية,noun+adj,نَشاط ٱِقْتِصادِيّ,True,BOAT_RENTAL-P0067,real_CAMeL_MLE_disambiguation
+نشاط تشغيل,noun+noun,نَشاط تَشْغِيل,True,BOAT_RENTAL-P0067,real_CAMeL_MLE_disambiguation
+تشغيل الانشطة,noun+noun,تَشْغِيل نَشاط,True,BOAT_RENTAL-P0067,real_CAMeL_MLE_disambiguation
+للمنشاة رقما وطنيا,noun+noun+adj,مُنْشَأَة رَقْم وَطَنِيّ,True,BOAT_RENTAL-P0067,real_CAMeL_MLE_disambiguation
+رقما وطنيا موحدا,noun+adj+adj,رَقْم وَطَنِيّ مُوَحَّد,True,BOAT_RENTAL-P0067,real_CAMeL_MLE_disambiguation
+نشاط تشغيل الانشطة,noun+noun+noun,نَشاط تَشْغِيل نَشاط,True,BOAT_RENTAL-P0067,real_CAMeL_MLE_disambiguation
+تشغيل الانشطة البحرية,noun+noun+noun,تَشْغِيل نَشاط بَحْرِيَّة,True,BOAT_RENTAL-P0067,real_CAMeL_MLE_disambiguation
+للمنشاة رقما وطنيا موحدا,noun+noun+adj+adj,مُنْشَأَة رَقْم وَطَنِيّ مُوَحَّد,True,BOAT_RENTAL-P0067,real_CAMeL_MLE_disambiguation
+نشاط تشغيل الانشطة البحرية,noun+noun+noun+noun,نَشاط تَشْغِيل نَشاط بَحْرِيَّة,True,BOAT_RENTAL-P0067,real_CAMeL_MLE_disambiguation
+تشغيل الانشطة البحرية السياحية,noun+noun+noun+adj,تَشْغِيل نَشاط بَحْرِيَّة سِياحِيّ,True,BOAT_RENTAL-P0067,real_CAMeL_MLE_disambiguation
+وثيقة تامين,noun+noun,وَثِيقَة تَأْمِين,True,BOAT_RENTAL-P0068,real_CAMeL_MLE_disambiguation
+تامين سارية,noun+noun,تَأْمِين سارِي,True,BOAT_RENTAL-P0068,real_CAMeL_MLE_disambiguation
+سارية المفعول,noun+noun,سارِي مَفْعُول,True,BOAT_RENTAL-P0068,real_CAMeL_MLE_disambiguation
+المفعول ضد,noun+noun,مَفْعُول ضِدّ,True,BOAT_RENTAL-P0068,real_CAMeL_MLE_disambiguation
+ضد المسؤولية,noun+noun,ضِدّ مَسْؤُولِيَّة,True,BOAT_RENTAL-P0068,real_CAMeL_MLE_disambiguation
+المسؤولية المدنية,noun+adj,مَسْؤُولِيَّة مَدَنِيّ,True,BOAT_RENTAL-P0068,real_CAMeL_MLE_disambiguation
+شركة تامين,noun+noun,شَرِكَة تَأْمِين,True,BOAT_RENTAL-P0068,real_CAMeL_MLE_disambiguation
+تامين مرخصة,noun+adj,تَأْمِين مُرَخَّص,True,BOAT_RENTAL-P0068,real_CAMeL_MLE_disambiguation
+هيئة التامين,noun+noun,هَيْئَة تَأْمِين,True,BOAT_RENTAL-P0068,real_CAMeL_MLE_disambiguation
+وثيقة تامين سارية,noun+noun+noun,وَثِيقَة تَأْمِين سارِي,True,BOAT_RENTAL-P0068,real_CAMeL_MLE_disambiguation
+تامين سارية المفعول,noun+noun+noun,تَأْمِين سارِي مَفْعُول,True,BOAT_RENTAL-P0068,real_CAMeL_MLE_disambiguation
+سارية المفعول ضد,noun+noun+noun,سارِي مَفْعُول ضِدّ,True,BOAT_RENTAL-P0068,real_CAMeL_MLE_disambiguation
+المفعول ضد المسؤولية,noun+noun+noun,مَفْعُول ضِدّ مَسْؤُولِيَّة,True,BOAT_RENTAL-P0068,real_CAMeL_MLE_disambiguation
+ضد المسؤولية المدنية,noun+noun+adj,ضِدّ مَسْؤُولِيَّة مَدَنِيّ,True,BOAT_RENTAL-P0068,real_CAMeL_MLE_disambiguation
+شركة تامين مرخصة,noun+noun+adj,شَرِكَة تَأْمِين مُرَخَّص,True,BOAT_RENTAL-P0068,real_CAMeL_MLE_disambiguation
+وثيقة تامين سارية المفعول,noun+noun+noun+noun,وَثِيقَة تَأْمِين سارِي مَفْعُول,True,BOAT_RENTAL-P0068,real_CAMeL_MLE_disambiguation
+تامين سارية المفعول ضد,noun+noun+noun+noun,تَأْمِين سارِي مَفْعُول ضِدّ,True,BOAT_RENTAL-P0068,real_CAMeL_MLE_disambiguation
+سارية المفعول ضد المسؤولية,noun+noun+noun+noun,سارِي مَفْعُول ضِدّ مَسْؤُولِيَّة,True,BOAT_RENTAL-P0068,real_CAMeL_MLE_disambiguation
+المفعول ضد المسؤولية المدنية,noun+noun+noun+adj,مَفْعُول ضِدّ مَسْؤُولِيَّة مَدَنِيّ,True,BOAT_RENTAL-P0068,real_CAMeL_MLE_disambiguation
+خطة ارشادات,noun+noun,خُطَّة إِرْشاد,True,BOAT_RENTAL-P0069,real_CAMeL_MLE_disambiguation
+ارشادات الطوارئ,noun+noun,إِرْشاد طارِئَة,True,BOAT_RENTAL-P0069,real_CAMeL_MLE_disambiguation
+الطوارئ باللغتين,noun+noun,طارِئَة لُغَة,True,BOAT_RENTAL-P0069,real_CAMeL_MLE_disambiguation
+باللغتين العربية,noun+adj,لُغَة عَرَبِيّ,True,BOAT_RENTAL-P0069,real_CAMeL_MLE_disambiguation
+الاجراءات الواجب,noun+adj,إِجْراء واجِب,True,BOAT_RENTAL-P0069,real_CAMeL_MLE_disambiguation
+الواجب اتباعها,adj+noun,واجِب ٱِتِّباع,True,BOAT_RENTAL-P0069,real_CAMeL_MLE_disambiguation
+حالات الحريق,noun+noun,حالَة حَرِيق,True,BOAT_RENTAL-P0069,real_CAMeL_MLE_disambiguation
+الحوادث البحرية,noun+noun,حادِث بَحْرِيَّة,True,BOAT_RENTAL-P0069,real_CAMeL_MLE_disambiguation
+حالات الغرق,noun+noun,حالَة غَرَق,True,BOAT_RENTAL-P0069,real_CAMeL_MLE_disambiguation
+الحالات الطارئة,noun+adj,حالَة طارِئ,True,BOAT_RENTAL-P0069,real_CAMeL_MLE_disambiguation
+خطة ارشادات الطوارئ,noun+noun+noun,خُطَّة إِرْشاد طارِئَة,True,BOAT_RENTAL-P0069,real_CAMeL_MLE_disambiguation
+ارشادات الطوارئ باللغتين,noun+noun+noun,إِرْشاد طارِئَة لُغَة,True,BOAT_RENTAL-P0069,real_CAMeL_MLE_disambiguation
+الطوارئ باللغتين العربية,noun+noun+adj,طارِئَة لُغَة عَرَبِيّ,True,BOAT_RENTAL-P0069,real_CAMeL_MLE_disambiguation
+باللغتين العربية والانجليزية,noun+adj+adj,لُغَة عَرَبِيّ إِنْجلِيزِيّ,True,BOAT_RENTAL-P0069,real_CAMeL_MLE_disambiguation
+الاجراءات الواجب اتباعها,noun+adj+noun,إِجْراء واجِب ٱِتِّباع,True,BOAT_RENTAL-P0069,real_CAMeL_MLE_disambiguation
+خطة ارشادات الطوارئ باللغتين,noun+noun+noun+noun,خُطَّة إِرْشاد طارِئَة لُغَة,True,BOAT_RENTAL-P0069,real_CAMeL_MLE_disambiguation
+ارشادات الطوارئ باللغتين العربية,noun+noun+noun+adj,إِرْشاد طارِئَة لُغَة عَرَبِيّ,True,BOAT_RENTAL-P0069,real_CAMeL_MLE_disambiguation
+الطوارئ باللغتين العربية والانجليزية,noun+noun+adj+adj,طارِئَة لُغَة عَرَبِيّ إِنْجلِيزِيّ,True,BOAT_RENTAL-P0069,real_CAMeL_MLE_disambiguation
+عنوان الاعمال,noun+noun,عُنْوان عَمَل,True,BOAT_RENTAL-P0070,real_CAMeL_MLE_disambiguation
+الاعمال المعتمد,noun+adj,عَمَل مُعْتَمَد,True,BOAT_RENTAL-P0070,real_CAMeL_MLE_disambiguation
+المعتمد للمنشاة,adj+noun,مُعْتَمَد مُنْشَأَة,True,BOAT_RENTAL-P0070,real_CAMeL_MLE_disambiguation
+عنوان مقر,noun+noun,عُنْوان مَقَرّ,True,BOAT_RENTAL-P0070,real_CAMeL_MLE_disambiguation
+مقر تقديم,noun+noun,مَقَرّ تَقْدِيم,True,BOAT_RENTAL-P0070,real_CAMeL_MLE_disambiguation
+تقديم الخدمات,noun+noun,تَقْدِيم خِدْمَة,True,BOAT_RENTAL-P0070,real_CAMeL_MLE_disambiguation
+الخدمات للمستفيدين,noun+noun,خِدْمَة مُسْتَفِيد,True,BOAT_RENTAL-P0070,real_CAMeL_MLE_disambiguation
+عنوان الاعمال المعتمد,noun+noun+adj,عُنْوان عَمَل مُعْتَمَد,True,BOAT_RENTAL-P0070,real_CAMeL_MLE_disambiguation
+الاعمال المعتمد للمنشاة,noun+adj+noun,عَمَل مُعْتَمَد مُنْشَأَة,True,BOAT_RENTAL-P0070,real_CAMeL_MLE_disambiguation
+عنوان مقر تقديم,noun+noun+noun,عُنْوان مَقَرّ تَقْدِيم,True,BOAT_RENTAL-P0070,real_CAMeL_MLE_disambiguation
+مقر تقديم الخدمات,noun+noun+noun,مَقَرّ تَقْدِيم خِدْمَة,True,BOAT_RENTAL-P0070,real_CAMeL_MLE_disambiguation
+تقديم الخدمات للمستفيدين,noun+noun+noun,تَقْدِيم خِدْمَة مُسْتَفِيد,True,BOAT_RENTAL-P0070,real_CAMeL_MLE_disambiguation
+عنوان الاعمال المعتمد للمنشاة,noun+noun+adj+noun,عُنْوان عَمَل مُعْتَمَد مُنْشَأَة,True,BOAT_RENTAL-P0070,real_CAMeL_MLE_disambiguation
+عنوان مقر تقديم الخدمات,noun+noun+noun+noun,عُنْوان مَقَرّ تَقْدِيم خِدْمَة,True,BOAT_RENTAL-P0070,real_CAMeL_MLE_disambiguation
+مقر تقديم الخدمات للمستفيدين,noun+noun+noun+noun,مَقَرّ تَقْدِيم خِدْمَة مُسْتَفِيد,True,BOAT_RENTAL-P0070,real_CAMeL_MLE_disambiguation
+عدم الممانعات,noun+noun,عَدَم مُمانَعَة,True,BOAT_RENTAL-P0071,real_CAMeL_MLE_disambiguation
+الممانعات اللازمة,noun+adj,مُمانَعَة لازِم,True,BOAT_RENTAL-P0071,real_CAMeL_MLE_disambiguation
+الوجهات الخاصة,noun+adj,وِجْهَة خاصّ,True,BOAT_RENTAL-P0071,real_CAMeL_MLE_disambiguation
+الخاصة مثل,adj+noun,خاصّ مِثْل,True,BOAT_RENTAL-P0071,real_CAMeL_MLE_disambiguation
+مثل شركة,noun+noun,مِثْل شَرِكَة,True,BOAT_RENTAL-P0071,real_CAMeL_MLE_disambiguation
+شركة نيوم,noun+noun_prop,شَرِكَة نيوم,True,BOAT_RENTAL-P0071,real_CAMeL_MLE_disambiguation
+نيوم وشركة,noun_prop+noun,نيوم شَرِكَة,True,BOAT_RENTAL-P0071,real_CAMeL_MLE_disambiguation
+وشركة البحر,noun+noun,شَرِكَة بَحْر,True,BOAT_RENTAL-P0071,real_CAMeL_MLE_disambiguation
+البحر الاحمر,noun+noun,بَحْر أَحْمَر,True,BOAT_RENTAL-P0071,real_CAMeL_MLE_disambiguation
+الاحمر الدولية,noun+adj,أَحْمَر دَوْلِيّ,True,BOAT_RENTAL-P0071,real_CAMeL_MLE_disambiguation
+عدم الممانعات اللازمة,noun+noun+adj,عَدَم مُمانَعَة لازِم,True,BOAT_RENTAL-P0071,real_CAMeL_MLE_disambiguation
+الوجهات الخاصة مثل,noun+adj+noun,وِجْهَة خاصّ مِثْل,True,BOAT_RENTAL-P0071,real_CAMeL_MLE_disambiguation
+الخاصة مثل شركة,adj+noun+noun,خاصّ مِثْل شَرِكَة,True,BOAT_RENTAL-P0071,real_CAMeL_MLE_disambiguation
+مثل شركة نيوم,noun+noun+noun_prop,مِثْل شَرِكَة نيوم,True,BOAT_RENTAL-P0071,real_CAMeL_MLE_disambiguation
+شركة نيوم وشركة,noun+noun_prop+noun,شَرِكَة نيوم شَرِكَة,True,BOAT_RENTAL-P0071,real_CAMeL_MLE_disambiguation
+نيوم وشركة البحر,noun_prop+noun+noun,نيوم شَرِكَة بَحْر,True,BOAT_RENTAL-P0071,real_CAMeL_MLE_disambiguation
+وشركة البحر الاحمر,noun+noun+noun,شَرِكَة بَحْر أَحْمَر,True,BOAT_RENTAL-P0071,real_CAMeL_MLE_disambiguation
+البحر الاحمر الدولية,noun+noun+adj,بَحْر أَحْمَر دَوْلِيّ,True,BOAT_RENTAL-P0071,real_CAMeL_MLE_disambiguation
+الوجهات الخاصة مثل شركة,noun+adj+noun+noun,وِجْهَة خاصّ مِثْل شَرِكَة,True,BOAT_RENTAL-P0071,real_CAMeL_MLE_disambiguation
+الخاصة مثل شركة نيوم,adj+noun+noun+noun_prop,خاصّ مِثْل شَرِكَة نيوم,True,BOAT_RENTAL-P0071,real_CAMeL_MLE_disambiguation
+مثل شركة نيوم وشركة,noun+noun+noun_prop+noun,مِثْل شَرِكَة نيوم شَرِكَة,True,BOAT_RENTAL-P0071,real_CAMeL_MLE_disambiguation
+شركة نيوم وشركة البحر,noun+noun_prop+noun+noun,شَرِكَة نيوم شَرِكَة بَحْر,True,BOAT_RENTAL-P0071,real_CAMeL_MLE_disambiguation
+نيوم وشركة البحر الاحمر,noun_prop+noun+noun+noun,نيوم شَرِكَة بَحْر أَحْمَر,True,BOAT_RENTAL-P0071,real_CAMeL_MLE_disambiguation
+وشركة البحر الاحمر الدولية,noun+noun+noun+adj,شَرِكَة بَحْر أَحْمَر دَوْلِيّ,True,BOAT_RENTAL-P0071,real_CAMeL_MLE_disambiguation
+بيانات اضافية,noun+adj,بَيان إِضافِيّ,True,BOAT_RENTAL-P0072,real_CAMeL_MLE_disambiguation
+الهيئة الطلب,noun+noun,هَيْئَة طَلَب,True,BOAT_RENTAL-P0073,real_CAMeL_MLE_disambiguation
+الترخيص بعد,noun+noun,تَرْخِيص بُعْد,True,BOAT_RENTAL-P0073,real_CAMeL_MLE_disambiguation
+بعد التحقق,noun+noun,بُعْد تَحَقُّق,True,BOAT_RENTAL-P0073,real_CAMeL_MLE_disambiguation
+الترخيص بعد التحقق,noun+noun+noun,تَرْخِيص بُعْد تَحَقُّق,True,BOAT_RENTAL-P0073,real_CAMeL_MLE_disambiguation
+استيفاء جميع,noun+noun,ٱِسْتِيفاء جَمِيع,True,BOAT_RENTAL-P0074,real_CAMeL_MLE_disambiguation
+جميع المتطلبات,noun+noun,جَمِيع مُتَطَلَّبات,True,BOAT_RENTAL-P0074,real_CAMeL_MLE_disambiguation
+المتطلبات والشروط,noun+noun,مُتَطَلَّبات شَرْط,True,BOAT_RENTAL-P0074,real_CAMeL_MLE_disambiguation
+والشروط المنصوص,noun+adj,شَرْط مَنْصُوص,True,BOAT_RENTAL-P0074,real_CAMeL_MLE_disambiguation
+استيفاء جميع المتطلبات,noun+noun+noun,ٱِسْتِيفاء جَمِيع مُتَطَلَّبات,True,BOAT_RENTAL-P0074,real_CAMeL_MLE_disambiguation
+جميع المتطلبات والشروط,noun+noun+noun,جَمِيع مُتَطَلَّبات شَرْط,True,BOAT_RENTAL-P0074,real_CAMeL_MLE_disambiguation
+المتطلبات والشروط المنصوص,noun+noun+adj,مُتَطَلَّبات شَرْط مَنْصُوص,True,BOAT_RENTAL-P0074,real_CAMeL_MLE_disambiguation
+استيفاء جميع المتطلبات والشروط,noun+noun+noun+noun,ٱِسْتِيفاء جَمِيع مُتَطَلَّبات شَرْط,True,BOAT_RENTAL-P0074,real_CAMeL_MLE_disambiguation
+جميع المتطلبات والشروط المنصوص,noun+noun+noun+adj,جَمِيع مُتَطَلَّبات شَرْط مَنْصُوص,True,BOAT_RENTAL-P0074,real_CAMeL_MLE_disambiguation
+اجتياز معاينة,noun+noun,ٱِجْتِياز مُعايَنَة,True,BOAT_RENTAL-P0075,real_CAMeL_MLE_disambiguation
+قبل اصدار,noun+noun,قِبَل إِصْدار,True,BOAT_RENTAL-P0075,real_CAMeL_MLE_disambiguation
+اصدار الترخيص,noun+noun,إِصْدار تَرْخِيص,True,BOAT_RENTAL-P0075,real_CAMeL_MLE_disambiguation
+قبل اصدار الترخيص,noun+noun+noun,قِبَل إِصْدار تَرْخِيص,True,BOAT_RENTAL-P0075,real_CAMeL_MLE_disambiguation
+سداد المقابل,noun+noun,سَداد مُقابِل,True,BOAT_RENTAL-P0076,real_CAMeL_MLE_disambiguation
+المقابل المالي,noun+adj,مُقابِل مالِيّ,True,BOAT_RENTAL-P0076,real_CAMeL_MLE_disambiguation
+سداد المقابل المالي,noun+noun+adj,سَداد مُقابِل مالِيّ,True,BOAT_RENTAL-P0076,real_CAMeL_MLE_disambiguation
+المادة السادسة,noun+adj,مادَّة سادِس,True,BOAT_RENTAL-P0077,real_CAMeL_MLE_disambiguation
+السادسة اشتراطات,adj+noun,سادِس ٱِشْتِراط,True,BOAT_RENTAL-P0077,real_CAMeL_MLE_disambiguation
+ترخيص التاجير,noun+noun,تَرْخِيص تَأْجِير,True,BOAT_RENTAL-P0077,real_CAMeL_MLE_disambiguation
+التاجير السياحي,noun+adj,تَأْجِير سِياحِيّ,True,BOAT_RENTAL-P0077,real_CAMeL_MLE_disambiguation
+المادة السادسة اشتراطات,noun+adj+noun,مادَّة سادِس ٱِشْتِراط,True,BOAT_RENTAL-P0077,real_CAMeL_MLE_disambiguation
+السادسة اشتراطات اصدار,adj+noun+noun,سادِس ٱِشْتِراط إِصْدار,True,BOAT_RENTAL-P0077,real_CAMeL_MLE_disambiguation
+اصدار ترخيص التاجير,noun+noun+noun,إِصْدار تَرْخِيص تَأْجِير,True,BOAT_RENTAL-P0077,real_CAMeL_MLE_disambiguation
+ترخيص التاجير السياحي,noun+noun+adj,تَرْخِيص تَأْجِير سِياحِيّ,True,BOAT_RENTAL-P0077,real_CAMeL_MLE_disambiguation
+المادة السادسة اشتراطات اصدار,noun+adj+noun+noun,مادَّة سادِس ٱِشْتِراط إِصْدار,True,BOAT_RENTAL-P0077,real_CAMeL_MLE_disambiguation
+السادسة اشتراطات اصدار ترخيص,adj+noun+noun+noun,سادِس ٱِشْتِراط إِصْدار تَرْخِيص,True,BOAT_RENTAL-P0077,real_CAMeL_MLE_disambiguation
+اشتراطات اصدار ترخيص التاجير,noun+noun+noun+noun,ٱِشْتِراط إِصْدار تَرْخِيص تَأْجِير,True,BOAT_RENTAL-P0077,real_CAMeL_MLE_disambiguation
+اصدار ترخيص التاجير السياحي,noun+noun+noun+adj,إِصْدار تَرْخِيص تَأْجِير سِياحِيّ,True,BOAT_RENTAL-P0077,real_CAMeL_MLE_disambiguation
+استخدام قارب,noun+noun,ٱِسْتِخْدام قارِب,True,BOAT_RENTAL-P0078,real_CAMeL_MLE_disambiguation
+قارب النزهة,noun+noun,قارِب نُزْهَة,True,BOAT_RENTAL-P0078,real_CAMeL_MLE_disambiguation
+استخدام قارب النزهة,noun+noun+noun,ٱِسْتِخْدام قارِب نُزْهَة,True,BOAT_RENTAL-P0078,real_CAMeL_MLE_disambiguation
+لاصدار ترخيص التاجير,noun+noun+noun,إِصْدار تَرْخِيص تَأْجِير,True,BOAT_RENTAL-P0079,real_CAMeL_MLE_disambiguation
+لاصدار ترخيص التاجير السياحي,noun+noun+noun+adj,إِصْدار تَرْخِيص تَأْجِير سِياحِيّ,True,BOAT_RENTAL-P0079,real_CAMeL_MLE_disambiguation
+سند قيد,noun+noun,سَنَد قَيْد,True,BOAT_RENTAL-P0081,real_CAMeL_MLE_disambiguation
+قيد الوحدة,noun+noun,قَيْد وَحْدَة,True,BOAT_RENTAL-P0081,real_CAMeL_MLE_disambiguation
+الوحدة بحرية,noun+noun,وَحْدَة حُرِّيَّة,True,BOAT_RENTAL-P0081,real_CAMeL_MLE_disambiguation
+بحرية ساري,noun+adj,حُرِّيَّة سارِي,True,BOAT_RENTAL-P0081,real_CAMeL_MLE_disambiguation
+ساري المفعول,adj+noun,سارِي مَفْعُول,True,BOAT_RENTAL-P0081,real_CAMeL_MLE_disambiguation
+المفعول صادر,noun+adj,مَفْعُول صادِر,True,BOAT_RENTAL-P0081,real_CAMeL_MLE_disambiguation
+الهيئة العامة,noun+adj,هَيْئَة عامّ,True,BOAT_RENTAL-P0081,real_CAMeL_MLE_disambiguation
+سند قيد الوحدة,noun+noun+noun,سَنَد قَيْد وَحْدَة,True,BOAT_RENTAL-P0081,real_CAMeL_MLE_disambiguation
+قيد الوحدة بحرية,noun+noun+noun,قَيْد وَحْدَة حُرِّيَّة,True,BOAT_RENTAL-P0081,real_CAMeL_MLE_disambiguation
+الوحدة بحرية ساري,noun+noun+adj,وَحْدَة حُرِّيَّة سارِي,True,BOAT_RENTAL-P0081,real_CAMeL_MLE_disambiguation
+بحرية ساري المفعول,noun+adj+noun,حُرِّيَّة سارِي مَفْعُول,True,BOAT_RENTAL-P0081,real_CAMeL_MLE_disambiguation
+ساري المفعول صادر,adj+noun+adj,سارِي مَفْعُول صادِر,True,BOAT_RENTAL-P0081,real_CAMeL_MLE_disambiguation
+الهيئة العامة للنقل,noun+adj+noun,هَيْئَة عامّ نَقْل,True,BOAT_RENTAL-P0081,real_CAMeL_MLE_disambiguation
+سند قيد الوحدة بحرية,noun+noun+noun+noun,سَنَد قَيْد وَحْدَة حُرِّيَّة,True,BOAT_RENTAL-P0081,real_CAMeL_MLE_disambiguation
+قيد الوحدة بحرية ساري,noun+noun+noun+adj,قَيْد وَحْدَة حُرِّيَّة سارِي,True,BOAT_RENTAL-P0081,real_CAMeL_MLE_disambiguation
+الوحدة بحرية ساري المفعول,noun+noun+adj+noun,وَحْدَة حُرِّيَّة سارِي مَفْعُول,True,BOAT_RENTAL-P0081,real_CAMeL_MLE_disambiguation
+بحرية ساري المفعول صادر,noun+adj+noun+adj,حُرِّيَّة سارِي مَفْعُول صادِر,True,BOAT_RENTAL-P0081,real_CAMeL_MLE_disambiguation
+رخصة العمل,noun+noun,رُخْصَة عَمَل,True,BOAT_RENTAL-P0082,real_CAMeL_MLE_disambiguation
+العمل صادرة,noun+adj,عَمَل صادِر,True,BOAT_RENTAL-P0082,real_CAMeL_MLE_disambiguation
+رخصة العمل صادرة,noun+noun+adj,رُخْصَة عَمَل صادِر,True,BOAT_RENTAL-P0082,real_CAMeL_MLE_disambiguation
+رخصة قيادة,noun+noun,رُخْصَة قِيادَة,True,BOAT_RENTAL-P0083,real_CAMeL_MLE_disambiguation
+قيادة الواسطة,noun+noun,قِيادَة واسِطَة,True,BOAT_RENTAL-P0083,real_CAMeL_MLE_disambiguation
+الواسطة بحرية,noun+noun,واسِطَة حُرِّيَّة,True,BOAT_RENTAL-P0083,real_CAMeL_MLE_disambiguation
+بحرية سارية,noun+noun,حُرِّيَّة سارِي,True,BOAT_RENTAL-P0083,real_CAMeL_MLE_disambiguation
+سارية صادرة,noun+adj,سارِي صادِر,True,BOAT_RENTAL-P0083,real_CAMeL_MLE_disambiguation
+المديرية العامة,noun+adj,مُدِيرِيَّة عامّ,True,BOAT_RENTAL-P0083,real_CAMeL_MLE_disambiguation
+العامة لحرس,adj+noun,عامّ حَرَس,True,BOAT_RENTAL-P0083,real_CAMeL_MLE_disambiguation
+لحرس الحدود,noun+noun,حَرَس حَدّ,True,BOAT_RENTAL-P0083,real_CAMeL_MLE_disambiguation
+الحدود لقائد,noun+noun,حَدّ قائِد,True,BOAT_RENTAL-P0083,real_CAMeL_MLE_disambiguation
+لقائد القارب,noun+noun,قائِد قارِب,True,BOAT_RENTAL-P0083,real_CAMeL_MLE_disambiguation
+رخصة قيادة الواسطة,noun+noun+noun,رُخْصَة قِيادَة واسِطَة,True,BOAT_RENTAL-P0083,real_CAMeL_MLE_disambiguation
+قيادة الواسطة بحرية,noun+noun+noun,قِيادَة واسِطَة حُرِّيَّة,True,BOAT_RENTAL-P0083,real_CAMeL_MLE_disambiguation
+الواسطة بحرية سارية,noun+noun+noun,واسِطَة حُرِّيَّة سارِي,True,BOAT_RENTAL-P0083,real_CAMeL_MLE_disambiguation
+بحرية سارية صادرة,noun+noun+adj,حُرِّيَّة سارِي صادِر,True,BOAT_RENTAL-P0083,real_CAMeL_MLE_disambiguation
+المديرية العامة لحرس,noun+adj+noun,مُدِيرِيَّة عامّ حَرَس,True,BOAT_RENTAL-P0083,real_CAMeL_MLE_disambiguation
+العامة لحرس الحدود,adj+noun+noun,عامّ حَرَس حَدّ,True,BOAT_RENTAL-P0083,real_CAMeL_MLE_disambiguation
+لحرس الحدود لقائد,noun+noun+noun,حَرَس حَدّ قائِد,True,BOAT_RENTAL-P0083,real_CAMeL_MLE_disambiguation
+الحدود لقائد القارب,noun+noun+noun,حَدّ قائِد قارِب,True,BOAT_RENTAL-P0083,real_CAMeL_MLE_disambiguation
+رخصة قيادة الواسطة بحرية,noun+noun+noun+noun,رُخْصَة قِيادَة واسِطَة حُرِّيَّة,True,BOAT_RENTAL-P0083,real_CAMeL_MLE_disambiguation
+قيادة الواسطة بحرية سارية,noun+noun+noun+noun,قِيادَة واسِطَة حُرِّيَّة سارِي,True,BOAT_RENTAL-P0083,real_CAMeL_MLE_disambiguation
+الواسطة بحرية سارية صادرة,noun+noun+noun+adj,واسِطَة حُرِّيَّة سارِي صادِر,True,BOAT_RENTAL-P0083,real_CAMeL_MLE_disambiguation
+المديرية العامة لحرس الحدود,noun+adj+noun+noun,مُدِيرِيَّة عامّ حَرَس حَدّ,True,BOAT_RENTAL-P0083,real_CAMeL_MLE_disambiguation
+العامة لحرس الحدود لقائد,adj+noun+noun+noun,عامّ حَرَس حَدّ قائِد,True,BOAT_RENTAL-P0083,real_CAMeL_MLE_disambiguation
+لحرس الحدود لقائد القارب,noun+noun+noun+noun,حَرَس حَدّ قائِد قارِب,True,BOAT_RENTAL-P0083,real_CAMeL_MLE_disambiguation
+تحديد الغرض,noun+noun,تَحْدِيد غَرَض,True,BOAT_RENTAL-P0084,real_CAMeL_MLE_disambiguation
+الانشطة المراد,noun+noun_prop,نَشاط مُراد,True,BOAT_RENTAL-P0084,real_CAMeL_MLE_disambiguation
+المراد ممارستها,noun_prop+noun,مُراد مُمارَسَة,True,BOAT_RENTAL-P0084,real_CAMeL_MLE_disambiguation
+ممارستها بواسطته,noun+noun,مُمارَسَة واسِطَة,True,BOAT_RENTAL-P0084,real_CAMeL_MLE_disambiguation
+الانشطة المراد ممارستها,noun+noun_prop+noun,نَشاط مُراد مُمارَسَة,True,BOAT_RENTAL-P0084,real_CAMeL_MLE_disambiguation
+المراد ممارستها بواسطته,noun_prop+noun+noun,مُراد مُمارَسَة واسِطَة,True,BOAT_RENTAL-P0084,real_CAMeL_MLE_disambiguation
+الانشطة المراد ممارستها بواسطته,noun+noun_prop+noun+noun,نَشاط مُراد مُمارَسَة واسِطَة,True,BOAT_RENTAL-P0084,real_CAMeL_MLE_disambiguation
+تقرير الفحص,noun+noun,تَقْرِير فَحْص,True,BOAT_RENTAL-P0085,real_CAMeL_MLE_disambiguation
+الفحص والمعاينة,noun+noun,فَحْص مُعايَنَة,True,BOAT_RENTAL-P0085,real_CAMeL_MLE_disambiguation
+استيفاء متطلبات,noun+noun,ٱِسْتِيفاء مُتَطَلَّبات,True,BOAT_RENTAL-P0085,real_CAMeL_MLE_disambiguation
+متطلبات الفحص,noun+noun,مُتَطَلَّبات فَحْص,True,BOAT_RENTAL-P0085,real_CAMeL_MLE_disambiguation
+تقرير الفحص والمعاينة,noun+noun+noun,تَقْرِير فَحْص مُعايَنَة,True,BOAT_RENTAL-P0085,real_CAMeL_MLE_disambiguation
+استيفاء متطلبات الفحص,noun+noun+noun,ٱِسْتِيفاء مُتَطَلَّبات فَحْص,True,BOAT_RENTAL-P0085,real_CAMeL_MLE_disambiguation
+متطلبات الفحص والمعاينة,noun+noun+noun,مُتَطَلَّبات فَحْص مُعايَنَة,True,BOAT_RENTAL-P0085,real_CAMeL_MLE_disambiguation
+استيفاء متطلبات الفحص والمعاينة,noun+noun+noun+noun,ٱِسْتِيفاء مُتَطَلَّبات فَحْص مُعايَنَة,True,BOAT_RENTAL-P0085,real_CAMeL_MLE_disambiguation
+تخصيص موقف,noun+noun,تَخْصِيص مَوْقِف,True,BOAT_RENTAL-P0086,real_CAMeL_MLE_disambiguation
+والاشتراطات المنصوص,noun+adj,ٱِشْتِراط مَنْصُوص,True,BOAT_RENTAL-P0090,real_CAMeL_MLE_disambiguation
+جميع المتطلبات والاشتراطات,noun+noun+noun,جَمِيع مُتَطَلَّبات ٱِشْتِراط,True,BOAT_RENTAL-P0090,real_CAMeL_MLE_disambiguation
+المتطلبات والاشتراطات المنصوص,noun+noun+adj,مُتَطَلَّبات ٱِشْتِراط مَنْصُوص,True,BOAT_RENTAL-P0090,real_CAMeL_MLE_disambiguation
+استيفاء جميع المتطلبات والاشتراطات,noun+noun+noun+noun,ٱِسْتِيفاء جَمِيع مُتَطَلَّبات ٱِشْتِراط,True,BOAT_RENTAL-P0090,real_CAMeL_MLE_disambiguation
+جميع المتطلبات والاشتراطات المنصوص,noun+noun+noun+adj,جَمِيع مُتَطَلَّبات ٱِشْتِراط مَنْصُوص,True,BOAT_RENTAL-P0090,real_CAMeL_MLE_disambiguation
+اجتياز الفحص,noun+noun,ٱِجْتِياز فَحْص,True,BOAT_RENTAL-P0091,real_CAMeL_MLE_disambiguation
+اجتياز الفحص والمعاينة,noun+noun+noun,ٱِجْتِياز فَحْص مُعايَنَة,True,BOAT_RENTAL-P0091,real_CAMeL_MLE_disambiguation
+شركات الفحص,noun+noun,شَرِكَة فَحْص,True,BOAT_RENTAL-P0093,real_CAMeL_MLE_disambiguation
+والمعاينة المعتمدة,noun+adj,مُعايَنَة مُعْتَمَد,True,BOAT_RENTAL-P0093,real_CAMeL_MLE_disambiguation
+المعتمدة فحص,adj+noun_prop,مُعْتَمَد فَحْص,True,BOAT_RENTAL-P0093,real_CAMeL_MLE_disambiguation
+فحص القارب,noun_prop+noun,فَحْص قارِب,True,BOAT_RENTAL-P0093,real_CAMeL_MLE_disambiguation
+القارب ومعاينته,noun+noun,قارِب مُعايَنَة,True,BOAT_RENTAL-P0093,real_CAMeL_MLE_disambiguation
+النماذج والاليات,noun+noun,نَمُوذَج أَلْيَة,True,BOAT_RENTAL-P0093,real_CAMeL_MLE_disambiguation
+والاليات المعتمدة,noun+adj,أَلْيَة مُعْتَمَد,True,BOAT_RENTAL-P0093,real_CAMeL_MLE_disambiguation
+قبل الهيئة,noun+noun,قِبَل هَيْئَة,True,BOAT_RENTAL-P0093,real_CAMeL_MLE_disambiguation
+شركات الفحص والمعاينة,noun+noun+noun,شَرِكَة فَحْص مُعايَنَة,True,BOAT_RENTAL-P0093,real_CAMeL_MLE_disambiguation
+الفحص والمعاينة المعتمدة,noun+noun+adj,فَحْص مُعايَنَة مُعْتَمَد,True,BOAT_RENTAL-P0093,real_CAMeL_MLE_disambiguation
+والمعاينة المعتمدة فحص,noun+adj+noun_prop,مُعايَنَة مُعْتَمَد فَحْص,True,BOAT_RENTAL-P0093,real_CAMeL_MLE_disambiguation
+المعتمدة فحص القارب,adj+noun_prop+noun,مُعْتَمَد فَحْص قارِب,True,BOAT_RENTAL-P0093,real_CAMeL_MLE_disambiguation
+فحص القارب ومعاينته,noun_prop+noun+noun,فَحْص قارِب مُعايَنَة,True,BOAT_RENTAL-P0093,real_CAMeL_MLE_disambiguation
+النماذج والاليات المعتمدة,noun+noun+adj,نَمُوذَج أَلْيَة مُعْتَمَد,True,BOAT_RENTAL-P0093,real_CAMeL_MLE_disambiguation
+شركات الفحص والمعاينة المعتمدة,noun+noun+noun+adj,شَرِكَة فَحْص مُعايَنَة مُعْتَمَد,True,BOAT_RENTAL-P0093,real_CAMeL_MLE_disambiguation
+الفحص والمعاينة المعتمدة فحص,noun+noun+adj+noun_prop,فَحْص مُعايَنَة مُعْتَمَد فَحْص,True,BOAT_RENTAL-P0093,real_CAMeL_MLE_disambiguation
+والمعاينة المعتمدة فحص القارب,noun+adj+noun_prop+noun,مُعايَنَة مُعْتَمَد فَحْص قارِب,True,BOAT_RENTAL-P0093,real_CAMeL_MLE_disambiguation
+المعتمدة فحص القارب ومعاينته,adj+noun_prop+noun+noun,مُعْتَمَد فَحْص قارِب مُعايَنَة,True,BOAT_RENTAL-P0093,real_CAMeL_MLE_disambiguation
+المادة السابعة,noun+adj,مادَّة سابِع,True,BOAT_RENTAL-P0095,real_CAMeL_MLE_disambiguation
+السابعة احكام,adj+noun,سابِع حُكْم,True,BOAT_RENTAL-P0095,real_CAMeL_MLE_disambiguation
+عامة للتراخيص,adj+noun,عامّ تَرْخِيص,True,BOAT_RENTAL-P0095,real_CAMeL_MLE_disambiguation
+المادة السابعة احكام,noun+adj+noun,مادَّة سابِع حُكْم,True,BOAT_RENTAL-P0095,real_CAMeL_MLE_disambiguation
+السابعة احكام عامة,adj+noun+adj,سابِع حُكْم عامّ,True,BOAT_RENTAL-P0095,real_CAMeL_MLE_disambiguation
+احكام عامة للتراخيص,noun+adj+noun,حُكْم عامّ تَرْخِيص,True,BOAT_RENTAL-P0095,real_CAMeL_MLE_disambiguation
+المادة السابعة احكام عامة,noun+adj+noun+adj,مادَّة سابِع حُكْم عامّ,True,BOAT_RENTAL-P0095,real_CAMeL_MLE_disambiguation
+السابعة احكام عامة للتراخيص,adj+noun+adj+noun,سابِع حُكْم عامّ تَرْخِيص,True,BOAT_RENTAL-P0095,real_CAMeL_MLE_disambiguation
+مدة سريان,noun+noun,مُدَّة سَرَيان,True,BOAT_RENTAL-P0096,real_CAMeL_MLE_disambiguation
+سريان التراخيص,noun+noun,سَرَيان تَرْخِيص,True,BOAT_RENTAL-P0096,real_CAMeL_MLE_disambiguation
+التراخيص شهرا,noun+noun,تَرْخِيص شَهْر,True,BOAT_RENTAL-P0096,real_CAMeL_MLE_disambiguation
+تاريخ اصدارها,noun+noun,تارِيخ إِصْدار,True,BOAT_RENTAL-P0096,real_CAMeL_MLE_disambiguation
+سريان ترخيص,noun+noun,سَرَيان تَرْخِيص,True,BOAT_RENTAL-P0096,real_CAMeL_MLE_disambiguation
+السياحي تاريخ,adj+noun,سِياحِيّ تارِيخ,True,BOAT_RENTAL-P0096,real_CAMeL_MLE_disambiguation
+تاريخ انتهاء,noun+noun,تارِيخ ٱِنْتِهاء,True,BOAT_RENTAL-P0096,real_CAMeL_MLE_disambiguation
+التصاريح الاساسية,noun+adj,تَصْرِيح أَساسِيّ,True,BOAT_RENTAL-P0096,real_CAMeL_MLE_disambiguation
+اللازمة لاصدار,adj+noun,لازِم إِصْدار,True,BOAT_RENTAL-P0096,real_CAMeL_MLE_disambiguation
+لاصدار الترخيص,noun+noun,إِصْدار تَرْخِيص,True,BOAT_RENTAL-P0096,real_CAMeL_MLE_disambiguation
+ممارسة النشاط,noun+noun,مُمارَسَة نَشاط,True,BOAT_RENTAL-P0096,real_CAMeL_MLE_disambiguation
+مدة سريان التراخيص,noun+noun+noun,مُدَّة سَرَيان تَرْخِيص,True,BOAT_RENTAL-P0096,real_CAMeL_MLE_disambiguation
+سريان التراخيص شهرا,noun+noun+noun,سَرَيان تَرْخِيص شَهْر,True,BOAT_RENTAL-P0096,real_CAMeL_MLE_disambiguation
+سريان ترخيص التاجير,noun+noun+noun,سَرَيان تَرْخِيص تَأْجِير,True,BOAT_RENTAL-P0096,real_CAMeL_MLE_disambiguation
+التاجير السياحي تاريخ,noun+adj+noun,تَأْجِير سِياحِيّ تارِيخ,True,BOAT_RENTAL-P0096,real_CAMeL_MLE_disambiguation
+السياحي تاريخ انتهاء,adj+noun+noun,سِياحِيّ تارِيخ ٱِنْتِهاء,True,BOAT_RENTAL-P0096,real_CAMeL_MLE_disambiguation
+التصاريح الاساسية اللازمة,noun+adj+adj,تَصْرِيح أَساسِيّ لازِم,True,BOAT_RENTAL-P0096,real_CAMeL_MLE_disambiguation
+الاساسية اللازمة لاصدار,adj+adj+noun,أَساسِيّ لازِم إِصْدار,True,BOAT_RENTAL-P0096,real_CAMeL_MLE_disambiguation
+اللازمة لاصدار الترخيص,adj+noun+noun,لازِم إِصْدار تَرْخِيص,True,BOAT_RENTAL-P0096,real_CAMeL_MLE_disambiguation
+مدة سريان التراخيص شهرا,noun+noun+noun+noun,مُدَّة سَرَيان تَرْخِيص شَهْر,True,BOAT_RENTAL-P0096,real_CAMeL_MLE_disambiguation
+سريان ترخيص التاجير السياحي,noun+noun+noun+adj,سَرَيان تَرْخِيص تَأْجِير سِياحِيّ,True,BOAT_RENTAL-P0096,real_CAMeL_MLE_disambiguation
+ترخيص التاجير السياحي تاريخ,noun+noun+adj+noun,تَرْخِيص تَأْجِير سِياحِيّ تارِيخ,True,BOAT_RENTAL-P0096,real_CAMeL_MLE_disambiguation
+التاجير السياحي تاريخ انتهاء,noun+adj+noun+noun,تَأْجِير سِياحِيّ تارِيخ ٱِنْتِهاء,True,BOAT_RENTAL-P0096,real_CAMeL_MLE_disambiguation
+التصاريح الاساسية اللازمة لاصدار,noun+adj+adj+noun,تَصْرِيح أَساسِيّ لازِم إِصْدار,True,BOAT_RENTAL-P0096,real_CAMeL_MLE_disambiguation
+الاساسية اللازمة لاصدار الترخيص,adj+adj+noun+noun,أَساسِيّ لازِم إِصْدار تَرْخِيص,True,BOAT_RENTAL-P0096,real_CAMeL_MLE_disambiguation
+تجديد الترخيص,noun+noun,تَجْدِيد تَرْخِيص,True,BOAT_RENTAL-P0097,real_CAMeL_MLE_disambiguation
+يوما قبل,noun+noun,يَوْم قِبَل,True,BOAT_RENTAL-P0097,real_CAMeL_MLE_disambiguation
+قبل تاريخ,noun+noun,قِبَل تارِيخ,True,BOAT_RENTAL-P0097,real_CAMeL_MLE_disambiguation
+انتهاء الترخيص,noun+noun,ٱِنْتِهاء تَرْخِيص,True,BOAT_RENTAL-P0097,real_CAMeL_MLE_disambiguation
+بعد التاكد,noun+noun,بُعْد تَأَكُّد,True,BOAT_RENTAL-P0097,real_CAMeL_MLE_disambiguation
+جميع الشروط,noun+noun,جَمِيع شَرْط,True,BOAT_RENTAL-P0097,real_CAMeL_MLE_disambiguation
+يوما قبل تاريخ,noun+noun+noun,يَوْم قِبَل تارِيخ,True,BOAT_RENTAL-P0097,real_CAMeL_MLE_disambiguation
+قبل تاريخ انتهاء,noun+noun+noun,قِبَل تارِيخ ٱِنْتِهاء,True,BOAT_RENTAL-P0097,real_CAMeL_MLE_disambiguation
+تاريخ انتهاء الترخيص,noun+noun+noun,تارِيخ ٱِنْتِهاء تَرْخِيص,True,BOAT_RENTAL-P0097,real_CAMeL_MLE_disambiguation
+انتهاء الترخيص بعد,noun+noun+noun,ٱِنْتِهاء تَرْخِيص بُعْد,True,BOAT_RENTAL-P0097,real_CAMeL_MLE_disambiguation
+الترخيص بعد التاكد,noun+noun+noun,تَرْخِيص بُعْد تَأَكُّد,True,BOAT_RENTAL-P0097,real_CAMeL_MLE_disambiguation
+استيفاء جميع الشروط,noun+noun+noun,ٱِسْتِيفاء جَمِيع شَرْط,True,BOAT_RENTAL-P0097,real_CAMeL_MLE_disambiguation
+يوما قبل تاريخ انتهاء,noun+noun+noun+noun,يَوْم قِبَل تارِيخ ٱِنْتِهاء,True,BOAT_RENTAL-P0097,real_CAMeL_MLE_disambiguation
+قبل تاريخ انتهاء الترخيص,noun+noun+noun+noun,قِبَل تارِيخ ٱِنْتِهاء تَرْخِيص,True,BOAT_RENTAL-P0097,real_CAMeL_MLE_disambiguation
+تاريخ انتهاء الترخيص بعد,noun+noun+noun+noun,تارِيخ ٱِنْتِهاء تَرْخِيص بُعْد,True,BOAT_RENTAL-P0097,real_CAMeL_MLE_disambiguation
+انتهاء الترخيص بعد التاكد,noun+noun+noun+noun,ٱِنْتِهاء تَرْخِيص بُعْد تَأَكُّد,True,BOAT_RENTAL-P0097,real_CAMeL_MLE_disambiguation
+للهيئة عدم,noun+noun,هَيْئَة عَدَم,True,BOAT_RENTAL-P0098,real_CAMeL_MLE_disambiguation
+عدم تجديد,noun+noun,عَدَم تَجْدِيد,True,BOAT_RENTAL-P0098,real_CAMeL_MLE_disambiguation
+الحالات الاتية,noun+noun,حالَة آتِي,True,BOAT_RENTAL-P0098,real_CAMeL_MLE_disambiguation
+للهيئة عدم تجديد,noun+noun+noun,هَيْئَة عَدَم تَجْدِيد,True,BOAT_RENTAL-P0098,real_CAMeL_MLE_disambiguation
+عدم تجديد الترخيص,noun+noun+noun,عَدَم تَجْدِيد تَرْخِيص,True,BOAT_RENTAL-P0098,real_CAMeL_MLE_disambiguation
+للهيئة عدم تجديد الترخيص,noun+noun+noun+noun,هَيْئَة عَدَم تَجْدِيد تَرْخِيص,True,BOAT_RENTAL-P0098,real_CAMeL_MLE_disambiguation
+مخالفة احكام,adj+noun,مُخالِف حُكْم,True,BOAT_RENTAL-P0099,real_CAMeL_MLE_disambiguation
+احكام المتطلبات,noun+noun,حُكْم مُتَطَلَّبات,True,BOAT_RENTAL-P0099,real_CAMeL_MLE_disambiguation
+مخالفة احكام المتطلبات,adj+noun+noun,مُخالِف حُكْم مُتَطَلَّبات,True,BOAT_RENTAL-P0099,real_CAMeL_MLE_disambiguation
+احكام المتطلبات والاشتراطات,noun+noun+noun,حُكْم مُتَطَلَّبات ٱِشْتِراط,True,BOAT_RENTAL-P0099,real_CAMeL_MLE_disambiguation
+مخالفة احكام المتطلبات والاشتراطات,adj+noun+noun+noun,مُخالِف حُكْم مُتَطَلَّبات ٱِشْتِراط,True,BOAT_RENTAL-P0099,real_CAMeL_MLE_disambiguation
+نشاط غير,noun+noun,نَشاط غَيْر,True,BOAT_RENTAL-P0100,real_CAMeL_MLE_disambiguation
+غير مصرح,noun+adj,غَيْر مُصَرَّح,True,BOAT_RENTAL-P0100,real_CAMeL_MLE_disambiguation
+استخدام القارب,noun+noun,ٱِسْتِخْدام قارِب,True,BOAT_RENTAL-P0100,real_CAMeL_MLE_disambiguation
+غير الغرض,noun+noun,غَيْر غَرَض,True,BOAT_RENTAL-P0100,real_CAMeL_MLE_disambiguation
+الغرض المرخص,noun+adj,غَرَض مُرَخَّص,True,BOAT_RENTAL-P0100,real_CAMeL_MLE_disambiguation
+ممارسة نشاط غير,noun+noun+noun,مُمارَسَة نَشاط غَيْر,True,BOAT_RENTAL-P0100,real_CAMeL_MLE_disambiguation
+نشاط غير مصرح,noun+noun+adj,نَشاط غَيْر مُصَرَّح,True,BOAT_RENTAL-P0100,real_CAMeL_MLE_disambiguation
+غير الغرض المرخص,noun+noun+adj,غَيْر غَرَض مُرَخَّص,True,BOAT_RENTAL-P0100,real_CAMeL_MLE_disambiguation
+ممارسة نشاط غير مصرح,noun+noun+noun+adj,مُمارَسَة نَشاط غَيْر مُصَرَّح,True,BOAT_RENTAL-P0100,real_CAMeL_MLE_disambiguation
+تهديدا للسلامة,noun+noun,تَهْدِيد سَلامَة,True,BOAT_RENTAL-P0101,real_CAMeL_MLE_disambiguation
+للسلامة العامة,noun+adj,سَلامَة عامّ,True,BOAT_RENTAL-P0101,real_CAMeL_MLE_disambiguation
+البيئة البحرية,noun+noun,بِيئَة بَحْرِيَّة,True,BOAT_RENTAL-P0101,real_CAMeL_MLE_disambiguation
+تهديدا للسلامة العامة,noun+noun+adj,تَهْدِيد سَلامَة عامّ,True,BOAT_RENTAL-P0101,real_CAMeL_MLE_disambiguation
+عدم الامتثال,noun+noun,عَدَم ٱِمْتِثال,True,BOAT_RENTAL-P0102,real_CAMeL_MLE_disambiguation
+الامتثال للتعليمات,noun+noun,ٱِمْتِثال تَعْلِيم,True,BOAT_RENTAL-P0102,real_CAMeL_MLE_disambiguation
+للتعليمات الصادرة,noun+adj,تَعْلِيم صادِر,True,BOAT_RENTAL-P0102,real_CAMeL_MLE_disambiguation
+الجهات ذات,noun+noun,جِهَة ذات,True,BOAT_RENTAL-P0102,real_CAMeL_MLE_disambiguation
+عدم الامتثال للتعليمات,noun+noun+noun,عَدَم ٱِمْتِثال تَعْلِيم,True,BOAT_RENTAL-P0102,real_CAMeL_MLE_disambiguation
+الامتثال للتعليمات الصادرة,noun+noun+adj,ٱِمْتِثال تَعْلِيم صادِر,True,BOAT_RENTAL-P0102,real_CAMeL_MLE_disambiguation
+الجهات ذات العلاقة,noun+noun+noun,جِهَة ذات عَلاقَة,True,BOAT_RENTAL-P0102,real_CAMeL_MLE_disambiguation
+عدم الامتثال للتعليمات الصادرة,noun+noun+noun+adj,عَدَم ٱِمْتِثال تَعْلِيم صادِر,True,BOAT_RENTAL-P0102,real_CAMeL_MLE_disambiguation
+ورود شكاوي,noun+noun,وُرُود شَكْوَى,True,BOAT_RENTAL-P0103,real_CAMeL_MLE_disambiguation
+شكاوي متعددة,noun+adj,شَكْوَى مُتَعَدِّد,True,BOAT_RENTAL-P0103,real_CAMeL_MLE_disambiguation
+متعددة وموثقة,adj+noun,مُتَعَدِّد مَوْثِق,True,BOAT_RENTAL-P0103,real_CAMeL_MLE_disambiguation
+وموثقة بشان,noun+noun,مَوْثِق شَأْن,True,BOAT_RENTAL-P0103,real_CAMeL_MLE_disambiguation
+بشان مستوي,noun+noun,شَأْن مُسْتَوَى,True,BOAT_RENTAL-P0103,real_CAMeL_MLE_disambiguation
+مستوي الخدمة,noun+noun,مُسْتَوَى خِدْمَة,True,BOAT_RENTAL-P0103,real_CAMeL_MLE_disambiguation
+الخدمة بعد,noun+noun,خِدْمَة بُعْد,True,BOAT_RENTAL-P0103,real_CAMeL_MLE_disambiguation
+بعد ثبوت,noun+noun,بُعْد ثُبُوت,True,BOAT_RENTAL-P0103,real_CAMeL_MLE_disambiguation
+ثبوت صحتها,noun+noun,ثُبُوت صِحَّة,True,BOAT_RENTAL-P0103,real_CAMeL_MLE_disambiguation
+ورود شكاوي متعددة,noun+noun+adj,وُرُود شَكْوَى مُتَعَدِّد,True,BOAT_RENTAL-P0103,real_CAMeL_MLE_disambiguation
+شكاوي متعددة وموثقة,noun+adj+noun,شَكْوَى مُتَعَدِّد مَوْثِق,True,BOAT_RENTAL-P0103,real_CAMeL_MLE_disambiguation
+متعددة وموثقة بشان,adj+noun+noun,مُتَعَدِّد مَوْثِق شَأْن,True,BOAT_RENTAL-P0103,real_CAMeL_MLE_disambiguation
+وموثقة بشان مستوي,noun+noun+noun,مَوْثِق شَأْن مُسْتَوَى,True,BOAT_RENTAL-P0103,real_CAMeL_MLE_disambiguation
+بشان مستوي الخدمة,noun+noun+noun,شَأْن مُسْتَوَى خِدْمَة,True,BOAT_RENTAL-P0103,real_CAMeL_MLE_disambiguation
+مستوي الخدمة بعد,noun+noun+noun,مُسْتَوَى خِدْمَة بُعْد,True,BOAT_RENTAL-P0103,real_CAMeL_MLE_disambiguation
+الخدمة بعد ثبوت,noun+noun+noun,خِدْمَة بُعْد ثُبُوت,True,BOAT_RENTAL-P0103,real_CAMeL_MLE_disambiguation
+بعد ثبوت صحتها,noun+noun+noun,بُعْد ثُبُوت صِحَّة,True,BOAT_RENTAL-P0103,real_CAMeL_MLE_disambiguation
+ورود شكاوي متعددة وموثقة,noun+noun+adj+noun,وُرُود شَكْوَى مُتَعَدِّد مَوْثِق,True,BOAT_RENTAL-P0103,real_CAMeL_MLE_disambiguation
+شكاوي متعددة وموثقة بشان,noun+adj+noun+noun,شَكْوَى مُتَعَدِّد مَوْثِق شَأْن,True,BOAT_RENTAL-P0103,real_CAMeL_MLE_disambiguation
+متعددة وموثقة بشان مستوي,adj+noun+noun+noun,مُتَعَدِّد مَوْثِق شَأْن مُسْتَوَى,True,BOAT_RENTAL-P0103,real_CAMeL_MLE_disambiguation
+وموثقة بشان مستوي الخدمة,noun+noun+noun+noun,مَوْثِق شَأْن مُسْتَوَى خِدْمَة,True,BOAT_RENTAL-P0103,real_CAMeL_MLE_disambiguation
+بشان مستوي الخدمة بعد,noun+noun+noun+noun,شَأْن مُسْتَوَى خِدْمَة بُعْد,True,BOAT_RENTAL-P0103,real_CAMeL_MLE_disambiguation
+مستوي الخدمة بعد ثبوت,noun+noun+noun+noun,مُسْتَوَى خِدْمَة بُعْد ثُبُوت,True,BOAT_RENTAL-P0103,real_CAMeL_MLE_disambiguation
+الخدمة بعد ثبوت صحتها,noun+noun+noun+noun,خِدْمَة بُعْد ثُبُوت صِحَّة,True,BOAT_RENTAL-P0103,real_CAMeL_MLE_disambiguation
+صدور قرار,noun+noun,صُدُور قَرار,True,BOAT_RENTAL-P0104,real_CAMeL_MLE_disambiguation
+قرار بتعليق,noun+noun,قَرار تَعْلِيق,True,BOAT_RENTAL-P0104,real_CAMeL_MLE_disambiguation
+بتعليق الترخيص,noun+noun,تَعْلِيق تَرْخِيص,True,BOAT_RENTAL-P0104,real_CAMeL_MLE_disambiguation
+الهيئة مقدم,noun+noun,هَيْئَة مُقَدَّم,True,BOAT_RENTAL-P0104,real_CAMeL_MLE_disambiguation
+مقدم الطلب,noun+noun,مُقَدَّم طَلَب,True,BOAT_RENTAL-P0104,real_CAMeL_MLE_disambiguation
+الاليات المعتمدة,noun+adj,أَلْيَة مُعْتَمَد,True,BOAT_RENTAL-P0104,real_CAMeL_MLE_disambiguation
+صدور قرار بتعليق,noun+noun+noun,صُدُور قَرار تَعْلِيق,True,BOAT_RENTAL-P0104,real_CAMeL_MLE_disambiguation
+قرار بتعليق الترخيص,noun+noun+noun,قَرار تَعْلِيق تَرْخِيص,True,BOAT_RENTAL-P0104,real_CAMeL_MLE_disambiguation
+الهيئة مقدم الطلب,noun+noun+noun,هَيْئَة مُقَدَّم طَلَب,True,BOAT_RENTAL-P0104,real_CAMeL_MLE_disambiguation
+صدور قرار بتعليق الترخيص,noun+noun+noun+noun,صُدُور قَرار تَعْلِيق تَرْخِيص,True,BOAT_RENTAL-P0104,real_CAMeL_MLE_disambiguation
+لمقدم الطلب,noun+noun,مُقَدَّم طَلَب,True,BOAT_RENTAL-P0105,real_CAMeL_MLE_disambiguation
+التقدم بطلب,noun+noun,تَقَدُّم طَلَب,True,BOAT_RENTAL-P0105,real_CAMeL_MLE_disambiguation
+بطلب جديد,noun+adj,طَلَب جَدِيد,True,BOAT_RENTAL-P0105,real_CAMeL_MLE_disambiguation
+جديد بعد,adj+noun,جَدِيد بُعْد,True,BOAT_RENTAL-P0105,real_CAMeL_MLE_disambiguation
+بعد معالجة,noun+noun,بُعْد مُعالَجَة,True,BOAT_RENTAL-P0105,real_CAMeL_MLE_disambiguation
+معالجة اسباب,noun+noun,مُعالَجَة سَبَب,True,BOAT_RENTAL-P0105,real_CAMeL_MLE_disambiguation
+اسباب الرفض,noun+noun,سَبَب رَفْض,True,BOAT_RENTAL-P0105,real_CAMeL_MLE_disambiguation
+الالغاء واستيفاء,noun+noun,إِلْغاء ٱِسْتِيفاء,True,BOAT_RENTAL-P0105,real_CAMeL_MLE_disambiguation
+واستيفاء المتطلبات,noun+noun,ٱِسْتِيفاء مُتَطَلَّبات,True,BOAT_RENTAL-P0105,real_CAMeL_MLE_disambiguation
+التقدم بطلب جديد,noun+noun+adj,تَقَدُّم طَلَب جَدِيد,True,BOAT_RENTAL-P0105,real_CAMeL_MLE_disambiguation
+بطلب جديد بعد,noun+adj+noun,طَلَب جَدِيد بُعْد,True,BOAT_RENTAL-P0105,real_CAMeL_MLE_disambiguation
+جديد بعد معالجة,adj+noun+noun,جَدِيد بُعْد مُعالَجَة,True,BOAT_RENTAL-P0105,real_CAMeL_MLE_disambiguation
+بعد معالجة اسباب,noun+noun+noun,بُعْد مُعالَجَة سَبَب,True,BOAT_RENTAL-P0105,real_CAMeL_MLE_disambiguation
+معالجة اسباب الرفض,noun+noun+noun,مُعالَجَة سَبَب رَفْض,True,BOAT_RENTAL-P0105,real_CAMeL_MLE_disambiguation
+الالغاء واستيفاء المتطلبات,noun+noun+noun,إِلْغاء ٱِسْتِيفاء مُتَطَلَّبات,True,BOAT_RENTAL-P0105,real_CAMeL_MLE_disambiguation
+التقدم بطلب جديد بعد,noun+noun+adj+noun,تَقَدُّم طَلَب جَدِيد بُعْد,True,BOAT_RENTAL-P0105,real_CAMeL_MLE_disambiguation
+بطلب جديد بعد معالجة,noun+adj+noun+noun,طَلَب جَدِيد بُعْد مُعالَجَة,True,BOAT_RENTAL-P0105,real_CAMeL_MLE_disambiguation
+جديد بعد معالجة اسباب,adj+noun+noun+noun,جَدِيد بُعْد مُعالَجَة سَبَب,True,BOAT_RENTAL-P0105,real_CAMeL_MLE_disambiguation
+بعد معالجة اسباب الرفض,noun+noun+noun+noun,بُعْد مُعالَجَة سَبَب رَفْض,True,BOAT_RENTAL-P0105,real_CAMeL_MLE_disambiguation
+حال صدور,noun+noun,حال صُدُور,True,BOAT_RENTAL-P0106,real_CAMeL_MLE_disambiguation
+قرار بالغاء,noun+noun,قَرار إِلْغاء,True,BOAT_RENTAL-P0106,real_CAMeL_MLE_disambiguation
+بالغاء الترخيص,noun+noun,إِلْغاء تَرْخِيص,True,BOAT_RENTAL-P0106,real_CAMeL_MLE_disambiguation
+الترخيص ملغي,noun+adj,تَرْخِيص مُلْغَى,True,BOAT_RENTAL-P0106,real_CAMeL_MLE_disambiguation
+تاريخ اشعار,noun+noun,تارِيخ شِعْر,True,BOAT_RENTAL-P0106,real_CAMeL_MLE_disambiguation
+اشعار المرخص,noun+adj,شِعْر مُرَخَّص,True,BOAT_RENTAL-P0106,real_CAMeL_MLE_disambiguation
+مهلة مدتها,noun+noun,مُهْلَة مُدَّة,True,BOAT_RENTAL-P0106,real_CAMeL_MLE_disambiguation
+يوما للتوقف,noun+noun,يَوْم تَوَقُّف,True,BOAT_RENTAL-P0106,real_CAMeL_MLE_disambiguation
+للتوقف الكامل,noun+adj,تَوَقُّف كامِل,True,BOAT_RENTAL-P0106,real_CAMeL_MLE_disambiguation
+الهيئة مدة,noun+noun,هَيْئَة مُدَّة,True,BOAT_RENTAL-P0106,real_CAMeL_MLE_disambiguation
+اعتبارات السلامة,noun+noun,ٱِعْتِبار سَلامَة,True,BOAT_RENTAL-P0106,real_CAMeL_MLE_disambiguation
+حماية البيئة,noun+noun,حِمايَة بِيئَة,True,BOAT_RENTAL-P0106,real_CAMeL_MLE_disambiguation
+النظام العام,noun+adj,نِظام عامّ,True,BOAT_RENTAL-P0106,real_CAMeL_MLE_disambiguation
+حال صدور قرار,noun+noun+noun,حال صُدُور قَرار,True,BOAT_RENTAL-P0106,real_CAMeL_MLE_disambiguation
+صدور قرار بالغاء,noun+noun+noun,صُدُور قَرار إِلْغاء,True,BOAT_RENTAL-P0106,real_CAMeL_MLE_disambiguation
+قرار بالغاء الترخيص,noun+noun+noun,قَرار إِلْغاء تَرْخِيص,True,BOAT_RENTAL-P0106,real_CAMeL_MLE_disambiguation
+تاريخ اشعار المرخص,noun+noun+adj,تارِيخ شِعْر مُرَخَّص,True,BOAT_RENTAL-P0106,real_CAMeL_MLE_disambiguation
+يوما للتوقف الكامل,noun+noun+adj,يَوْم تَوَقُّف كامِل,True,BOAT_RENTAL-P0106,real_CAMeL_MLE_disambiguation
+حال صدور قرار بالغاء,noun+noun+noun+noun,حال صُدُور قَرار إِلْغاء,True,BOAT_RENTAL-P0106,real_CAMeL_MLE_disambiguation
+صدور قرار بالغاء الترخيص,noun+noun+noun+noun,صُدُور قَرار إِلْغاء تَرْخِيص,True,BOAT_RENTAL-P0106,real_CAMeL_MLE_disambiguation
+الغاؤه اعفاء,noun+noun,إِلْغاء إِعْفاء,True,BOAT_RENTAL-P0107,real_CAMeL_MLE_disambiguation
+اعفاء للمرخص,noun+adj,إِعْفاء مُرَخَّص,True,BOAT_RENTAL-P0107,real_CAMeL_MLE_disambiguation
+التزاماته التعاقدية,noun+adj,ٱِلْتِزام تَعاقُدِيّ,True,BOAT_RENTAL-P0107,real_CAMeL_MLE_disambiguation
+الغاؤه اعفاء للمرخص,noun+noun+adj,إِلْغاء إِعْفاء مُرَخَّص,True,BOAT_RENTAL-P0107,real_CAMeL_MLE_disambiguation
+حال انتهاء,noun+noun,حال ٱِنْتِهاء,True,BOAT_RENTAL-P0108,real_CAMeL_MLE_disambiguation
+انتهاء العلاقة,noun+noun,ٱِنْتِهاء عَلاقَة,True,BOAT_RENTAL-P0108,real_CAMeL_MLE_disambiguation
+بين مالك,noun+noun,بَيِّن مالِك,True,BOAT_RENTAL-P0108,real_CAMeL_MLE_disambiguation
+القارب واحد,noun+noun,قارِب واحِد,True,BOAT_RENTAL-P0108,real_CAMeL_MLE_disambiguation
+واحد مشغلي,noun+noun,واحِد مَشْغَل,True,BOAT_RENTAL-P0108,real_CAMeL_MLE_disambiguation
+السياحي للقارب,adj+noun,سِياحِيّ قارِب,True,BOAT_RENTAL-P0108,real_CAMeL_MLE_disambiguation
+القارب مستوفيا,noun+noun_prop,قارِب مستوفيا,True,BOAT_RENTAL-P0108,real_CAMeL_MLE_disambiguation
+مستوفيا للمتطلبات,noun_prop+noun,مستوفيا مُتَطَلَّبات,True,BOAT_RENTAL-P0108,real_CAMeL_MLE_disambiguation
+نشاط التاجير,noun+noun,نَشاط تَأْجِير,True,BOAT_RENTAL-P0108,real_CAMeL_MLE_disambiguation
+البحرية المرخص,noun+adj,بَحْرِيَّة مُرَخَّص,True,BOAT_RENTAL-P0108,real_CAMeL_MLE_disambiguation
+حال انتهاء العلاقة,noun+noun+noun,حال ٱِنْتِهاء عَلاقَة,True,BOAT_RENTAL-P0108,real_CAMeL_MLE_disambiguation
+انتهاء العلاقة التعاقدية,noun+noun+adj,ٱِنْتِهاء عَلاقَة تَعاقُدِيّ,True,BOAT_RENTAL-P0108,real_CAMeL_MLE_disambiguation
+التعاقدية بين مالك,adj+noun+noun,تَعاقُدِيّ بَيِّن مالِك,True,BOAT_RENTAL-P0108,real_CAMeL_MLE_disambiguation
+بين مالك القارب,noun+noun+noun,بَيِّن مالِك قارِب,True,BOAT_RENTAL-P0108,real_CAMeL_MLE_disambiguation
+مالك القارب واحد,noun+noun+noun,مالِك قارِب واحِد,True,BOAT_RENTAL-P0108,real_CAMeL_MLE_disambiguation
+القارب واحد مشغلي,noun+noun+noun,قارِب واحِد مَشْغَل,True,BOAT_RENTAL-P0108,real_CAMeL_MLE_disambiguation
+واحد مشغلي الانشطة,noun+noun+noun,واحِد مَشْغَل نَشاط,True,BOAT_RENTAL-P0108,real_CAMeL_MLE_disambiguation
+التاجير السياحي للقارب,noun+adj+noun,تَأْجِير سِياحِيّ قارِب,True,BOAT_RENTAL-P0108,real_CAMeL_MLE_disambiguation
+القارب مستوفيا للمتطلبات,noun+noun_prop+noun,قارِب مستوفيا مُتَطَلَّبات,True,BOAT_RENTAL-P0108,real_CAMeL_MLE_disambiguation
+الانشطة البحرية المرخص,noun+noun+adj,نَشاط بَحْرِيَّة مُرَخَّص,True,BOAT_RENTAL-P0108,real_CAMeL_MLE_disambiguation
+حال انتهاء العلاقة التعاقدية,noun+noun+noun+adj,حال ٱِنْتِهاء عَلاقَة تَعاقُدِيّ,True,BOAT_RENTAL-P0108,real_CAMeL_MLE_disambiguation
+انتهاء العلاقة التعاقدية بين,noun+noun+adj+noun,ٱِنْتِهاء عَلاقَة تَعاقُدِيّ بَيِّن,True,BOAT_RENTAL-P0108,real_CAMeL_MLE_disambiguation
+العلاقة التعاقدية بين مالك,noun+adj+noun+noun,عَلاقَة تَعاقُدِيّ بَيِّن مالِك,True,BOAT_RENTAL-P0108,real_CAMeL_MLE_disambiguation
+التعاقدية بين مالك القارب,adj+noun+noun+noun,تَعاقُدِيّ بَيِّن مالِك قارِب,True,BOAT_RENTAL-P0108,real_CAMeL_MLE_disambiguation
+بين مالك القارب واحد,noun+noun+noun+noun,بَيِّن مالِك قارِب واحِد,True,BOAT_RENTAL-P0108,real_CAMeL_MLE_disambiguation
+مالك القارب واحد مشغلي,noun+noun+noun+noun,مالِك قارِب واحِد مَشْغَل,True,BOAT_RENTAL-P0108,real_CAMeL_MLE_disambiguation
+القارب واحد مشغلي الانشطة,noun+noun+noun+noun,قارِب واحِد مَشْغَل نَشاط,True,BOAT_RENTAL-P0108,real_CAMeL_MLE_disambiguation
+واحد مشغلي الانشطة البحرية,noun+noun+noun+noun,واحِد مَشْغَل نَشاط بَحْرِيَّة,True,BOAT_RENTAL-P0108,real_CAMeL_MLE_disambiguation
+ترخيص التاجير السياحي للقارب,noun+noun+adj+noun,تَرْخِيص تَأْجِير سِياحِيّ قارِب,True,BOAT_RENTAL-P0108,real_CAMeL_MLE_disambiguation
+مشغل الانشطة البحرية المرخص,noun+noun+noun+adj,مَشْغَل نَشاط بَحْرِيَّة مُرَخَّص,True,BOAT_RENTAL-P0108,real_CAMeL_MLE_disambiguation
+البحرية التقدم,noun+noun,بَحْرِيَّة تَقَدُّم,True,BOAT_RENTAL-P0109,real_CAMeL_MLE_disambiguation
+بطلب لتعديل,noun+noun,طَلَب تَعْدِيل,True,BOAT_RENTAL-P0109,real_CAMeL_MLE_disambiguation
+لتعديل الترخيص,noun+noun,تَعْدِيل تَرْخِيص,True,BOAT_RENTAL-P0109,real_CAMeL_MLE_disambiguation
+حال تغيير,noun+noun,حال تَغْيِير,True,BOAT_RENTAL-P0109,real_CAMeL_MLE_disambiguation
+تغيير العنوان,noun+noun,تَغْيِير عُنْوان,True,BOAT_RENTAL-P0109,real_CAMeL_MLE_disambiguation
+تعديل الخدمات,noun+noun,تَعْدِيل خِدْمَة,True,BOAT_RENTAL-P0109,real_CAMeL_MLE_disambiguation
+الخدمات المقدمة,noun+adj,خِدْمَة مُقَدَّم,True,BOAT_RENTAL-P0109,real_CAMeL_MLE_disambiguation
+التعديل لاستيفاء,noun+noun,تَعْدِيل ٱِسْتِيفاء,True,BOAT_RENTAL-P0109,real_CAMeL_MLE_disambiguation
+لاستيفاء جميع,noun+noun,ٱِسْتِيفاء جَمِيع,True,BOAT_RENTAL-P0109,real_CAMeL_MLE_disambiguation
+الانشطة البحرية التقدم,noun+noun+noun,نَشاط بَحْرِيَّة تَقَدُّم,True,BOAT_RENTAL-P0109,real_CAMeL_MLE_disambiguation
+البحرية التقدم بطلب,noun+noun+noun,بَحْرِيَّة تَقَدُّم طَلَب,True,BOAT_RENTAL-P0109,real_CAMeL_MLE_disambiguation
+التقدم بطلب لتعديل,noun+noun+noun,تَقَدُّم طَلَب تَعْدِيل,True,BOAT_RENTAL-P0109,real_CAMeL_MLE_disambiguation
+بطلب لتعديل الترخيص,noun+noun+noun,طَلَب تَعْدِيل تَرْخِيص,True,BOAT_RENTAL-P0109,real_CAMeL_MLE_disambiguation
+حال تغيير العنوان,noun+noun+noun,حال تَغْيِير عُنْوان,True,BOAT_RENTAL-P0109,real_CAMeL_MLE_disambiguation
+تعديل الخدمات المقدمة,noun+noun+adj,تَعْدِيل خِدْمَة مُقَدَّم,True,BOAT_RENTAL-P0109,real_CAMeL_MLE_disambiguation
+التعديل لاستيفاء جميع,noun+noun+noun,تَعْدِيل ٱِسْتِيفاء جَمِيع,True,BOAT_RENTAL-P0109,real_CAMeL_MLE_disambiguation
+لاستيفاء جميع المتطلبات,noun+noun+noun,ٱِسْتِيفاء جَمِيع مُتَطَلَّبات,True,BOAT_RENTAL-P0109,real_CAMeL_MLE_disambiguation
+مشغل الانشطة البحرية التقدم,noun+noun+noun+noun,مَشْغَل نَشاط بَحْرِيَّة تَقَدُّم,True,BOAT_RENTAL-P0109,real_CAMeL_MLE_disambiguation
+الانشطة البحرية التقدم بطلب,noun+noun+noun+noun,نَشاط بَحْرِيَّة تَقَدُّم طَلَب,True,BOAT_RENTAL-P0109,real_CAMeL_MLE_disambiguation
+البحرية التقدم بطلب لتعديل,noun+noun+noun+noun,بَحْرِيَّة تَقَدُّم طَلَب تَعْدِيل,True,BOAT_RENTAL-P0109,real_CAMeL_MLE_disambiguation
+التقدم بطلب لتعديل الترخيص,noun+noun+noun+noun,تَقَدُّم طَلَب تَعْدِيل تَرْخِيص,True,BOAT_RENTAL-P0109,real_CAMeL_MLE_disambiguation
+التعديل لاستيفاء جميع المتطلبات,noun+noun+noun+noun,تَعْدِيل ٱِسْتِيفاء جَمِيع مُتَطَلَّبات,True,BOAT_RENTAL-P0109,real_CAMeL_MLE_disambiguation
+المادة الثامنة,noun+adj,مادَّة ثامِن,True,BOAT_RENTAL-P0110,real_CAMeL_MLE_disambiguation
+الثامنة متطلبات,adj+noun,ثامِن مُتَطَلَّبات,True,BOAT_RENTAL-P0110,real_CAMeL_MLE_disambiguation
+متطلبات قارب,noun+noun,مُتَطَلَّبات قارِب,True,BOAT_RENTAL-P0110,real_CAMeL_MLE_disambiguation
+النزهة والانشطة,noun+noun,نُزْهَة نَشاط,True,BOAT_RENTAL-P0110,real_CAMeL_MLE_disambiguation
+والانشطة والخدمات,noun+noun,نَشاط خِدْمَة,True,BOAT_RENTAL-P0110,real_CAMeL_MLE_disambiguation
+والخدمات السياحية,noun+adj,خِدْمَة سِياحِيّ,True,BOAT_RENTAL-P0110,real_CAMeL_MLE_disambiguation
+المادة الثامنة متطلبات,noun+adj+noun,مادَّة ثامِن مُتَطَلَّبات,True,BOAT_RENTAL-P0110,real_CAMeL_MLE_disambiguation
+الثامنة متطلبات قارب,adj+noun+noun,ثامِن مُتَطَلَّبات قارِب,True,BOAT_RENTAL-P0110,real_CAMeL_MLE_disambiguation
+متطلبات قارب النزهة,noun+noun+noun,مُتَطَلَّبات قارِب نُزْهَة,True,BOAT_RENTAL-P0110,real_CAMeL_MLE_disambiguation
+قارب النزهة والانشطة,noun+noun+noun,قارِب نُزْهَة نَشاط,True,BOAT_RENTAL-P0110,real_CAMeL_MLE_disambiguation
+النزهة والانشطة والخدمات,noun+noun+noun,نُزْهَة نَشاط خِدْمَة,True,BOAT_RENTAL-P0110,real_CAMeL_MLE_disambiguation
+والانشطة والخدمات السياحية,noun+noun+adj,نَشاط خِدْمَة سِياحِيّ,True,BOAT_RENTAL-P0110,real_CAMeL_MLE_disambiguation
+المادة الثامنة متطلبات قارب,noun+adj+noun+noun,مادَّة ثامِن مُتَطَلَّبات قارِب,True,BOAT_RENTAL-P0110,real_CAMeL_MLE_disambiguation
+الثامنة متطلبات قارب النزهة,adj+noun+noun+noun,ثامِن مُتَطَلَّبات قارِب نُزْهَة,True,BOAT_RENTAL-P0110,real_CAMeL_MLE_disambiguation
+متطلبات قارب النزهة والانشطة,noun+noun+noun+noun,مُتَطَلَّبات قارِب نُزْهَة نَشاط,True,BOAT_RENTAL-P0110,real_CAMeL_MLE_disambiguation
+قارب النزهة والانشطة والخدمات,noun+noun+noun+noun,قارِب نُزْهَة نَشاط خِدْمَة,True,BOAT_RENTAL-P0110,real_CAMeL_MLE_disambiguation
+النزهة والانشطة والخدمات السياحية,noun+noun+noun+adj,نُزْهَة نَشاط خِدْمَة سِياحِيّ,True,BOAT_RENTAL-P0110,real_CAMeL_MLE_disambiguation
+والخدمات المقدمة,noun+adj,خِدْمَة مُقَدَّم,True,BOAT_RENTAL-P0111,real_CAMeL_MLE_disambiguation
+المقدمة ضمن,adj+noun,مُقَدَّم ضِمْن,True,BOAT_RENTAL-P0111,real_CAMeL_MLE_disambiguation
+ضمن نشاط,noun+noun,ضِمْن نَشاط,True,BOAT_RENTAL-P0111,real_CAMeL_MLE_disambiguation
+والانشطة والخدمات المقدمة,noun+noun+adj,نَشاط خِدْمَة مُقَدَّم,True,BOAT_RENTAL-P0111,real_CAMeL_MLE_disambiguation
+والخدمات المقدمة ضمن,noun+adj+noun,خِدْمَة مُقَدَّم ضِمْن,True,BOAT_RENTAL-P0111,real_CAMeL_MLE_disambiguation
+المقدمة ضمن نشاط,adj+noun+noun,مُقَدَّم ضِمْن نَشاط,True,BOAT_RENTAL-P0111,real_CAMeL_MLE_disambiguation
+ضمن نشاط التاجير,noun+noun+noun,ضِمْن نَشاط تَأْجِير,True,BOAT_RENTAL-P0111,real_CAMeL_MLE_disambiguation
+النزهة والانشطة والخدمات المقدمة,noun+noun+noun+adj,نُزْهَة نَشاط خِدْمَة مُقَدَّم,True,BOAT_RENTAL-P0111,real_CAMeL_MLE_disambiguation
+والانشطة والخدمات المقدمة ضمن,noun+noun+adj+noun,نَشاط خِدْمَة مُقَدَّم ضِمْن,True,BOAT_RENTAL-P0111,real_CAMeL_MLE_disambiguation
+والخدمات المقدمة ضمن نشاط,noun+adj+noun+noun,خِدْمَة مُقَدَّم ضِمْن نَشاط,True,BOAT_RENTAL-P0111,real_CAMeL_MLE_disambiguation
+المقدمة ضمن نشاط التاجير,adj+noun+noun+noun,مُقَدَّم ضِمْن نَشاط تَأْجِير,True,BOAT_RENTAL-P0111,real_CAMeL_MLE_disambiguation
+الجاهزية والنظافة,noun+noun,جاهِزِيَّة نَظافَة,True,BOAT_RENTAL-P0113,real_CAMeL_MLE_disambiguation
+مظهره العام,noun+adj,مَظْهَر عامّ,True,BOAT_RENTAL-P0113,real_CAMeL_MLE_disambiguation
+طبيعة النشاط,noun+noun,طَبِيعَة نَشاط,True,BOAT_RENTAL-P0113,real_CAMeL_MLE_disambiguation
+النشاط السياحي,noun+adj,نَشاط سِياحِيّ,True,BOAT_RENTAL-P0113,real_CAMeL_MLE_disambiguation
+طبيعة النشاط السياحي,noun+noun+adj,طَبِيعَة نَشاط سِياحِيّ,True,BOAT_RENTAL-P0113,real_CAMeL_MLE_disambiguation
+المرافق والتجهيزات,adj+noun,مُرافِق تَجْهِيز,True,BOAT_RENTAL-P0114,real_CAMeL_MLE_disambiguation
+والتجهيزات الاساسية,noun+adj,تَجْهِيز أَساسِيّ,True,BOAT_RENTAL-P0114,real_CAMeL_MLE_disambiguation
+الاساسية المناسبة,adj+noun,أَساسِيّ مُناسَبَة,True,BOAT_RENTAL-P0114,real_CAMeL_MLE_disambiguation
+المناسبة لراحة,noun+noun,مُناسَبَة راحَة,True,BOAT_RENTAL-P0114,real_CAMeL_MLE_disambiguation
+لراحة المستفيدين,noun+noun,راحَة مُسْتَفِيد,True,BOAT_RENTAL-P0114,real_CAMeL_MLE_disambiguation
+نوع القارب,noun+noun,نَوْع قارِب,True,BOAT_RENTAL-P0114,real_CAMeL_MLE_disambiguation
+القارب ومدة,noun+noun,قارِب مُدَّة,True,BOAT_RENTAL-P0114,real_CAMeL_MLE_disambiguation
+ومدة الرحلة,noun+noun,مُدَّة رِحْلَة,True,BOAT_RENTAL-P0114,real_CAMeL_MLE_disambiguation
+الرحلة وطبيعة,noun+noun,رِحْلَة طَبِيعَة,True,BOAT_RENTAL-P0114,real_CAMeL_MLE_disambiguation
+وطبيعة النشاط,noun+noun,طَبِيعَة نَشاط,True,BOAT_RENTAL-P0114,real_CAMeL_MLE_disambiguation
+المرافق والتجهيزات الاساسية,adj+noun+adj,مُرافِق تَجْهِيز أَساسِيّ,True,BOAT_RENTAL-P0114,real_CAMeL_MLE_disambiguation
+والتجهيزات الاساسية المناسبة,noun+adj+noun,تَجْهِيز أَساسِيّ مُناسَبَة,True,BOAT_RENTAL-P0114,real_CAMeL_MLE_disambiguation
+الاساسية المناسبة لراحة,adj+noun+noun,أَساسِيّ مُناسَبَة راحَة,True,BOAT_RENTAL-P0114,real_CAMeL_MLE_disambiguation
+المناسبة لراحة المستفيدين,noun+noun+noun,مُناسَبَة راحَة مُسْتَفِيد,True,BOAT_RENTAL-P0114,real_CAMeL_MLE_disambiguation
+نوع القارب ومدة,noun+noun+noun,نَوْع قارِب مُدَّة,True,BOAT_RENTAL-P0114,real_CAMeL_MLE_disambiguation
+القارب ومدة الرحلة,noun+noun+noun,قارِب مُدَّة رِحْلَة,True,BOAT_RENTAL-P0114,real_CAMeL_MLE_disambiguation
+ومدة الرحلة وطبيعة,noun+noun+noun,مُدَّة رِحْلَة طَبِيعَة,True,BOAT_RENTAL-P0114,real_CAMeL_MLE_disambiguation
+الرحلة وطبيعة النشاط,noun+noun+noun,رِحْلَة طَبِيعَة نَشاط,True,BOAT_RENTAL-P0114,real_CAMeL_MLE_disambiguation
+المرافق والتجهيزات الاساسية المناسبة,adj+noun+adj+noun,مُرافِق تَجْهِيز أَساسِيّ مُناسَبَة,True,BOAT_RENTAL-P0114,real_CAMeL_MLE_disambiguation
+والتجهيزات الاساسية المناسبة لراحة,noun+adj+noun+noun,تَجْهِيز أَساسِيّ مُناسَبَة راحَة,True,BOAT_RENTAL-P0114,real_CAMeL_MLE_disambiguation
+الاساسية المناسبة لراحة المستفيدين,adj+noun+noun+noun,أَساسِيّ مُناسَبَة راحَة مُسْتَفِيد,True,BOAT_RENTAL-P0114,real_CAMeL_MLE_disambiguation
+نوع القارب ومدة الرحلة,noun+noun+noun+noun,نَوْع قارِب مُدَّة رِحْلَة,True,BOAT_RENTAL-P0114,real_CAMeL_MLE_disambiguation
+القارب ومدة الرحلة وطبيعة,noun+noun+noun+noun,قارِب مُدَّة رِحْلَة طَبِيعَة,True,BOAT_RENTAL-P0114,real_CAMeL_MLE_disambiguation
+ومدة الرحلة وطبيعة النشاط,noun+noun+noun+noun,مُدَّة رِحْلَة طَبِيعَة نَشاط,True,BOAT_RENTAL-P0114,real_CAMeL_MLE_disambiguation
+طوال مدة,adj+noun,طَوِيل مُدَّة,True,BOAT_RENTAL-P0115,real_CAMeL_MLE_disambiguation
+مدة الرحلة,noun+noun,مُدَّة رِحْلَة,True,BOAT_RENTAL-P0115,real_CAMeL_MLE_disambiguation
+مستوي مناسب,noun+adj,مُسْتَوَى مُناسِب,True,BOAT_RENTAL-P0115,real_CAMeL_MLE_disambiguation
+نظافة القارب,noun+noun,نَظافَة قارِب,True,BOAT_RENTAL-P0115,real_CAMeL_MLE_disambiguation
+القارب وراحة,noun+noun,قارِب راحَة,True,BOAT_RENTAL-P0115,real_CAMeL_MLE_disambiguation
+وراحة المستفيدين,noun+noun,راحَة مُسْتَفِيد,True,BOAT_RENTAL-P0115,real_CAMeL_MLE_disambiguation
+المستفيدين وجودة,noun+noun,مُسْتَفِيد جُودَة,True,BOAT_RENTAL-P0115,real_CAMeL_MLE_disambiguation
+وجودة الخدمة,noun+noun,جُودَة خِدْمَة,True,BOAT_RENTAL-P0115,real_CAMeL_MLE_disambiguation
+طوال مدة الرحلة,adj+noun+noun,طَوِيل مُدَّة رِحْلَة,True,BOAT_RENTAL-P0115,real_CAMeL_MLE_disambiguation
+نظافة القارب وراحة,noun+noun+noun,نَظافَة قارِب راحَة,True,BOAT_RENTAL-P0115,real_CAMeL_MLE_disambiguation
+القارب وراحة المستفيدين,noun+noun+noun,قارِب راحَة مُسْتَفِيد,True,BOAT_RENTAL-P0115,real_CAMeL_MLE_disambiguation
+وراحة المستفيدين وجودة,noun+noun+noun,راحَة مُسْتَفِيد جُودَة,True,BOAT_RENTAL-P0115,real_CAMeL_MLE_disambiguation
+المستفيدين وجودة الخدمة,noun+noun+noun,مُسْتَفِيد جُودَة خِدْمَة,True,BOAT_RENTAL-P0115,real_CAMeL_MLE_disambiguation
+نظافة القارب وراحة المستفيدين,noun+noun+noun+noun,نَظافَة قارِب راحَة مُسْتَفِيد,True,BOAT_RENTAL-P0115,real_CAMeL_MLE_disambiguation
+القارب وراحة المستفيدين وجودة,noun+noun+noun+noun,قارِب راحَة مُسْتَفِيد جُودَة,True,BOAT_RENTAL-P0115,real_CAMeL_MLE_disambiguation
+وراحة المستفيدين وجودة الخدمة,noun+noun+noun+noun,راحَة مُسْتَفِيد جُودَة خِدْمَة,True,BOAT_RENTAL-P0115,real_CAMeL_MLE_disambiguation
+اسم القارب,noun+noun,ٱِسْم قارِب,True,BOAT_RENTAL-P0116,real_CAMeL_MLE_disambiguation
+وسيلة التعريف,noun+noun,وَسِيلَة تَعْرِيف,True,BOAT_RENTAL-P0116,real_CAMeL_MLE_disambiguation
+بيانات المشغل,noun+noun,بَيان مَشْغَل,True,BOAT_RENTAL-P0116,real_CAMeL_MLE_disambiguation
+المشغل واضحة,noun+adj,مَشْغَل واضِح,True,BOAT_RENTAL-P0116,real_CAMeL_MLE_disambiguation
+بيانات المشغل واضحة,noun+noun+adj,بَيان مَشْغَل واضِح,True,BOAT_RENTAL-P0116,real_CAMeL_MLE_disambiguation
+الانشطة والخدمات,noun+noun,نَشاط خِدْمَة,True,BOAT_RENTAL-P0117,real_CAMeL_MLE_disambiguation
+الانشطة والخدمات السياحية,noun+noun+adj,نَشاط خِدْمَة سِياحِيّ,True,BOAT_RENTAL-P0117,real_CAMeL_MLE_disambiguation
+القارب ملائما,noun+adj,قارِب مُلائِم,True,BOAT_RENTAL-P0118,real_CAMeL_MLE_disambiguation
+ملائما للانشطة,adj+noun,مُلائِم نَشاط,True,BOAT_RENTAL-P0118,real_CAMeL_MLE_disambiguation
+للانشطة والخدمات,noun+noun,نَشاط خِدْمَة,True,BOAT_RENTAL-P0118,real_CAMeL_MLE_disambiguation
+والخدمات المعلن,noun+adj,خِدْمَة مُعْلَن,True,BOAT_RENTAL-P0118,real_CAMeL_MLE_disambiguation
+قبل تقديمها,noun+noun,قِبَل تَقْدِيم,True,BOAT_RENTAL-P0118,real_CAMeL_MLE_disambiguation
+تقديمها للمستفيدين,noun+noun,تَقْدِيم مُسْتَفِيد,True,BOAT_RENTAL-P0118,real_CAMeL_MLE_disambiguation
+القارب ملائما للانشطة,noun+adj+noun,قارِب مُلائِم نَشاط,True,BOAT_RENTAL-P0118,real_CAMeL_MLE_disambiguation
+ملائما للانشطة والخدمات,adj+noun+noun,مُلائِم نَشاط خِدْمَة,True,BOAT_RENTAL-P0118,real_CAMeL_MLE_disambiguation
+للانشطة والخدمات المعلن,noun+noun+adj,نَشاط خِدْمَة مُعْلَن,True,BOAT_RENTAL-P0118,real_CAMeL_MLE_disambiguation
+قبل تقديمها للمستفيدين,noun+noun+noun,قِبَل تَقْدِيم مُسْتَفِيد,True,BOAT_RENTAL-P0118,real_CAMeL_MLE_disambiguation
+القارب ملائما للانشطة والخدمات,noun+adj+noun+noun,قارِب مُلائِم نَشاط خِدْمَة,True,BOAT_RENTAL-P0118,real_CAMeL_MLE_disambiguation
+ملائما للانشطة والخدمات المعلن,adj+noun+noun+adj,مُلائِم نَشاط خِدْمَة مُعْلَن,True,BOAT_RENTAL-P0118,real_CAMeL_MLE_disambiguation
+التجهيزات الخاصة,noun+adj,تَجْهِيز خاصّ,True,BOAT_RENTAL-P0119,real_CAMeL_MLE_disambiguation
+الخاصة بالانشطة,adj+noun,خاصّ نَشاط,True,BOAT_RENTAL-P0119,real_CAMeL_MLE_disambiguation
+بالانشطة والخدمات,noun+noun,نَشاط خِدْمَة,True,BOAT_RENTAL-P0119,real_CAMeL_MLE_disambiguation
+متن القارب,noun+noun,مَتْن قارِب,True,BOAT_RENTAL-P0119,real_CAMeL_MLE_disambiguation
+طبيعتها ومدة,noun+noun,طَبِيعَة مُدَّة,True,BOAT_RENTAL-P0119,real_CAMeL_MLE_disambiguation
+القوائم المرجعية,noun+noun,قائِمَة مَرْجِعِيَّة,True,BOAT_RENTAL-P0119,real_CAMeL_MLE_disambiguation
+قوائم التحقق,noun+noun,قائِمَة تَحَقُّق,True,BOAT_RENTAL-P0119,real_CAMeL_MLE_disambiguation
+التحقق المعتمدة,noun+adj,تَحَقُّق مُعْتَمَد,True,BOAT_RENTAL-P0119,real_CAMeL_MLE_disambiguation
+المعتمدة ودون,adj+noun,مُعْتَمَد دُون,True,BOAT_RENTAL-P0119,real_CAMeL_MLE_disambiguation
+ودون اخلال,noun+noun,دُون إِخْلال,True,BOAT_RENTAL-P0119,real_CAMeL_MLE_disambiguation
+ضوابط صادرة,noun+adj,ضابِط صادِر,True,BOAT_RENTAL-P0119,real_CAMeL_MLE_disambiguation
+الجهات المختصة,noun+noun,جِهَة مُخْتَصّ,True,BOAT_RENTAL-P0119,real_CAMeL_MLE_disambiguation
+المختصة بحسب,noun+noun,مُخْتَصّ حَسَب,True,BOAT_RENTAL-P0119,real_CAMeL_MLE_disambiguation
+بحسب طبيعة,noun+noun,حَسَب طَبِيعَة,True,BOAT_RENTAL-P0119,real_CAMeL_MLE_disambiguation
+التجهيزات الخاصة بالانشطة,noun+adj+noun,تَجْهِيز خاصّ نَشاط,True,BOAT_RENTAL-P0119,real_CAMeL_MLE_disambiguation
+الخاصة بالانشطة والخدمات,adj+noun+noun,خاصّ نَشاط خِدْمَة,True,BOAT_RENTAL-P0119,real_CAMeL_MLE_disambiguation
+بالانشطة والخدمات المقدمة,noun+noun+adj,نَشاط خِدْمَة مُقَدَّم,True,BOAT_RENTAL-P0119,real_CAMeL_MLE_disambiguation
+طبيعتها ومدة الرحلة,noun+noun+noun,طَبِيعَة مُدَّة رِحْلَة,True,BOAT_RENTAL-P0119,real_CAMeL_MLE_disambiguation
+قوائم التحقق المعتمدة,noun+noun+adj,قائِمَة تَحَقُّق مُعْتَمَد,True,BOAT_RENTAL-P0119,real_CAMeL_MLE_disambiguation
+التحقق المعتمدة ودون,noun+adj+noun,تَحَقُّق مُعْتَمَد دُون,True,BOAT_RENTAL-P0119,real_CAMeL_MLE_disambiguation
+المعتمدة ودون اخلال,adj+noun+noun,مُعْتَمَد دُون إِخْلال,True,BOAT_RENTAL-P0119,real_CAMeL_MLE_disambiguation
+الجهات المختصة بحسب,noun+noun+noun,جِهَة مُخْتَصّ حَسَب,True,BOAT_RENTAL-P0119,real_CAMeL_MLE_disambiguation
+المختصة بحسب طبيعة,noun+noun+noun,مُخْتَصّ حَسَب طَبِيعَة,True,BOAT_RENTAL-P0119,real_CAMeL_MLE_disambiguation
+بحسب طبيعة النشاط,noun+noun+noun,حَسَب طَبِيعَة نَشاط,True,BOAT_RENTAL-P0119,real_CAMeL_MLE_disambiguation
+التجهيزات الخاصة بالانشطة والخدمات,noun+adj+noun+noun,تَجْهِيز خاصّ نَشاط خِدْمَة,True,BOAT_RENTAL-P0119,real_CAMeL_MLE_disambiguation
+الخاصة بالانشطة والخدمات المقدمة,adj+noun+noun+adj,خاصّ نَشاط خِدْمَة مُقَدَّم,True,BOAT_RENTAL-P0119,real_CAMeL_MLE_disambiguation
+قوائم التحقق المعتمدة ودون,noun+noun+adj+noun,قائِمَة تَحَقُّق مُعْتَمَد دُون,True,BOAT_RENTAL-P0119,real_CAMeL_MLE_disambiguation
+التحقق المعتمدة ودون اخلال,noun+adj+noun+noun,تَحَقُّق مُعْتَمَد دُون إِخْلال,True,BOAT_RENTAL-P0119,real_CAMeL_MLE_disambiguation
+الجهات المختصة بحسب طبيعة,noun+noun+noun+noun,جِهَة مُخْتَصّ حَسَب طَبِيعَة,True,BOAT_RENTAL-P0119,real_CAMeL_MLE_disambiguation
+المختصة بحسب طبيعة النشاط,noun+noun+noun+noun,مُخْتَصّ حَسَب طَبِيعَة نَشاط,True,BOAT_RENTAL-P0119,real_CAMeL_MLE_disambiguation
+المادة التاسعة,noun+adj,مادَّة تاسِع,True,BOAT_RENTAL-P0120,real_CAMeL_MLE_disambiguation
+التاسعة التزامات,adj+noun,تاسِع ٱِلْتِزام,True,BOAT_RENTAL-P0120,real_CAMeL_MLE_disambiguation
+التزامات مشغل,noun+noun,ٱِلْتِزام مَشْغَل,True,BOAT_RENTAL-P0120,real_CAMeL_MLE_disambiguation
+بممارسة نشاط,noun+noun,مُمارَسَة نَشاط,True,BOAT_RENTAL-P0120,real_CAMeL_MLE_disambiguation
+المادة التاسعة التزامات,noun+adj+noun,مادَّة تاسِع ٱِلْتِزام,True,BOAT_RENTAL-P0120,real_CAMeL_MLE_disambiguation
+التاسعة التزامات مشغل,adj+noun+noun,تاسِع ٱِلْتِزام مَشْغَل,True,BOAT_RENTAL-P0120,real_CAMeL_MLE_disambiguation
+التزامات مشغل الانشطة,noun+noun+noun,ٱِلْتِزام مَشْغَل نَشاط,True,BOAT_RENTAL-P0120,real_CAMeL_MLE_disambiguation
+بممارسة نشاط تاجير,noun+noun+noun,مُمارَسَة نَشاط تَأْجِير,True,BOAT_RENTAL-P0120,real_CAMeL_MLE_disambiguation
+المادة التاسعة التزامات مشغل,noun+adj+noun+noun,مادَّة تاسِع ٱِلْتِزام مَشْغَل,True,BOAT_RENTAL-P0120,real_CAMeL_MLE_disambiguation
+التاسعة التزامات مشغل الانشطة,adj+noun+noun+noun,تاسِع ٱِلْتِزام مَشْغَل نَشاط,True,BOAT_RENTAL-P0120,real_CAMeL_MLE_disambiguation
+التزامات مشغل الانشطة البحرية,noun+noun+noun+noun,ٱِلْتِزام مَشْغَل نَشاط بَحْرِيَّة,True,BOAT_RENTAL-P0120,real_CAMeL_MLE_disambiguation
+بممارسة نشاط تاجير قوارب,noun+noun+noun+noun,مُمارَسَة نَشاط تَأْجِير قارِب,True,BOAT_RENTAL-P0120,real_CAMeL_MLE_disambiguation
+النزهة بالامتثال,noun+noun,نُزْهَة ٱِمْتِثال,True,BOAT_RENTAL-P0121,real_CAMeL_MLE_disambiguation
+بالامتثال بجميع,noun+noun,ٱِمْتِثال جَمِيع,True,BOAT_RENTAL-P0121,real_CAMeL_MLE_disambiguation
+والتعليمات الصادرة,noun+adj,تَعْلِيم صادِر,True,BOAT_RENTAL-P0121,real_CAMeL_MLE_disambiguation
+العلاقة والمعمول,noun+adj,عَلاقَة مَعْمُول,True,BOAT_RENTAL-P0121,real_CAMeL_MLE_disambiguation
+المملكة ودون,noun+noun,مَمْلَكَة دُون,True,BOAT_RENTAL-P0121,real_CAMeL_MLE_disambiguation
+النحو الاتي,noun+noun,نَحْو آتِي,True,BOAT_RENTAL-P0121,real_CAMeL_MLE_disambiguation
+قوارب النزهة بالامتثال,noun+noun+noun,قارِب نُزْهَة ٱِمْتِثال,True,BOAT_RENTAL-P0121,real_CAMeL_MLE_disambiguation
+النزهة بالامتثال بجميع,noun+noun+noun,نُزْهَة ٱِمْتِثال جَمِيع,True,BOAT_RENTAL-P0121,real_CAMeL_MLE_disambiguation
+بالامتثال بجميع الانظمة,noun+noun+noun,ٱِمْتِثال جَمِيع نِظام,True,BOAT_RENTAL-P0121,real_CAMeL_MLE_disambiguation
+واللوائح والتعليمات الصادرة,noun+noun+adj,لائِحَة تَعْلِيم صادِر,True,BOAT_RENTAL-P0121,real_CAMeL_MLE_disambiguation
+ذات العلاقة والمعمول,noun+noun+adj,ذات عَلاقَة مَعْمُول,True,BOAT_RENTAL-P0121,real_CAMeL_MLE_disambiguation
+المملكة ودون اخلال,noun+noun+noun,مَمْلَكَة دُون إِخْلال,True,BOAT_RENTAL-P0121,real_CAMeL_MLE_disambiguation
+تاجير قوارب النزهة بالامتثال,noun+noun+noun+noun,تَأْجِير قارِب نُزْهَة ٱِمْتِثال,True,BOAT_RENTAL-P0121,real_CAMeL_MLE_disambiguation
+قوارب النزهة بالامتثال بجميع,noun+noun+noun+noun,قارِب نُزْهَة ٱِمْتِثال جَمِيع,True,BOAT_RENTAL-P0121,real_CAMeL_MLE_disambiguation
+النزهة بالامتثال بجميع الانظمة,noun+noun+noun+noun,نُزْهَة ٱِمْتِثال جَمِيع نِظام,True,BOAT_RENTAL-P0121,real_CAMeL_MLE_disambiguation
+بالامتثال بجميع الانظمة واللوائح,noun+noun+noun+noun,ٱِمْتِثال جَمِيع نِظام لائِحَة,True,BOAT_RENTAL-P0121,real_CAMeL_MLE_disambiguation
+الانظمة واللوائح والتعليمات الصادرة,noun+noun+noun+adj,نِظام لائِحَة تَعْلِيم صادِر,True,BOAT_RENTAL-P0121,real_CAMeL_MLE_disambiguation
+الجهات ذات العلاقة والمعمول,noun+noun+noun+adj,جِهَة ذات عَلاقَة مَعْمُول,True,BOAT_RENTAL-P0121,real_CAMeL_MLE_disambiguation
+نطاق الترخيص,noun+noun,نِطاق تَرْخِيص,True,BOAT_RENTAL-P0123,real_CAMeL_MLE_disambiguation
+الترخيص الصادر,noun+adj,تَرْخِيص صادِر,True,BOAT_RENTAL-P0123,real_CAMeL_MLE_disambiguation
+الهيئة عدم,noun+noun,هَيْئَة عَدَم,True,BOAT_RENTAL-P0123,real_CAMeL_MLE_disambiguation
+عدم تقديم,noun+noun,عَدَم تَقْدِيم,True,BOAT_RENTAL-P0123,real_CAMeL_MLE_disambiguation
+الانشطة غير,noun+noun,نَشاط غَيْر,True,BOAT_RENTAL-P0123,real_CAMeL_MLE_disambiguation
+غير المصرح,noun+adj,غَيْر مُصَرَّح,True,BOAT_RENTAL-P0123,real_CAMeL_MLE_disambiguation
+نطاق الترخيص الصادر,noun+noun+adj,نِطاق تَرْخِيص صادِر,True,BOAT_RENTAL-P0123,real_CAMeL_MLE_disambiguation
+الهيئة عدم تقديم,noun+noun+noun,هَيْئَة عَدَم تَقْدِيم,True,BOAT_RENTAL-P0123,real_CAMeL_MLE_disambiguation
+الانشطة غير المصرح,noun+noun+adj,نَشاط غَيْر مُصَرَّح,True,BOAT_RENTAL-P0123,real_CAMeL_MLE_disambiguation
+الهيئة وتمكين,noun+noun,هَيْئَة تَمْكِين,True,BOAT_RENTAL-P0124,real_CAMeL_MLE_disambiguation
+وتمكين ممثليها,noun+noun,تَمْكِين مُمَثِّل,True,BOAT_RENTAL-P0124,real_CAMeL_MLE_disambiguation
+اداء مهامهم,noun+noun,أَداء مَهَمَّة,True,BOAT_RENTAL-P0124,real_CAMeL_MLE_disambiguation
+الهيئة وتمكين ممثليها,noun+noun+noun,هَيْئَة تَمْكِين مُمَثِّل,True,BOAT_RENTAL-P0124,real_CAMeL_MLE_disambiguation
+السياحية بالارتباط,adj+noun,سِياحِيّ ٱِرْتِباط,True,BOAT_RENTAL-P0125,real_CAMeL_MLE_disambiguation
+بالارتباط والتكامل,noun+noun,ٱِرْتِباط تَكامُل,True,BOAT_RENTAL-P0125,real_CAMeL_MLE_disambiguation
+الهيئة واستخدام,noun+noun,هَيْئَة ٱِسْتِخْدام,True,BOAT_RENTAL-P0125,real_CAMeL_MLE_disambiguation
+واستخدام الوسيلة,noun+noun,ٱِسْتِخْدام وَسِيلَة,True,BOAT_RENTAL-P0125,real_CAMeL_MLE_disambiguation
+الوسيلة المحددة,noun+adj,وَسِيلَة مُحَدَّد,True,BOAT_RENTAL-P0125,real_CAMeL_MLE_disambiguation
+تنفيذ الاجراءات,noun+noun,تَنْفِيذ إِجْراء,True,BOAT_RENTAL-P0125,real_CAMeL_MLE_disambiguation
+الاجراءات والخدمات,noun+noun,إِجْراء خِدْمَة,True,BOAT_RENTAL-P0125,real_CAMeL_MLE_disambiguation
+والخدمات المتعلقة,noun+adj,خِدْمَة مُتَعَلِّق,True,BOAT_RENTAL-P0125,real_CAMeL_MLE_disambiguation
+المتعلقة بالنشاط,adj+noun,مُتَعَلِّق نَشاط,True,BOAT_RENTAL-P0125,real_CAMeL_MLE_disambiguation
+الاليات والضوابط,noun+noun,أَلْيَة ضابِط,True,BOAT_RENTAL-P0125,real_CAMeL_MLE_disambiguation
+اختصاصات الجهات,noun+noun,ٱِخْتِصاص جِهَة,True,BOAT_RENTAL-P0125,real_CAMeL_MLE_disambiguation
+البحرية السياحية بالارتباط,noun+adj+noun,بَحْرِيَّة سِياحِيّ ٱِرْتِباط,True,BOAT_RENTAL-P0125,real_CAMeL_MLE_disambiguation
+السياحية بالارتباط والتكامل,adj+noun+noun,سِياحِيّ ٱِرْتِباط تَكامُل,True,BOAT_RENTAL-P0125,real_CAMeL_MLE_disambiguation
+الهيئة واستخدام الوسيلة,noun+noun+noun,هَيْئَة ٱِسْتِخْدام وَسِيلَة,True,BOAT_RENTAL-P0125,real_CAMeL_MLE_disambiguation
+واستخدام الوسيلة المحددة,noun+noun+adj,ٱِسْتِخْدام وَسِيلَة مُحَدَّد,True,BOAT_RENTAL-P0125,real_CAMeL_MLE_disambiguation
+تنفيذ الاجراءات والخدمات,noun+noun+noun,تَنْفِيذ إِجْراء خِدْمَة,True,BOAT_RENTAL-P0125,real_CAMeL_MLE_disambiguation
+الاجراءات والخدمات المتعلقة,noun+noun+adj,إِجْراء خِدْمَة مُتَعَلِّق,True,BOAT_RENTAL-P0125,real_CAMeL_MLE_disambiguation
+والخدمات المتعلقة بالنشاط,noun+adj+noun,خِدْمَة مُتَعَلِّق نَشاط,True,BOAT_RENTAL-P0125,real_CAMeL_MLE_disambiguation
+اختصاصات الجهات ذات,noun+noun+noun,ٱِخْتِصاص جِهَة ذات,True,BOAT_RENTAL-P0125,real_CAMeL_MLE_disambiguation
+الانشطة البحرية السياحية بالارتباط,noun+noun+adj+noun,نَشاط بَحْرِيَّة سِياحِيّ ٱِرْتِباط,True,BOAT_RENTAL-P0125,real_CAMeL_MLE_disambiguation
+البحرية السياحية بالارتباط والتكامل,noun+adj+noun+noun,بَحْرِيَّة سِياحِيّ ٱِرْتِباط تَكامُل,True,BOAT_RENTAL-P0125,real_CAMeL_MLE_disambiguation
+الهيئة واستخدام الوسيلة المحددة,noun+noun+noun+adj,هَيْئَة ٱِسْتِخْدام وَسِيلَة مُحَدَّد,True,BOAT_RENTAL-P0125,real_CAMeL_MLE_disambiguation
+تنفيذ الاجراءات والخدمات المتعلقة,noun+noun+noun+adj,تَنْفِيذ إِجْراء خِدْمَة مُتَعَلِّق,True,BOAT_RENTAL-P0125,real_CAMeL_MLE_disambiguation
+الاجراءات والخدمات المتعلقة بالنشاط,noun+noun+adj+noun,إِجْراء خِدْمَة مُتَعَلِّق نَشاط,True,BOAT_RENTAL-P0125,real_CAMeL_MLE_disambiguation
+اختصاصات الجهات ذات العلاقة,noun+noun+noun+noun,ٱِخْتِصاص جِهَة ذات عَلاقَة,True,BOAT_RENTAL-P0125,real_CAMeL_MLE_disambiguation
+السياحية بتنفيذ,adj+noun,سِياحِيّ تَنْفِيذ,True,BOAT_RENTAL-P0126,real_CAMeL_MLE_disambiguation
+بتنفيذ عمليات,noun+noun,تَنْفِيذ عَمَلِيَّة,True,BOAT_RENTAL-P0126,real_CAMeL_MLE_disambiguation
+عمليات الحجز,noun+noun,عَمَلِيَّة حَجْز,True,BOAT_RENTAL-P0126,real_CAMeL_MLE_disambiguation
+الحجز والتاجير,noun+noun,حَجْز تَأْجِير,True,BOAT_RENTAL-P0126,real_CAMeL_MLE_disambiguation
+والتاجير واصدار,noun+noun,تَأْجِير إِصْدار,True,BOAT_RENTAL-P0126,real_CAMeL_MLE_disambiguation
+واصدار العقود,noun+noun,إِصْدار عَقْد,True,BOAT_RENTAL-P0126,real_CAMeL_MLE_disambiguation
+عبر وسيط,noun+noun,عَبْر وَسِيط,True,BOAT_RENTAL-P0126,real_CAMeL_MLE_disambiguation
+وسيط رقمي,noun+adj,وَسِيط رَقَمِيّ,True,BOAT_RENTAL-P0126,real_CAMeL_MLE_disambiguation
+الضوابط والاجراءات,noun+noun,ضابِط إِجْراء,True,BOAT_RENTAL-P0126,real_CAMeL_MLE_disambiguation
+البحرية السياحية بتنفيذ,noun+adj+noun,بَحْرِيَّة سِياحِيّ تَنْفِيذ,True,BOAT_RENTAL-P0126,real_CAMeL_MLE_disambiguation
+السياحية بتنفيذ عمليات,adj+noun+noun,سِياحِيّ تَنْفِيذ عَمَلِيَّة,True,BOAT_RENTAL-P0126,real_CAMeL_MLE_disambiguation
+بتنفيذ عمليات الحجز,noun+noun+noun,تَنْفِيذ عَمَلِيَّة حَجْز,True,BOAT_RENTAL-P0126,real_CAMeL_MLE_disambiguation
+عمليات الحجز والتاجير,noun+noun+noun,عَمَلِيَّة حَجْز تَأْجِير,True,BOAT_RENTAL-P0126,real_CAMeL_MLE_disambiguation
+الحجز والتاجير واصدار,noun+noun+noun,حَجْز تَأْجِير إِصْدار,True,BOAT_RENTAL-P0126,real_CAMeL_MLE_disambiguation
+والتاجير واصدار العقود,noun+noun+noun,تَأْجِير إِصْدار عَقْد,True,BOAT_RENTAL-P0126,real_CAMeL_MLE_disambiguation
+عبر وسيط رقمي,noun+noun+adj,عَبْر وَسِيط رَقَمِيّ,True,BOAT_RENTAL-P0126,real_CAMeL_MLE_disambiguation
+وسيط رقمي معتمد,noun+adj+adj,وَسِيط رَقَمِيّ مُعْتَمَد,True,BOAT_RENTAL-P0126,real_CAMeL_MLE_disambiguation
+الانشطة البحرية السياحية بتنفيذ,noun+noun+adj+noun,نَشاط بَحْرِيَّة سِياحِيّ تَنْفِيذ,True,BOAT_RENTAL-P0126,real_CAMeL_MLE_disambiguation
+البحرية السياحية بتنفيذ عمليات,noun+adj+noun+noun,بَحْرِيَّة سِياحِيّ تَنْفِيذ عَمَلِيَّة,True,BOAT_RENTAL-P0126,real_CAMeL_MLE_disambiguation
+السياحية بتنفيذ عمليات الحجز,adj+noun+noun+noun,سِياحِيّ تَنْفِيذ عَمَلِيَّة حَجْز,True,BOAT_RENTAL-P0126,real_CAMeL_MLE_disambiguation
+بتنفيذ عمليات الحجز والتاجير,noun+noun+noun+noun,تَنْفِيذ عَمَلِيَّة حَجْز تَأْجِير,True,BOAT_RENTAL-P0126,real_CAMeL_MLE_disambiguation
+عمليات الحجز والتاجير واصدار,noun+noun+noun+noun,عَمَلِيَّة حَجْز تَأْجِير إِصْدار,True,BOAT_RENTAL-P0126,real_CAMeL_MLE_disambiguation
+الحجز والتاجير واصدار العقود,noun+noun+noun+noun,حَجْز تَأْجِير إِصْدار عَقْد,True,BOAT_RENTAL-P0126,real_CAMeL_MLE_disambiguation
+عبر وسيط رقمي معتمد,noun+noun+adj+adj,عَبْر وَسِيط رَقَمِيّ مُعْتَمَد,True,BOAT_RENTAL-P0126,real_CAMeL_MLE_disambiguation
+البحرية المسؤول,noun+noun,بَحْرِيَّة مَسْؤُول,True,BOAT_RENTAL-P0127,real_CAMeL_MLE_disambiguation
+اصدار تصريح,noun+noun,إِصْدار تَصْرِيح,True,BOAT_RENTAL-P0127,real_CAMeL_MLE_disambiguation
+تصريح الابحار,noun+noun,تَصْرِيح إِبْحار,True,BOAT_RENTAL-P0127,real_CAMeL_MLE_disambiguation
+الابحار عبر,noun+noun,إِبْحار عَبْر,True,BOAT_RENTAL-P0127,real_CAMeL_MLE_disambiguation
+عبر منصة,noun+noun,عَبْر مِنَصَّة,True,BOAT_RENTAL-P0127,real_CAMeL_MLE_disambiguation
+الانشطة البحرية المسؤول,noun+noun+noun,نَشاط بَحْرِيَّة مَسْؤُول,True,BOAT_RENTAL-P0127,real_CAMeL_MLE_disambiguation
+اصدار تصريح الابحار,noun+noun+noun,إِصْدار تَصْرِيح إِبْحار,True,BOAT_RENTAL-P0127,real_CAMeL_MLE_disambiguation
+تصريح الابحار عبر,noun+noun+noun,تَصْرِيح إِبْحار عَبْر,True,BOAT_RENTAL-P0127,real_CAMeL_MLE_disambiguation
+الابحار عبر منصة,noun+noun+noun,إِبْحار عَبْر مِنَصَّة,True,BOAT_RENTAL-P0127,real_CAMeL_MLE_disambiguation
+مشغل الانشطة البحرية المسؤول,noun+noun+noun+noun,مَشْغَل نَشاط بَحْرِيَّة مَسْؤُول,True,BOAT_RENTAL-P0127,real_CAMeL_MLE_disambiguation
+اصدار تصريح الابحار عبر,noun+noun+noun+noun,إِصْدار تَصْرِيح إِبْحار عَبْر,True,BOAT_RENTAL-P0127,real_CAMeL_MLE_disambiguation
+تصريح الابحار عبر منصة,noun+noun+noun+noun,تَصْرِيح إِبْحار عَبْر مِنَصَّة,True,BOAT_RENTAL-P0127,real_CAMeL_MLE_disambiguation
+المشغل بالاحتفاظ,noun+noun,مَشْغَل ٱِحْتِفاظ,True,BOAT_RENTAL-P0128,real_CAMeL_MLE_disambiguation
+بالاحتفاظ بالبيانات,noun+noun,ٱِحْتِفاظ بَيان,True,BOAT_RENTAL-P0128,real_CAMeL_MLE_disambiguation
+بالبيانات والسجلات,noun+noun,بَيان سِجِلّ,True,BOAT_RENTAL-P0128,real_CAMeL_MLE_disambiguation
+والسجلات المرتبطة,noun+adj,سِجِلّ مُرْتَبِط,True,BOAT_RENTAL-P0128,real_CAMeL_MLE_disambiguation
+المرتبطة بالنشاط,adj+noun,مُرْتَبِط نَشاط,True,BOAT_RENTAL-P0128,real_CAMeL_MLE_disambiguation
+بالنشاط ومشاركة,noun+noun,نَشاط مُشارَكَة,True,BOAT_RENTAL-P0128,real_CAMeL_MLE_disambiguation
+ومشاركة البيانات,noun+noun,مُشارَكَة بَيان,True,BOAT_RENTAL-P0128,real_CAMeL_MLE_disambiguation
+البيانات التشغيلية,noun+adj,بَيان تَشْغِيلِيّ,True,BOAT_RENTAL-P0128,real_CAMeL_MLE_disambiguation
+التشغيلية والبيانات,adj+noun,تَشْغِيلِيّ بَيان,True,BOAT_RENTAL-P0128,real_CAMeL_MLE_disambiguation
+والبيانات ذات,noun+noun,بَيان ذات,True,BOAT_RENTAL-P0128,real_CAMeL_MLE_disambiguation
+العلاقة بالرحلات,noun+noun,عَلاقَة رِحْلَة,True,BOAT_RENTAL-P0128,real_CAMeL_MLE_disambiguation
+بالرحلات والخدمات,noun+noun,رِحْلَة خِدْمَة,True,BOAT_RENTAL-P0128,real_CAMeL_MLE_disambiguation
+والخدمات والمستفيدين,noun+noun,خِدْمَة مُسْتَفِيد,True,BOAT_RENTAL-P0128,real_CAMeL_MLE_disambiguation
+الهيئة عند,noun+noun,هَيْئَة عِنْد,True,BOAT_RENTAL-P0128,real_CAMeL_MLE_disambiguation
+عند الطلب,noun+noun,عِنْد طَلَب,True,BOAT_RENTAL-P0128,real_CAMeL_MLE_disambiguation
+نطاق البيانات,noun+noun,نِطاق بَيان,True,BOAT_RENTAL-P0128,real_CAMeL_MLE_disambiguation
+البيانات والاليات,noun+noun,بَيان أَلْيَة,True,BOAT_RENTAL-P0128,real_CAMeL_MLE_disambiguation
+الانظمة والتعليمات,noun+noun,نِظام تَعْلِيم,True,BOAT_RENTAL-P0128,real_CAMeL_MLE_disambiguation
+والتعليمات ذات,noun+noun,تَعْلِيم ذات,True,BOAT_RENTAL-P0128,real_CAMeL_MLE_disambiguation
+المشغل بالاحتفاظ بالبيانات,noun+noun+noun,مَشْغَل ٱِحْتِفاظ بَيان,True,BOAT_RENTAL-P0128,real_CAMeL_MLE_disambiguation
+بالاحتفاظ بالبيانات والسجلات,noun+noun+noun,ٱِحْتِفاظ بَيان سِجِلّ,True,BOAT_RENTAL-P0128,real_CAMeL_MLE_disambiguation
+بالبيانات والسجلات المرتبطة,noun+noun+adj,بَيان سِجِلّ مُرْتَبِط,True,BOAT_RENTAL-P0128,real_CAMeL_MLE_disambiguation
+والسجلات المرتبطة بالنشاط,noun+adj+noun,سِجِلّ مُرْتَبِط نَشاط,True,BOAT_RENTAL-P0128,real_CAMeL_MLE_disambiguation
+المرتبطة بالنشاط ومشاركة,adj+noun+noun,مُرْتَبِط نَشاط مُشارَكَة,True,BOAT_RENTAL-P0128,real_CAMeL_MLE_disambiguation
+بالنشاط ومشاركة البيانات,noun+noun+noun,نَشاط مُشارَكَة بَيان,True,BOAT_RENTAL-P0128,real_CAMeL_MLE_disambiguation
+ومشاركة البيانات التشغيلية,noun+noun+adj,مُشارَكَة بَيان تَشْغِيلِيّ,True,BOAT_RENTAL-P0128,real_CAMeL_MLE_disambiguation
+البيانات التشغيلية والبيانات,noun+adj+noun,بَيان تَشْغِيلِيّ بَيان,True,BOAT_RENTAL-P0128,real_CAMeL_MLE_disambiguation
+التشغيلية والبيانات ذات,adj+noun+noun,تَشْغِيلِيّ بَيان ذات,True,BOAT_RENTAL-P0128,real_CAMeL_MLE_disambiguation
+والبيانات ذات العلاقة,noun+noun+noun,بَيان ذات عَلاقَة,True,BOAT_RENTAL-P0128,real_CAMeL_MLE_disambiguation
+ذات العلاقة بالرحلات,noun+noun+noun,ذات عَلاقَة رِحْلَة,True,BOAT_RENTAL-P0128,real_CAMeL_MLE_disambiguation
+العلاقة بالرحلات والخدمات,noun+noun+noun,عَلاقَة رِحْلَة خِدْمَة,True,BOAT_RENTAL-P0128,real_CAMeL_MLE_disambiguation
+بالرحلات والخدمات والمستفيدين,noun+noun+noun,رِحْلَة خِدْمَة مُسْتَفِيد,True,BOAT_RENTAL-P0128,real_CAMeL_MLE_disambiguation
+الهيئة عند الطلب,noun+noun+noun,هَيْئَة عِنْد طَلَب,True,BOAT_RENTAL-P0128,real_CAMeL_MLE_disambiguation
+نطاق البيانات والاليات,noun+noun+noun,نِطاق بَيان أَلْيَة,True,BOAT_RENTAL-P0128,real_CAMeL_MLE_disambiguation
+الانظمة والتعليمات ذات,noun+noun+noun,نِظام تَعْلِيم ذات,True,BOAT_RENTAL-P0128,real_CAMeL_MLE_disambiguation
+والتعليمات ذات العلاقة,noun+noun+noun,تَعْلِيم ذات عَلاقَة,True,BOAT_RENTAL-P0128,real_CAMeL_MLE_disambiguation
+المشغل بالاحتفاظ بالبيانات والسجلات,noun+noun+noun+noun,مَشْغَل ٱِحْتِفاظ بَيان سِجِلّ,True,BOAT_RENTAL-P0128,real_CAMeL_MLE_disambiguation
+بالاحتفاظ بالبيانات والسجلات المرتبطة,noun+noun+noun+adj,ٱِحْتِفاظ بَيان سِجِلّ مُرْتَبِط,True,BOAT_RENTAL-P0128,real_CAMeL_MLE_disambiguation
+بالبيانات والسجلات المرتبطة بالنشاط,noun+noun+adj+noun,بَيان سِجِلّ مُرْتَبِط نَشاط,True,BOAT_RENTAL-P0128,real_CAMeL_MLE_disambiguation
+والسجلات المرتبطة بالنشاط ومشاركة,noun+adj+noun+noun,سِجِلّ مُرْتَبِط نَشاط مُشارَكَة,True,BOAT_RENTAL-P0128,real_CAMeL_MLE_disambiguation
+المرتبطة بالنشاط ومشاركة البيانات,adj+noun+noun+noun,مُرْتَبِط نَشاط مُشارَكَة بَيان,True,BOAT_RENTAL-P0128,real_CAMeL_MLE_disambiguation
+بالنشاط ومشاركة البيانات التشغيلية,noun+noun+noun+adj,نَشاط مُشارَكَة بَيان تَشْغِيلِيّ,True,BOAT_RENTAL-P0128,real_CAMeL_MLE_disambiguation
+ومشاركة البيانات التشغيلية والبيانات,noun+noun+adj+noun,مُشارَكَة بَيان تَشْغِيلِيّ بَيان,True,BOAT_RENTAL-P0128,real_CAMeL_MLE_disambiguation
+البيانات التشغيلية والبيانات ذات,noun+adj+noun+noun,بَيان تَشْغِيلِيّ بَيان ذات,True,BOAT_RENTAL-P0128,real_CAMeL_MLE_disambiguation
+التشغيلية والبيانات ذات العلاقة,adj+noun+noun+noun,تَشْغِيلِيّ بَيان ذات عَلاقَة,True,BOAT_RENTAL-P0128,real_CAMeL_MLE_disambiguation
+والبيانات ذات العلاقة بالرحلات,noun+noun+noun+noun,بَيان ذات عَلاقَة رِحْلَة,True,BOAT_RENTAL-P0128,real_CAMeL_MLE_disambiguation
+ذات العلاقة بالرحلات والخدمات,noun+noun+noun+noun,ذات عَلاقَة رِحْلَة خِدْمَة,True,BOAT_RENTAL-P0128,real_CAMeL_MLE_disambiguation
+العلاقة بالرحلات والخدمات والمستفيدين,noun+noun+noun+noun,عَلاقَة رِحْلَة خِدْمَة مُسْتَفِيد,True,BOAT_RENTAL-P0128,real_CAMeL_MLE_disambiguation
+الانظمة والتعليمات ذات العلاقة,noun+noun+noun+noun,نِظام تَعْلِيم ذات عَلاقَة,True,BOAT_RENTAL-P0128,real_CAMeL_MLE_disambiguation
+الافصاح للمستفيد,noun+noun,إِفْصاح مُسْتَفِيد,True,BOAT_RENTAL-P0130,real_CAMeL_MLE_disambiguation
+للمستفيد قبل,noun+noun,مُسْتَفِيد قِبَل,True,BOAT_RENTAL-P0130,real_CAMeL_MLE_disambiguation
+قبل اتمام,noun+noun,قِبَل إِتْمام,True,BOAT_RENTAL-P0130,real_CAMeL_MLE_disambiguation
+اتمام الحجز,noun+noun,إِتْمام حَجْز,True,BOAT_RENTAL-P0130,real_CAMeL_MLE_disambiguation
+برنامج الرحلة,noun+noun,بَرْنامَج رِحْلَة,True,BOAT_RENTAL-P0130,real_CAMeL_MLE_disambiguation
+الرحلة ومدتها,noun+noun,رِحْلَة مُدَّة,True,BOAT_RENTAL-P0130,real_CAMeL_MLE_disambiguation
+ومدتها ومسارها,noun+noun,مُدَّة مَسار,True,BOAT_RENTAL-P0130,real_CAMeL_MLE_disambiguation
+ومسارها العام,noun+adj,مَسار عامّ,True,BOAT_RENTAL-P0130,real_CAMeL_MLE_disambiguation
+العام ونقطة,adj+noun,عامّ نُقْطَة,True,BOAT_RENTAL-P0130,real_CAMeL_MLE_disambiguation
+ونقطة الانطلاق,noun+noun,نُقْطَة ٱِنْطِلاق,True,BOAT_RENTAL-P0130,real_CAMeL_MLE_disambiguation
+الانطلاق والعودة,noun+noun,ٱِنْطِلاق عَوْدَة,True,BOAT_RENTAL-P0130,real_CAMeL_MLE_disambiguation
+والعودة والانشطة,noun+noun,عَوْدَة نَشاط,True,BOAT_RENTAL-P0130,real_CAMeL_MLE_disambiguation
+قيود ذات,noun+noun,قَيْد ذات,True,BOAT_RENTAL-P0130,real_CAMeL_MLE_disambiguation
+ذات علاقة,noun+noun,ذات عَلاقَة,True,BOAT_RENTAL-P0130,real_CAMeL_MLE_disambiguation
+الافصاح للمستفيد قبل,noun+noun+noun,إِفْصاح مُسْتَفِيد قِبَل,True,BOAT_RENTAL-P0130,real_CAMeL_MLE_disambiguation
+للمستفيد قبل اتمام,noun+noun+noun,مُسْتَفِيد قِبَل إِتْمام,True,BOAT_RENTAL-P0130,real_CAMeL_MLE_disambiguation
+قبل اتمام الحجز,noun+noun+noun,قِبَل إِتْمام حَجْز,True,BOAT_RENTAL-P0130,real_CAMeL_MLE_disambiguation
+برنامج الرحلة ومدتها,noun+noun+noun,بَرْنامَج رِحْلَة مُدَّة,True,BOAT_RENTAL-P0130,real_CAMeL_MLE_disambiguation
+الرحلة ومدتها ومسارها,noun+noun+noun,رِحْلَة مُدَّة مَسار,True,BOAT_RENTAL-P0130,real_CAMeL_MLE_disambiguation
+ومدتها ومسارها العام,noun+noun+adj,مُدَّة مَسار عامّ,True,BOAT_RENTAL-P0130,real_CAMeL_MLE_disambiguation
+ومسارها العام ونقطة,noun+adj+noun,مَسار عامّ نُقْطَة,True,BOAT_RENTAL-P0130,real_CAMeL_MLE_disambiguation
+العام ونقطة الانطلاق,adj+noun+noun,عامّ نُقْطَة ٱِنْطِلاق,True,BOAT_RENTAL-P0130,real_CAMeL_MLE_disambiguation
+ونقطة الانطلاق والعودة,noun+noun+noun,نُقْطَة ٱِنْطِلاق عَوْدَة,True,BOAT_RENTAL-P0130,real_CAMeL_MLE_disambiguation
+الانطلاق والعودة والانشطة,noun+noun+noun,ٱِنْطِلاق عَوْدَة نَشاط,True,BOAT_RENTAL-P0130,real_CAMeL_MLE_disambiguation
+والعودة والانشطة والخدمات,noun+noun+noun,عَوْدَة نَشاط خِدْمَة,True,BOAT_RENTAL-P0130,real_CAMeL_MLE_disambiguation
+قيود ذات علاقة,noun+noun+noun,قَيْد ذات عَلاقَة,True,BOAT_RENTAL-P0130,real_CAMeL_MLE_disambiguation
+الافصاح للمستفيد قبل اتمام,noun+noun+noun+noun,إِفْصاح مُسْتَفِيد قِبَل إِتْمام,True,BOAT_RENTAL-P0130,real_CAMeL_MLE_disambiguation
+للمستفيد قبل اتمام الحجز,noun+noun+noun+noun,مُسْتَفِيد قِبَل إِتْمام حَجْز,True,BOAT_RENTAL-P0130,real_CAMeL_MLE_disambiguation
+برنامج الرحلة ومدتها ومسارها,noun+noun+noun+noun,بَرْنامَج رِحْلَة مُدَّة مَسار,True,BOAT_RENTAL-P0130,real_CAMeL_MLE_disambiguation
+الرحلة ومدتها ومسارها العام,noun+noun+noun+adj,رِحْلَة مُدَّة مَسار عامّ,True,BOAT_RENTAL-P0130,real_CAMeL_MLE_disambiguation
+ومدتها ومسارها العام ونقطة,noun+noun+adj+noun,مُدَّة مَسار عامّ نُقْطَة,True,BOAT_RENTAL-P0130,real_CAMeL_MLE_disambiguation
+ومسارها العام ونقطة الانطلاق,noun+adj+noun+noun,مَسار عامّ نُقْطَة ٱِنْطِلاق,True,BOAT_RENTAL-P0130,real_CAMeL_MLE_disambiguation
+العام ونقطة الانطلاق والعودة,adj+noun+noun+noun,عامّ نُقْطَة ٱِنْطِلاق عَوْدَة,True,BOAT_RENTAL-P0130,real_CAMeL_MLE_disambiguation
+ونقطة الانطلاق والعودة والانشطة,noun+noun+noun+noun,نُقْطَة ٱِنْطِلاق عَوْدَة نَشاط,True,BOAT_RENTAL-P0130,real_CAMeL_MLE_disambiguation
+الانطلاق والعودة والانشطة والخدمات,noun+noun+noun+noun,ٱِنْطِلاق عَوْدَة نَشاط خِدْمَة,True,BOAT_RENTAL-P0130,real_CAMeL_MLE_disambiguation
+والعودة والانشطة والخدمات المقدمة,noun+noun+noun+adj,عَوْدَة نَشاط خِدْمَة مُقَدَّم,True,BOAT_RENTAL-P0130,real_CAMeL_MLE_disambiguation
+اسعار الرحلة,noun+noun,سِعْر رِحْلَة,True,BOAT_RENTAL-P0131,real_CAMeL_MLE_disambiguation
+الرحلة والخدمات,noun+noun,رِحْلَة خِدْمَة,True,BOAT_RENTAL-P0131,real_CAMeL_MLE_disambiguation
+والخدمات الاضافية,noun+adj,خِدْمَة إِضافِيّ,True,BOAT_RENTAL-P0131,real_CAMeL_MLE_disambiguation
+الاضافية وسياسات,adj+noun,إِضافِيّ سِياسَة,True,BOAT_RENTAL-P0131,real_CAMeL_MLE_disambiguation
+وسياسات الحجز,noun+noun,سِياسَة حَجْز,True,BOAT_RENTAL-P0131,real_CAMeL_MLE_disambiguation
+الحجز والالغاء,noun+noun,حَجْز إِلْغاء,True,BOAT_RENTAL-P0131,real_CAMeL_MLE_disambiguation
+والالغاء والتعديل,noun+noun,إِلْغاء تَعْدِيل,True,BOAT_RENTAL-P0131,real_CAMeL_MLE_disambiguation
+والتعديل واسترداد,noun+noun,تَعْدِيل ٱِسْتِرْداد,True,BOAT_RENTAL-P0131,real_CAMeL_MLE_disambiguation
+واسترداد المبالغ,noun+noun,ٱِسْتِرْداد مَبْلَغ,True,BOAT_RENTAL-P0131,real_CAMeL_MLE_disambiguation
+اسعار الرحلة والخدمات,noun+noun+noun,سِعْر رِحْلَة خِدْمَة,True,BOAT_RENTAL-P0131,real_CAMeL_MLE_disambiguation
+الرحلة والخدمات الاضافية,noun+noun+adj,رِحْلَة خِدْمَة إِضافِيّ,True,BOAT_RENTAL-P0131,real_CAMeL_MLE_disambiguation
+والخدمات الاضافية وسياسات,noun+adj+noun,خِدْمَة إِضافِيّ سِياسَة,True,BOAT_RENTAL-P0131,real_CAMeL_MLE_disambiguation
+الاضافية وسياسات الحجز,adj+noun+noun,إِضافِيّ سِياسَة حَجْز,True,BOAT_RENTAL-P0131,real_CAMeL_MLE_disambiguation
+وسياسات الحجز والالغاء,noun+noun+noun,سِياسَة حَجْز إِلْغاء,True,BOAT_RENTAL-P0131,real_CAMeL_MLE_disambiguation
+الحجز والالغاء والتعديل,noun+noun+noun,حَجْز إِلْغاء تَعْدِيل,True,BOAT_RENTAL-P0131,real_CAMeL_MLE_disambiguation
+والالغاء والتعديل واسترداد,noun+noun+noun,إِلْغاء تَعْدِيل ٱِسْتِرْداد,True,BOAT_RENTAL-P0131,real_CAMeL_MLE_disambiguation
+والتعديل واسترداد المبالغ,noun+noun+noun,تَعْدِيل ٱِسْتِرْداد مَبْلَغ,True,BOAT_RENTAL-P0131,real_CAMeL_MLE_disambiguation
+اسعار الرحلة والخدمات الاضافية,noun+noun+noun+adj,سِعْر رِحْلَة خِدْمَة إِضافِيّ,True,BOAT_RENTAL-P0131,real_CAMeL_MLE_disambiguation
+الرحلة والخدمات الاضافية وسياسات,noun+noun+adj+noun,رِحْلَة خِدْمَة إِضافِيّ سِياسَة,True,BOAT_RENTAL-P0131,real_CAMeL_MLE_disambiguation
+والخدمات الاضافية وسياسات الحجز,noun+adj+noun+noun,خِدْمَة إِضافِيّ سِياسَة حَجْز,True,BOAT_RENTAL-P0131,real_CAMeL_MLE_disambiguation
+الاضافية وسياسات الحجز والالغاء,adj+noun+noun+noun,إِضافِيّ سِياسَة حَجْز إِلْغاء,True,BOAT_RENTAL-P0131,real_CAMeL_MLE_disambiguation
+وسياسات الحجز والالغاء والتعديل,noun+noun+noun+noun,سِياسَة حَجْز إِلْغاء تَعْدِيل,True,BOAT_RENTAL-P0131,real_CAMeL_MLE_disambiguation
+الحجز والالغاء والتعديل واسترداد,noun+noun+noun+noun,حَجْز إِلْغاء تَعْدِيل ٱِسْتِرْداد,True,BOAT_RENTAL-P0131,real_CAMeL_MLE_disambiguation
+والالغاء والتعديل واسترداد المبالغ,noun+noun+noun+noun,إِلْغاء تَعْدِيل ٱِسْتِرْداد مَبْلَغ,True,BOAT_RENTAL-P0131,real_CAMeL_MLE_disambiguation
+تقديم الخدمة,noun+noun,تَقْدِيم خِدْمَة,True,BOAT_RENTAL-P0132,real_CAMeL_MLE_disambiguation
+البرنامج المعلن,noun+adj,بَرْنامَج مُعْلَن,True,BOAT_RENTAL-P0132,real_CAMeL_MLE_disambiguation
+المعلن وعدم,adj+noun,مُعْلَن عَدَم,True,BOAT_RENTAL-P0132,real_CAMeL_MLE_disambiguation
+وعدم اجراء,noun+noun,عَدَم إِجْراء,True,BOAT_RENTAL-P0132,real_CAMeL_MLE_disambiguation
+تغيير جوهري,noun+adj,تَغْيِير جَوْهَرِيّ,True,BOAT_RENTAL-P0132,real_CAMeL_MLE_disambiguation
+بعد اشعار,noun+noun,بُعْد شِعْر,True,BOAT_RENTAL-P0132,real_CAMeL_MLE_disambiguation
+اشعار المستفيد,noun+noun,شِعْر مُسْتَفِيد,True,BOAT_RENTAL-P0132,real_CAMeL_MLE_disambiguation
+البرنامج المعلن وعدم,noun+adj+noun,بَرْنامَج مُعْلَن عَدَم,True,BOAT_RENTAL-P0132,real_CAMeL_MLE_disambiguation
+المعلن وعدم اجراء,adj+noun+noun,مُعْلَن عَدَم إِجْراء,True,BOAT_RENTAL-P0132,real_CAMeL_MLE_disambiguation
+بعد اشعار المستفيد,noun+noun+noun,بُعْد شِعْر مُسْتَفِيد,True,BOAT_RENTAL-P0132,real_CAMeL_MLE_disambiguation
+البرنامج المعلن وعدم اجراء,noun+adj+noun+noun,بَرْنامَج مُعْلَن عَدَم إِجْراء,True,BOAT_RENTAL-P0132,real_CAMeL_MLE_disambiguation
+المستفيدين باسلوب,noun+noun,مُسْتَفِيد أُسْلُوب,True,BOAT_RENTAL-P0133,real_CAMeL_MLE_disambiguation
+باسلوب مهني,noun+adj,أُسْلُوب مِهْنِيّ,True,BOAT_RENTAL-P0133,real_CAMeL_MLE_disambiguation
+احترام خصوصيتهم,noun+adj,ٱِحْتِرام خُصُوصِيّ,True,BOAT_RENTAL-P0133,real_CAMeL_MLE_disambiguation
+المستفيدين باسلوب مهني,noun+noun+adj,مُسْتَفِيد أُسْلُوب مِهْنِيّ,True,BOAT_RENTAL-P0133,real_CAMeL_MLE_disambiguation
+باسلوب مهني ولائق,noun+adj+adj,أُسْلُوب مِهْنِيّ لائِق,True,BOAT_RENTAL-P0133,real_CAMeL_MLE_disambiguation
+المستفيدين باسلوب مهني ولائق,noun+noun+adj+adj,مُسْتَفِيد أُسْلُوب مِهْنِيّ لائِق,True,BOAT_RENTAL-P0133,real_CAMeL_MLE_disambiguation
+توفير وسيلة,noun+noun,تَوْفِير وَسِيلَة,True,BOAT_RENTAL-P0134,real_CAMeL_MLE_disambiguation
+وسيلة مناسبة,noun+noun,وَسِيلَة مُناسَبَة,True,BOAT_RENTAL-P0134,real_CAMeL_MLE_disambiguation
+مناسبة للتواصل,noun+noun,مُناسَبَة تَواصُل,True,BOAT_RENTAL-P0134,real_CAMeL_MLE_disambiguation
+المستفيدين غير,noun+noun,مُسْتَفِيد غَيْر,True,BOAT_RENTAL-P0134,real_CAMeL_MLE_disambiguation
+غير الناطقين,noun+noun,غَيْر ناطِق,True,BOAT_RENTAL-P0134,real_CAMeL_MLE_disambiguation
+الناطقين بالعربية,noun+adj,ناطِق عَرَبِيّ,True,BOAT_RENTAL-P0134,real_CAMeL_MLE_disambiguation
+طبيعة الرحلة,noun+noun,طَبِيعَة رِحْلَة,True,BOAT_RENTAL-P0134,real_CAMeL_MLE_disambiguation
+توفير وسيلة مناسبة,noun+noun+noun,تَوْفِير وَسِيلَة مُناسَبَة,True,BOAT_RENTAL-P0134,real_CAMeL_MLE_disambiguation
+وسيلة مناسبة للتواصل,noun+noun+noun,وَسِيلَة مُناسَبَة تَواصُل,True,BOAT_RENTAL-P0134,real_CAMeL_MLE_disambiguation
+المستفيدين غير الناطقين,noun+noun+noun,مُسْتَفِيد غَيْر ناطِق,True,BOAT_RENTAL-P0134,real_CAMeL_MLE_disambiguation
+غير الناطقين بالعربية,noun+noun+adj,غَيْر ناطِق عَرَبِيّ,True,BOAT_RENTAL-P0134,real_CAMeL_MLE_disambiguation
+توفير وسيلة مناسبة للتواصل,noun+noun+noun+noun,تَوْفِير وَسِيلَة مُناسَبَة تَواصُل,True,BOAT_RENTAL-P0134,real_CAMeL_MLE_disambiguation
+المستفيدين غير الناطقين بالعربية,noun+noun+noun+adj,مُسْتَفِيد غَيْر ناطِق عَرَبِيّ,True,BOAT_RENTAL-P0134,real_CAMeL_MLE_disambiguation
+وضع الية,noun+noun,وَضْع آلِيَّة,True,BOAT_RENTAL-P0135,real_CAMeL_MLE_disambiguation
+الية واضحة,noun+adj,آلِيَّة واضِح,True,BOAT_RENTAL-P0135,real_CAMeL_MLE_disambiguation
+واضحة لاستقبال,adj+noun,واضِح ٱِسْتِقْبال,True,BOAT_RENTAL-P0135,real_CAMeL_MLE_disambiguation
+لاستقبال الشكاوي,noun+noun,ٱِسْتِقْبال شَكْوَى,True,BOAT_RENTAL-P0135,real_CAMeL_MLE_disambiguation
+الشكاوي والملاحظات,noun+noun,شَكْوَى مُلاحَظَة,True,BOAT_RENTAL-P0135,real_CAMeL_MLE_disambiguation
+والملاحظات ومعالجتها,noun+noun,مُلاحَظَة مُعالَجَة,True,BOAT_RENTAL-P0135,real_CAMeL_MLE_disambiguation
+ومعالجتها وقياس,noun+noun,مُعالَجَة قِياس,True,BOAT_RENTAL-P0135,real_CAMeL_MLE_disambiguation
+وقياس رضا,noun+noun_prop,قِياس رِضا,True,BOAT_RENTAL-P0135,real_CAMeL_MLE_disambiguation
+رضا المستفيدين,noun_prop+noun,رِضا مُسْتَفِيد,True,BOAT_RENTAL-P0135,real_CAMeL_MLE_disambiguation
+المستفيدين والاستفادة,noun+noun,مُسْتَفِيد ٱِسْتِفادَة,True,BOAT_RENTAL-P0135,real_CAMeL_MLE_disambiguation
+تحسين الخدمات,noun+noun,تَحْسِين خِدْمَة,True,BOAT_RENTAL-P0135,real_CAMeL_MLE_disambiguation
+وضع الية واضحة,noun+noun+adj,وَضْع آلِيَّة واضِح,True,BOAT_RENTAL-P0135,real_CAMeL_MLE_disambiguation
+الية واضحة لاستقبال,noun+adj+noun,آلِيَّة واضِح ٱِسْتِقْبال,True,BOAT_RENTAL-P0135,real_CAMeL_MLE_disambiguation
+واضحة لاستقبال الشكاوي,adj+noun+noun,واضِح ٱِسْتِقْبال شَكْوَى,True,BOAT_RENTAL-P0135,real_CAMeL_MLE_disambiguation
+لاستقبال الشكاوي والملاحظات,noun+noun+noun,ٱِسْتِقْبال شَكْوَى مُلاحَظَة,True,BOAT_RENTAL-P0135,real_CAMeL_MLE_disambiguation
+الشكاوي والملاحظات ومعالجتها,noun+noun+noun,شَكْوَى مُلاحَظَة مُعالَجَة,True,BOAT_RENTAL-P0135,real_CAMeL_MLE_disambiguation
+والملاحظات ومعالجتها وقياس,noun+noun+noun,مُلاحَظَة مُعالَجَة قِياس,True,BOAT_RENTAL-P0135,real_CAMeL_MLE_disambiguation
+ومعالجتها وقياس رضا,noun+noun+noun_prop,مُعالَجَة قِياس رِضا,True,BOAT_RENTAL-P0135,real_CAMeL_MLE_disambiguation
+وقياس رضا المستفيدين,noun+noun_prop+noun,قِياس رِضا مُسْتَفِيد,True,BOAT_RENTAL-P0135,real_CAMeL_MLE_disambiguation
+رضا المستفيدين والاستفادة,noun_prop+noun+noun,رِضا مُسْتَفِيد ٱِسْتِفادَة,True,BOAT_RENTAL-P0135,real_CAMeL_MLE_disambiguation
+وضع الية واضحة لاستقبال,noun+noun+adj+noun,وَضْع آلِيَّة واضِح ٱِسْتِقْبال,True,BOAT_RENTAL-P0135,real_CAMeL_MLE_disambiguation
+الية واضحة لاستقبال الشكاوي,noun+adj+noun+noun,آلِيَّة واضِح ٱِسْتِقْبال شَكْوَى,True,BOAT_RENTAL-P0135,real_CAMeL_MLE_disambiguation
+واضحة لاستقبال الشكاوي والملاحظات,adj+noun+noun+noun,واضِح ٱِسْتِقْبال شَكْوَى مُلاحَظَة,True,BOAT_RENTAL-P0135,real_CAMeL_MLE_disambiguation
+لاستقبال الشكاوي والملاحظات ومعالجتها,noun+noun+noun+noun,ٱِسْتِقْبال شَكْوَى مُلاحَظَة مُعالَجَة,True,BOAT_RENTAL-P0135,real_CAMeL_MLE_disambiguation
+الشكاوي والملاحظات ومعالجتها وقياس,noun+noun+noun+noun,شَكْوَى مُلاحَظَة مُعالَجَة قِياس,True,BOAT_RENTAL-P0135,real_CAMeL_MLE_disambiguation
+والملاحظات ومعالجتها وقياس رضا,noun+noun+noun+noun_prop,مُلاحَظَة مُعالَجَة قِياس رِضا,True,BOAT_RENTAL-P0135,real_CAMeL_MLE_disambiguation
+ومعالجتها وقياس رضا المستفيدين,noun+noun+noun_prop+noun,مُعالَجَة قِياس رِضا مُسْتَفِيد,True,BOAT_RENTAL-P0135,real_CAMeL_MLE_disambiguation
+وقياس رضا المستفيدين والاستفادة,noun+noun_prop+noun+noun,قِياس رِضا مُسْتَفِيد ٱِسْتِفادَة,True,BOAT_RENTAL-P0135,real_CAMeL_MLE_disambiguation
+مبالغ غير,noun+noun,مَبْلَغ غَيْر,True,BOAT_RENTAL-P0136,real_CAMeL_MLE_disambiguation
+غير معلنة,noun+adj,غَيْر مُعْلَن,True,BOAT_RENTAL-P0136,real_CAMeL_MLE_disambiguation
+المستفيد مقابل,noun+noun,مُسْتَفِيد مُقابِل,True,BOAT_RENTAL-P0136,real_CAMeL_MLE_disambiguation
+مقابل تقديم,noun+noun,مُقابِل تَقْدِيم,True,BOAT_RENTAL-P0136,real_CAMeL_MLE_disambiguation
+مبالغ غير معلنة,noun+noun+adj,مَبْلَغ غَيْر مُعْلَن,True,BOAT_RENTAL-P0136,real_CAMeL_MLE_disambiguation
+المستفيد مقابل تقديم,noun+noun+noun,مُسْتَفِيد مُقابِل تَقْدِيم,True,BOAT_RENTAL-P0136,real_CAMeL_MLE_disambiguation
+مقابل تقديم الخدمة,noun+noun+noun,مُقابِل تَقْدِيم خِدْمَة,True,BOAT_RENTAL-P0136,real_CAMeL_MLE_disambiguation
+المستفيد مقابل تقديم الخدمة,noun+noun+noun+noun,مُسْتَفِيد مُقابِل تَقْدِيم خِدْمَة,True,BOAT_RENTAL-P0136,real_CAMeL_MLE_disambiguation
+متطلبات الامن,noun+noun,مُتَطَلَّبات أَمْن,True,BOAT_RENTAL-P0137,real_CAMeL_MLE_disambiguation
+والسلامة وحماية,noun+noun,سَلامَة حِمايَة,True,BOAT_RENTAL-P0137,real_CAMeL_MLE_disambiguation
+وحماية البيئة,noun+noun,حِمايَة بِيئَة,True,BOAT_RENTAL-P0137,real_CAMeL_MLE_disambiguation
+متطلبات الامن والسلامة,noun+noun+noun,مُتَطَلَّبات أَمْن سَلامَة,True,BOAT_RENTAL-P0137,real_CAMeL_MLE_disambiguation
+الامن والسلامة وحماية,noun+noun+noun,أَمْن سَلامَة حِمايَة,True,BOAT_RENTAL-P0137,real_CAMeL_MLE_disambiguation
+والسلامة وحماية البيئة,noun+noun+noun,سَلامَة حِمايَة بِيئَة,True,BOAT_RENTAL-P0137,real_CAMeL_MLE_disambiguation
+وحماية البيئة البحرية,noun+noun+noun,حِمايَة بِيئَة بَحْرِيَّة,True,BOAT_RENTAL-P0137,real_CAMeL_MLE_disambiguation
+متطلبات الامن والسلامة وحماية,noun+noun+noun+noun,مُتَطَلَّبات أَمْن سَلامَة حِمايَة,True,BOAT_RENTAL-P0137,real_CAMeL_MLE_disambiguation
+الامن والسلامة وحماية البيئة,noun+noun+noun+noun,أَمْن سَلامَة حِمايَة بِيئَة,True,BOAT_RENTAL-P0137,real_CAMeL_MLE_disambiguation
+والسلامة وحماية البيئة البحرية,noun+noun+noun+noun,سَلامَة حِمايَة بِيئَة بَحْرِيَّة,True,BOAT_RENTAL-P0137,real_CAMeL_MLE_disambiguation
+الالتزام بمتطلبات,noun+noun,ٱِلْتِزام مُتَطَلَّبات,True,BOAT_RENTAL-P0138,real_CAMeL_MLE_disambiguation
+بمتطلبات الامن,noun+noun,مُتَطَلَّبات أَمْن,True,BOAT_RENTAL-P0138,real_CAMeL_MLE_disambiguation
+البيئة ومراعاة,noun+noun,بِيئَة مُراعاة,True,BOAT_RENTAL-P0138,real_CAMeL_MLE_disambiguation
+ومراعاة حالة,noun+noun,مُراعاة حالَة,True,BOAT_RENTAL-P0138,real_CAMeL_MLE_disambiguation
+حالة البحر,noun+noun,حالَة بَحْر,True,BOAT_RENTAL-P0138,real_CAMeL_MLE_disambiguation
+البحر والظروف,noun+noun,بَحْر ظَرْف,True,BOAT_RENTAL-P0138,real_CAMeL_MLE_disambiguation
+والظروف الجوية,noun+adj,ظَرْف جَوِّيّ,True,BOAT_RENTAL-P0138,real_CAMeL_MLE_disambiguation
+الجوية وحالة,adj+noun,جَوِّيّ حالَة,True,BOAT_RENTAL-P0138,real_CAMeL_MLE_disambiguation
+وحالة القارب,noun+noun,حالَة قارِب,True,BOAT_RENTAL-P0138,real_CAMeL_MLE_disambiguation
+القارب وحمولته,noun+noun,قارِب حُمُولَة,True,BOAT_RENTAL-P0138,real_CAMeL_MLE_disambiguation
+وحمولته والسرعة,noun+noun,حُمُولَة سُرْعَة,True,BOAT_RENTAL-P0138,real_CAMeL_MLE_disambiguation
+والسرعة والمسافة,noun+noun,سُرْعَة مَسافَة,True,BOAT_RENTAL-P0138,real_CAMeL_MLE_disambiguation
+والمسافة الامنة,noun+noun,مَسافَة آمِن,True,BOAT_RENTAL-P0138,real_CAMeL_MLE_disambiguation
+الالتزام بمتطلبات الامن,noun+noun+noun,ٱِلْتِزام مُتَطَلَّبات أَمْن,True,BOAT_RENTAL-P0138,real_CAMeL_MLE_disambiguation
+بمتطلبات الامن والسلامة,noun+noun+noun,مُتَطَلَّبات أَمْن سَلامَة,True,BOAT_RENTAL-P0138,real_CAMeL_MLE_disambiguation
+وحماية البيئة ومراعاة,noun+noun+noun,حِمايَة بِيئَة مُراعاة,True,BOAT_RENTAL-P0138,real_CAMeL_MLE_disambiguation
+البيئة ومراعاة حالة,noun+noun+noun,بِيئَة مُراعاة حالَة,True,BOAT_RENTAL-P0138,real_CAMeL_MLE_disambiguation
+ومراعاة حالة البحر,noun+noun+noun,مُراعاة حالَة بَحْر,True,BOAT_RENTAL-P0138,real_CAMeL_MLE_disambiguation
+حالة البحر والظروف,noun+noun+noun,حالَة بَحْر ظَرْف,True,BOAT_RENTAL-P0138,real_CAMeL_MLE_disambiguation
+البحر والظروف الجوية,noun+noun+adj,بَحْر ظَرْف جَوِّيّ,True,BOAT_RENTAL-P0138,real_CAMeL_MLE_disambiguation
+والظروف الجوية وحالة,noun+adj+noun,ظَرْف جَوِّيّ حالَة,True,BOAT_RENTAL-P0138,real_CAMeL_MLE_disambiguation
+الجوية وحالة القارب,adj+noun+noun,جَوِّيّ حالَة قارِب,True,BOAT_RENTAL-P0138,real_CAMeL_MLE_disambiguation
+وحالة القارب وحمولته,noun+noun+noun,حالَة قارِب حُمُولَة,True,BOAT_RENTAL-P0138,real_CAMeL_MLE_disambiguation
+القارب وحمولته والسرعة,noun+noun+noun,قارِب حُمُولَة سُرْعَة,True,BOAT_RENTAL-P0138,real_CAMeL_MLE_disambiguation
+وحمولته والسرعة والمسافة,noun+noun+noun,حُمُولَة سُرْعَة مَسافَة,True,BOAT_RENTAL-P0138,real_CAMeL_MLE_disambiguation
+والسرعة والمسافة الامنة,noun+noun+noun,سُرْعَة مَسافَة آمِن,True,BOAT_RENTAL-P0138,real_CAMeL_MLE_disambiguation
+الالتزام بمتطلبات الامن والسلامة,noun+noun+noun+noun,ٱِلْتِزام مُتَطَلَّبات أَمْن سَلامَة,True,BOAT_RENTAL-P0138,real_CAMeL_MLE_disambiguation
+بمتطلبات الامن والسلامة وحماية,noun+noun+noun+noun,مُتَطَلَّبات أَمْن سَلامَة حِمايَة,True,BOAT_RENTAL-P0138,real_CAMeL_MLE_disambiguation
+والسلامة وحماية البيئة ومراعاة,noun+noun+noun+noun,سَلامَة حِمايَة بِيئَة مُراعاة,True,BOAT_RENTAL-P0138,real_CAMeL_MLE_disambiguation
+وحماية البيئة ومراعاة حالة,noun+noun+noun+noun,حِمايَة بِيئَة مُراعاة حالَة,True,BOAT_RENTAL-P0138,real_CAMeL_MLE_disambiguation
+البيئة ومراعاة حالة البحر,noun+noun+noun+noun,بِيئَة مُراعاة حالَة بَحْر,True,BOAT_RENTAL-P0138,real_CAMeL_MLE_disambiguation
+ومراعاة حالة البحر والظروف,noun+noun+noun+noun,مُراعاة حالَة بَحْر ظَرْف,True,BOAT_RENTAL-P0138,real_CAMeL_MLE_disambiguation
+حالة البحر والظروف الجوية,noun+noun+noun+adj,حالَة بَحْر ظَرْف جَوِّيّ,True,BOAT_RENTAL-P0138,real_CAMeL_MLE_disambiguation
+البحر والظروف الجوية وحالة,noun+noun+adj+noun,بَحْر ظَرْف جَوِّيّ حالَة,True,BOAT_RENTAL-P0138,real_CAMeL_MLE_disambiguation
+والظروف الجوية وحالة القارب,noun+adj+noun+noun,ظَرْف جَوِّيّ حالَة قارِب,True,BOAT_RENTAL-P0138,real_CAMeL_MLE_disambiguation
+الجوية وحالة القارب وحمولته,adj+noun+noun+noun,جَوِّيّ حالَة قارِب حُمُولَة,True,BOAT_RENTAL-P0138,real_CAMeL_MLE_disambiguation
+وحالة القارب وحمولته والسرعة,noun+noun+noun+noun,حالَة قارِب حُمُولَة سُرْعَة,True,BOAT_RENTAL-P0138,real_CAMeL_MLE_disambiguation
+القارب وحمولته والسرعة والمسافة,noun+noun+noun+noun,قارِب حُمُولَة سُرْعَة مَسافَة,True,BOAT_RENTAL-P0138,real_CAMeL_MLE_disambiguation
+وحمولته والسرعة والمسافة الامنة,noun+noun+noun+noun,حُمُولَة سُرْعَة مَسافَة آمِن,True,BOAT_RENTAL-P0138,real_CAMeL_MLE_disambiguation
+اتخاذ جميع,noun+noun,ٱِتِّخاذ جَمِيع,True,BOAT_RENTAL-P0139,real_CAMeL_MLE_disambiguation
+جميع التدابير,noun+noun,جَمِيع تَدْبِير,True,BOAT_RENTAL-P0139,real_CAMeL_MLE_disambiguation
+التدابير اللازمة,noun+adj,تَدْبِير لازِم,True,BOAT_RENTAL-P0139,real_CAMeL_MLE_disambiguation
+اللازمة لضمان,adj+noun,لازِم ضَمان,True,BOAT_RENTAL-P0139,real_CAMeL_MLE_disambiguation
+لضمان سلامة,noun+noun,ضَمان سَلامَة,True,BOAT_RENTAL-P0139,real_CAMeL_MLE_disambiguation
+سلامة الركاب,noun+noun,سَلامَة راكِب,True,BOAT_RENTAL-P0139,real_CAMeL_MLE_disambiguation
+الركاب اثناء,noun+noun,راكِب ثِنْي,True,BOAT_RENTAL-P0139,real_CAMeL_MLE_disambiguation
+اثناء الصعود,noun+noun,ثِنْي صُعُود,True,BOAT_RENTAL-P0139,real_CAMeL_MLE_disambiguation
+الصعود والنزول,noun+noun,صُعُود نُزُول,True,BOAT_RENTAL-P0139,real_CAMeL_MLE_disambiguation
+والنزول واثناء,noun+noun,نُزُول ثِنْي,True,BOAT_RENTAL-P0139,real_CAMeL_MLE_disambiguation
+واثناء الرحلة,noun+noun,ثِنْي رِحْلَة,True,BOAT_RENTAL-P0139,real_CAMeL_MLE_disambiguation
+اتخاذ جميع التدابير,noun+noun+noun,ٱِتِّخاذ جَمِيع تَدْبِير,True,BOAT_RENTAL-P0139,real_CAMeL_MLE_disambiguation
+جميع التدابير اللازمة,noun+noun+adj,جَمِيع تَدْبِير لازِم,True,BOAT_RENTAL-P0139,real_CAMeL_MLE_disambiguation
+التدابير اللازمة لضمان,noun+adj+noun,تَدْبِير لازِم ضَمان,True,BOAT_RENTAL-P0139,real_CAMeL_MLE_disambiguation
+اللازمة لضمان سلامة,adj+noun+noun,لازِم ضَمان سَلامَة,True,BOAT_RENTAL-P0139,real_CAMeL_MLE_disambiguation
+لضمان سلامة الركاب,noun+noun+noun,ضَمان سَلامَة راكِب,True,BOAT_RENTAL-P0139,real_CAMeL_MLE_disambiguation
+سلامة الركاب اثناء,noun+noun+noun,سَلامَة راكِب ثِنْي,True,BOAT_RENTAL-P0139,real_CAMeL_MLE_disambiguation
+الركاب اثناء الصعود,noun+noun+noun,راكِب ثِنْي صُعُود,True,BOAT_RENTAL-P0139,real_CAMeL_MLE_disambiguation
+اثناء الصعود والنزول,noun+noun+noun,ثِنْي صُعُود نُزُول,True,BOAT_RENTAL-P0139,real_CAMeL_MLE_disambiguation
+الصعود والنزول واثناء,noun+noun+noun,صُعُود نُزُول ثِنْي,True,BOAT_RENTAL-P0139,real_CAMeL_MLE_disambiguation
+والنزول واثناء الرحلة,noun+noun+noun,نُزُول ثِنْي رِحْلَة,True,BOAT_RENTAL-P0139,real_CAMeL_MLE_disambiguation
+اتخاذ جميع التدابير اللازمة,noun+noun+noun+adj,ٱِتِّخاذ جَمِيع تَدْبِير لازِم,True,BOAT_RENTAL-P0139,real_CAMeL_MLE_disambiguation
+جميع التدابير اللازمة لضمان,noun+noun+adj+noun,جَمِيع تَدْبِير لازِم ضَمان,True,BOAT_RENTAL-P0139,real_CAMeL_MLE_disambiguation
+التدابير اللازمة لضمان سلامة,noun+adj+noun+noun,تَدْبِير لازِم ضَمان سَلامَة,True,BOAT_RENTAL-P0139,real_CAMeL_MLE_disambiguation
+اللازمة لضمان سلامة الركاب,adj+noun+noun+noun,لازِم ضَمان سَلامَة راكِب,True,BOAT_RENTAL-P0139,real_CAMeL_MLE_disambiguation
+لضمان سلامة الركاب اثناء,noun+noun+noun+noun,ضَمان سَلامَة راكِب ثِنْي,True,BOAT_RENTAL-P0139,real_CAMeL_MLE_disambiguation
+سلامة الركاب اثناء الصعود,noun+noun+noun+noun,سَلامَة راكِب ثِنْي صُعُود,True,BOAT_RENTAL-P0139,real_CAMeL_MLE_disambiguation
+الركاب اثناء الصعود والنزول,noun+noun+noun+noun,راكِب ثِنْي صُعُود نُزُول,True,BOAT_RENTAL-P0139,real_CAMeL_MLE_disambiguation
+اثناء الصعود والنزول واثناء,noun+noun+noun+noun,ثِنْي صُعُود نُزُول ثِنْي,True,BOAT_RENTAL-P0139,real_CAMeL_MLE_disambiguation
+الصعود والنزول واثناء الرحلة,noun+noun+noun+noun,صُعُود نُزُول ثِنْي رِحْلَة,True,BOAT_RENTAL-P0139,real_CAMeL_MLE_disambiguation
+تزويد المستفيدين,noun+noun,تَزْوِيد مُسْتَفِيد,True,BOAT_RENTAL-P0140,real_CAMeL_MLE_disambiguation
+المستفيدين بالارشادات,noun+noun,مُسْتَفِيد إِرْشاد,True,BOAT_RENTAL-P0140,real_CAMeL_MLE_disambiguation
+بالارشادات والتعليمات,noun+noun,إِرْشاد تَعْلِيم,True,BOAT_RENTAL-P0140,real_CAMeL_MLE_disambiguation
+والتعليمات اللازمة,noun+adj,تَعْلِيم لازِم,True,BOAT_RENTAL-P0140,real_CAMeL_MLE_disambiguation
+اللازمة للاستخدام,adj+noun,لازِم ٱِسْتِخْدام,True,BOAT_RENTAL-P0140,real_CAMeL_MLE_disambiguation
+للاستخدام الامن,noun+noun,ٱِسْتِخْدام أَمْن,True,BOAT_RENTAL-P0140,real_CAMeL_MLE_disambiguation
+والانشطة المقدمة,noun+adj,نَشاط مُقَدَّم,True,BOAT_RENTAL-P0140,real_CAMeL_MLE_disambiguation
+المقدمة قبل,adj+noun,مُقَدَّم قِبَل,True,BOAT_RENTAL-P0140,real_CAMeL_MLE_disambiguation
+قبل بدء,noun+noun,قِبَل بَدْء,True,BOAT_RENTAL-P0140,real_CAMeL_MLE_disambiguation
+بدء الرحلة,noun+noun,بَدْء رِحْلَة,True,BOAT_RENTAL-P0140,real_CAMeL_MLE_disambiguation
+تزويد المستفيدين بالارشادات,noun+noun+noun,تَزْوِيد مُسْتَفِيد إِرْشاد,True,BOAT_RENTAL-P0140,real_CAMeL_MLE_disambiguation
+المستفيدين بالارشادات والتعليمات,noun+noun+noun,مُسْتَفِيد إِرْشاد تَعْلِيم,True,BOAT_RENTAL-P0140,real_CAMeL_MLE_disambiguation
+بالارشادات والتعليمات اللازمة,noun+noun+adj,إِرْشاد تَعْلِيم لازِم,True,BOAT_RENTAL-P0140,real_CAMeL_MLE_disambiguation
+والتعليمات اللازمة للاستخدام,noun+adj+noun,تَعْلِيم لازِم ٱِسْتِخْدام,True,BOAT_RENTAL-P0140,real_CAMeL_MLE_disambiguation
+اللازمة للاستخدام الامن,adj+noun+noun,لازِم ٱِسْتِخْدام أَمْن,True,BOAT_RENTAL-P0140,real_CAMeL_MLE_disambiguation
+النزهة والانشطة المقدمة,noun+noun+adj,نُزْهَة نَشاط مُقَدَّم,True,BOAT_RENTAL-P0140,real_CAMeL_MLE_disambiguation
+والانشطة المقدمة قبل,noun+adj+noun,نَشاط مُقَدَّم قِبَل,True,BOAT_RENTAL-P0140,real_CAMeL_MLE_disambiguation
+المقدمة قبل بدء,adj+noun+noun,مُقَدَّم قِبَل بَدْء,True,BOAT_RENTAL-P0140,real_CAMeL_MLE_disambiguation
+قبل بدء الرحلة,noun+noun+noun,قِبَل بَدْء رِحْلَة,True,BOAT_RENTAL-P0140,real_CAMeL_MLE_disambiguation
+تزويد المستفيدين بالارشادات والتعليمات,noun+noun+noun+noun,تَزْوِيد مُسْتَفِيد إِرْشاد تَعْلِيم,True,BOAT_RENTAL-P0140,real_CAMeL_MLE_disambiguation
+المستفيدين بالارشادات والتعليمات اللازمة,noun+noun+noun+adj,مُسْتَفِيد إِرْشاد تَعْلِيم لازِم,True,BOAT_RENTAL-P0140,real_CAMeL_MLE_disambiguation
+بالارشادات والتعليمات اللازمة للاستخدام,noun+noun+adj+noun,إِرْشاد تَعْلِيم لازِم ٱِسْتِخْدام,True,BOAT_RENTAL-P0140,real_CAMeL_MLE_disambiguation
+والتعليمات اللازمة للاستخدام الامن,noun+adj+noun+noun,تَعْلِيم لازِم ٱِسْتِخْدام أَمْن,True,BOAT_RENTAL-P0140,real_CAMeL_MLE_disambiguation
+النزهة والانشطة المقدمة قبل,noun+noun+adj+noun,نُزْهَة نَشاط مُقَدَّم قِبَل,True,BOAT_RENTAL-P0140,real_CAMeL_MLE_disambiguation
+والانشطة المقدمة قبل بدء,noun+adj+noun+noun,نَشاط مُقَدَّم قِبَل بَدْء,True,BOAT_RENTAL-P0140,real_CAMeL_MLE_disambiguation
+المقدمة قبل بدء الرحلة,adj+noun+noun+noun,مُقَدَّم قِبَل بَدْء رِحْلَة,True,BOAT_RENTAL-P0140,real_CAMeL_MLE_disambiguation
+توعية المستفيدين,noun+noun,تَوْعِيَة مُسْتَفِيد,True,BOAT_RENTAL-P0141,real_CAMeL_MLE_disambiguation
+المستفيدين بمتطلبات,noun+noun,مُسْتَفِيد مُتَطَلَّبات,True,BOAT_RENTAL-P0141,real_CAMeL_MLE_disambiguation
+والسلامة اثناء,noun+noun,سَلامَة ثِنْي,True,BOAT_RENTAL-P0141,real_CAMeL_MLE_disambiguation
+اثناء الرحلة,noun+noun,ثِنْي رِحْلَة,True,BOAT_RENTAL-P0141,real_CAMeL_MLE_disambiguation
+الالتزام بالتعليمات,noun+noun,ٱِلْتِزام تَعْلِيم,True,BOAT_RENTAL-P0141,real_CAMeL_MLE_disambiguation
+بالتعليمات الصادرة,noun+adj,تَعْلِيم صادِر,True,BOAT_RENTAL-P0141,real_CAMeL_MLE_disambiguation
+الطاقم وعدم,noun+noun,طاقِم عَدَم,True,BOAT_RENTAL-P0141,real_CAMeL_MLE_disambiguation
+وعدم القيام,noun+noun,عَدَم قِيام,True,BOAT_RENTAL-P0141,real_CAMeL_MLE_disambiguation
+سلامة الرحلة,noun+noun,سَلامَة رِحْلَة,True,BOAT_RENTAL-P0141,real_CAMeL_MLE_disambiguation
+توعية المستفيدين بمتطلبات,noun+noun+noun,تَوْعِيَة مُسْتَفِيد مُتَطَلَّبات,True,BOAT_RENTAL-P0141,real_CAMeL_MLE_disambiguation
+المستفيدين بمتطلبات الامن,noun+noun+noun,مُسْتَفِيد مُتَطَلَّبات أَمْن,True,BOAT_RENTAL-P0141,real_CAMeL_MLE_disambiguation
+الامن والسلامة اثناء,noun+noun+noun,أَمْن سَلامَة ثِنْي,True,BOAT_RENTAL-P0141,real_CAMeL_MLE_disambiguation
+والسلامة اثناء الرحلة,noun+noun+noun,سَلامَة ثِنْي رِحْلَة,True,BOAT_RENTAL-P0141,real_CAMeL_MLE_disambiguation
+الالتزام بالتعليمات الصادرة,noun+noun+adj,ٱِلْتِزام تَعْلِيم صادِر,True,BOAT_RENTAL-P0141,real_CAMeL_MLE_disambiguation
+الطاقم وعدم القيام,noun+noun+noun,طاقِم عَدَم قِيام,True,BOAT_RENTAL-P0141,real_CAMeL_MLE_disambiguation
+توعية المستفيدين بمتطلبات الامن,noun+noun+noun+noun,تَوْعِيَة مُسْتَفِيد مُتَطَلَّبات أَمْن,True,BOAT_RENTAL-P0141,real_CAMeL_MLE_disambiguation
+المستفيدين بمتطلبات الامن والسلامة,noun+noun+noun+noun,مُسْتَفِيد مُتَطَلَّبات أَمْن سَلامَة,True,BOAT_RENTAL-P0141,real_CAMeL_MLE_disambiguation
+بمتطلبات الامن والسلامة اثناء,noun+noun+noun+noun,مُتَطَلَّبات أَمْن سَلامَة ثِنْي,True,BOAT_RENTAL-P0141,real_CAMeL_MLE_disambiguation
+الامن والسلامة اثناء الرحلة,noun+noun+noun+noun,أَمْن سَلامَة ثِنْي رِحْلَة,True,BOAT_RENTAL-P0141,real_CAMeL_MLE_disambiguation
+طبيعة الانشطة,noun+noun,طَبِيعَة نَشاط,True,BOAT_RENTAL-P0142,real_CAMeL_MLE_disambiguation
+متطلبات مرتبطة,noun+adj,مُتَطَلَّبات مُرْتَبِط,True,BOAT_RENTAL-P0142,real_CAMeL_MLE_disambiguation
+القيود العمرية,noun+adj,قَيْد عُمْرِيّ,True,BOAT_RENTAL-P0142,real_CAMeL_MLE_disambiguation
+طبيعة الانشطة والخدمات,noun+noun+noun,طَبِيعَة نَشاط خِدْمَة,True,BOAT_RENTAL-P0142,real_CAMeL_MLE_disambiguation
+الانشطة والخدمات الاضافية,noun+noun+adj,نَشاط خِدْمَة إِضافِيّ,True,BOAT_RENTAL-P0142,real_CAMeL_MLE_disambiguation
+طبيعة الانشطة والخدمات الاضافية,noun+noun+noun+adj,طَبِيعَة نَشاط خِدْمَة إِضافِيّ,True,BOAT_RENTAL-P0142,real_CAMeL_MLE_disambiguation
+المستفيدين باهمية,noun+noun,مُسْتَفِيد أَهَمِّيَّة,True,BOAT_RENTAL-P0143,real_CAMeL_MLE_disambiguation
+باهمية المحافظة,noun+noun,أَهَمِّيَّة مُحافَظَة,True,BOAT_RENTAL-P0143,real_CAMeL_MLE_disambiguation
+البحرية والتنوع,noun+noun,بَحْرِيَّة تَنَوُّع,True,BOAT_RENTAL-P0143,real_CAMeL_MLE_disambiguation
+والتنوع الاحيائي,noun+adj,تَنَوُّع أَحْيائِيّ,True,BOAT_RENTAL-P0143,real_CAMeL_MLE_disambiguation
+توعية المستفيدين باهمية,noun+noun+noun,تَوْعِيَة مُسْتَفِيد أَهَمِّيَّة,True,BOAT_RENTAL-P0143,real_CAMeL_MLE_disambiguation
+المستفيدين باهمية المحافظة,noun+noun+noun,مُسْتَفِيد أَهَمِّيَّة مُحافَظَة,True,BOAT_RENTAL-P0143,real_CAMeL_MLE_disambiguation
+البيئة البحرية والتنوع,noun+noun+noun,بِيئَة بَحْرِيَّة تَنَوُّع,True,BOAT_RENTAL-P0143,real_CAMeL_MLE_disambiguation
+البحرية والتنوع الاحيائي,noun+noun+adj,بَحْرِيَّة تَنَوُّع أَحْيائِيّ,True,BOAT_RENTAL-P0143,real_CAMeL_MLE_disambiguation
+توعية المستفيدين باهمية المحافظة,noun+noun+noun+noun,تَوْعِيَة مُسْتَفِيد أَهَمِّيَّة مُحافَظَة,True,BOAT_RENTAL-P0143,real_CAMeL_MLE_disambiguation
+البيئة البحرية والتنوع الاحيائي,noun+noun+noun+adj,بِيئَة بَحْرِيَّة تَنَوُّع أَحْيائِيّ,True,BOAT_RENTAL-P0143,real_CAMeL_MLE_disambiguation
+توفير ارشادات,noun+noun,تَوْفِير إِرْشاد,True,BOAT_RENTAL-P0144,real_CAMeL_MLE_disambiguation
+ارشادات واضحة,noun+adj,إِرْشاد واضِح,True,BOAT_RENTAL-P0144,real_CAMeL_MLE_disambiguation
+القارب للمستفيدين,noun+noun,قارِب مُسْتَفِيد,True,BOAT_RENTAL-P0144,real_CAMeL_MLE_disambiguation
+بالاستخدام الامن,noun+noun,ٱِسْتِخْدام أَمْن,True,BOAT_RENTAL-P0144,real_CAMeL_MLE_disambiguation
+الامن للقارب,noun+noun,أَمْن قارِب,True,BOAT_RENTAL-P0144,real_CAMeL_MLE_disambiguation
+للقارب والمحافظة,noun+noun,قارِب مُحافَظَة,True,BOAT_RENTAL-P0144,real_CAMeL_MLE_disambiguation
+توفير ارشادات واضحة,noun+noun+adj,تَوْفِير إِرْشاد واضِح,True,BOAT_RENTAL-P0144,real_CAMeL_MLE_disambiguation
+متن القارب للمستفيدين,noun+noun+noun,مَتْن قارِب مُسْتَفِيد,True,BOAT_RENTAL-P0144,real_CAMeL_MLE_disambiguation
+بالاستخدام الامن للقارب,noun+noun+noun,ٱِسْتِخْدام أَمْن قارِب,True,BOAT_RENTAL-P0144,real_CAMeL_MLE_disambiguation
+الامن للقارب والمحافظة,noun+noun+noun,أَمْن قارِب مُحافَظَة,True,BOAT_RENTAL-P0144,real_CAMeL_MLE_disambiguation
+بالاستخدام الامن للقارب والمحافظة,noun+noun+noun+noun,ٱِسْتِخْدام أَمْن قارِب مُحافَظَة,True,BOAT_RENTAL-P0144,real_CAMeL_MLE_disambiguation
+ابلاغ الهيئة,noun+noun,إِبْلاغ هَيْئَة,True,BOAT_RENTAL-P0145,real_CAMeL_MLE_disambiguation
+والجهات المختصة,noun+noun,جِهَة مُخْتَصّ,True,BOAT_RENTAL-P0145,real_CAMeL_MLE_disambiguation
+بحسب الحال,noun+noun,حَسَب حال,True,BOAT_RENTAL-P0145,real_CAMeL_MLE_disambiguation
+واقعة جوهرية,noun+adj,واقِعَة جَوْهَرِيّ,True,BOAT_RENTAL-P0145,real_CAMeL_MLE_disambiguation
+امن المستفيدين,noun+noun,أَمْن مُسْتَفِيد,True,BOAT_RENTAL-P0145,real_CAMeL_MLE_disambiguation
+جودة التجربة,noun+noun,جُودَة تَجْرِبَة,True,BOAT_RENTAL-P0145,real_CAMeL_MLE_disambiguation
+التجربة السياحية,noun+adj,تَجْرِبَة سِياحِيّ,True,BOAT_RENTAL-P0145,real_CAMeL_MLE_disambiguation
+استمرارية تقديم,noun+noun,ٱِسْتِمْرارِيَّة تَقْدِيم,True,BOAT_RENTAL-P0145,real_CAMeL_MLE_disambiguation
+ابلاغ الهيئة والجهات,noun+noun+noun,إِبْلاغ هَيْئَة جِهَة,True,BOAT_RENTAL-P0145,real_CAMeL_MLE_disambiguation
+الهيئة والجهات المختصة,noun+noun+noun,هَيْئَة جِهَة مُخْتَصّ,True,BOAT_RENTAL-P0145,real_CAMeL_MLE_disambiguation
+والجهات المختصة بحسب,noun+noun+noun,جِهَة مُخْتَصّ حَسَب,True,BOAT_RENTAL-P0145,real_CAMeL_MLE_disambiguation
+المختصة بحسب الحال,noun+noun+noun,مُخْتَصّ حَسَب حال,True,BOAT_RENTAL-P0145,real_CAMeL_MLE_disambiguation
+جودة التجربة السياحية,noun+noun+adj,جُودَة تَجْرِبَة سِياحِيّ,True,BOAT_RENTAL-P0145,real_CAMeL_MLE_disambiguation
+استمرارية تقديم الخدمة,noun+noun+noun,ٱِسْتِمْرارِيَّة تَقْدِيم خِدْمَة,True,BOAT_RENTAL-P0145,real_CAMeL_MLE_disambiguation
+ابلاغ الهيئة والجهات المختصة,noun+noun+noun+noun,إِبْلاغ هَيْئَة جِهَة مُخْتَصّ,True,BOAT_RENTAL-P0145,real_CAMeL_MLE_disambiguation
+الهيئة والجهات المختصة بحسب,noun+noun+noun+noun,هَيْئَة جِهَة مُخْتَصّ حَسَب,True,BOAT_RENTAL-P0145,real_CAMeL_MLE_disambiguation
+والجهات المختصة بحسب الحال,noun+noun+noun+noun,جِهَة مُخْتَصّ حَسَب حال,True,BOAT_RENTAL-P0145,real_CAMeL_MLE_disambiguation
+الموافقات اللازمة,noun+adj,مُوافَقَة لازِم,True,BOAT_RENTAL-P0146,real_CAMeL_MLE_disambiguation
+برج المراقبة,noun_prop+noun,بُرْج مُراقَبَة,True,BOAT_RENTAL-P0146,real_CAMeL_MLE_disambiguation
+المراقبة للابحار,noun+noun,مُراقَبَة بَحْر,True,BOAT_RENTAL-P0146,real_CAMeL_MLE_disambiguation
+المسارات البحرية,noun+noun,مَسار بَحْرِيَّة,True,BOAT_RENTAL-P0146,real_CAMeL_MLE_disambiguation
+البحرية التابعة,noun+adj,بَحْرِيَّة تابِع,True,BOAT_RENTAL-P0146,real_CAMeL_MLE_disambiguation
+التابعة لمناطق,adj+noun,تابِع مِنْطَقَة,True,BOAT_RENTAL-P0146,real_CAMeL_MLE_disambiguation
+لمناطق شركة,noun+noun,مِنْطَقَة شَرِكَة,True,BOAT_RENTAL-P0146,real_CAMeL_MLE_disambiguation
+شركة البحر,noun+noun,شَرِكَة بَحْر,True,BOAT_RENTAL-P0146,real_CAMeL_MLE_disambiguation
+الدولية وشركة,adj+noun,دَوْلِيّ شَرِكَة,True,BOAT_RENTAL-P0146,real_CAMeL_MLE_disambiguation
+وشركة نيوم,noun+noun_prop,شَرِكَة نيوم,True,BOAT_RENTAL-P0146,real_CAMeL_MLE_disambiguation
+برج المراقبة للابحار,noun_prop+noun+noun,بُرْج مُراقَبَة بَحْر,True,BOAT_RENTAL-P0146,real_CAMeL_MLE_disambiguation
+المسارات البحرية التابعة,noun+noun+adj,مَسار بَحْرِيَّة تابِع,True,BOAT_RENTAL-P0146,real_CAMeL_MLE_disambiguation
+البحرية التابعة لمناطق,noun+adj+noun,بَحْرِيَّة تابِع مِنْطَقَة,True,BOAT_RENTAL-P0146,real_CAMeL_MLE_disambiguation
+التابعة لمناطق شركة,adj+noun+noun,تابِع مِنْطَقَة شَرِكَة,True,BOAT_RENTAL-P0146,real_CAMeL_MLE_disambiguation
+لمناطق شركة البحر,noun+noun+noun,مِنْطَقَة شَرِكَة بَحْر,True,BOAT_RENTAL-P0146,real_CAMeL_MLE_disambiguation
+شركة البحر الاحمر,noun+noun+noun,شَرِكَة بَحْر أَحْمَر,True,BOAT_RENTAL-P0146,real_CAMeL_MLE_disambiguation
+الاحمر الدولية وشركة,noun+adj+noun,أَحْمَر دَوْلِيّ شَرِكَة,True,BOAT_RENTAL-P0146,real_CAMeL_MLE_disambiguation
+الدولية وشركة نيوم,adj+noun+noun_prop,دَوْلِيّ شَرِكَة نيوم,True,BOAT_RENTAL-P0146,real_CAMeL_MLE_disambiguation
+المسارات البحرية التابعة لمناطق,noun+noun+adj+noun,مَسار بَحْرِيَّة تابِع مِنْطَقَة,True,BOAT_RENTAL-P0146,real_CAMeL_MLE_disambiguation
+البحرية التابعة لمناطق شركة,noun+adj+noun+noun,بَحْرِيَّة تابِع مِنْطَقَة شَرِكَة,True,BOAT_RENTAL-P0146,real_CAMeL_MLE_disambiguation
+التابعة لمناطق شركة البحر,adj+noun+noun+noun,تابِع مِنْطَقَة شَرِكَة بَحْر,True,BOAT_RENTAL-P0146,real_CAMeL_MLE_disambiguation
+لمناطق شركة البحر الاحمر,noun+noun+noun+noun,مِنْطَقَة شَرِكَة بَحْر أَحْمَر,True,BOAT_RENTAL-P0146,real_CAMeL_MLE_disambiguation
+شركة البحر الاحمر الدولية,noun+noun+noun+adj,شَرِكَة بَحْر أَحْمَر دَوْلِيّ,True,BOAT_RENTAL-P0146,real_CAMeL_MLE_disambiguation
+البحر الاحمر الدولية وشركة,noun+noun+adj+noun,بَحْر أَحْمَر دَوْلِيّ شَرِكَة,True,BOAT_RENTAL-P0146,real_CAMeL_MLE_disambiguation
+الاحمر الدولية وشركة نيوم,noun+adj+noun+noun_prop,أَحْمَر دَوْلِيّ شَرِكَة نيوم,True,BOAT_RENTAL-P0146,real_CAMeL_MLE_disambiguation
+عدم الرسو,noun+noun_prop,عَدَم الرسو,True,BOAT_RENTAL-P0147,real_CAMeL_MLE_disambiguation
+المناطق غير,noun+noun,مِنْطَقَة غَيْر,True,BOAT_RENTAL-P0147,real_CAMeL_MLE_disambiguation
+غير المخصصة,noun+adj,غَيْر مُخَصَّص,True,BOAT_RENTAL-P0147,real_CAMeL_MLE_disambiguation
+الاوقات غير,noun+noun,وَقْت غَيْر,True,BOAT_RENTAL-P0147,real_CAMeL_MLE_disambiguation
+حالات الطوارئ,noun+noun,حالَة طارِئَة,True,BOAT_RENTAL-P0147,real_CAMeL_MLE_disambiguation
+المناطق غير المخصصة,noun+noun+adj,مِنْطَقَة غَيْر مُخَصَّص,True,BOAT_RENTAL-P0147,real_CAMeL_MLE_disambiguation
+الاوقات غير المصرح,noun+noun+adj,وَقْت غَيْر مُصَرَّح,True,BOAT_RENTAL-P0147,real_CAMeL_MLE_disambiguation
+اعداد خطة,noun+noun,إِعْداد خُطَّة,True,BOAT_RENTAL-P0148,real_CAMeL_MLE_disambiguation
+خطة لادارة,noun+noun,خُطَّة إِدارَة,True,BOAT_RENTAL-P0148,real_CAMeL_MLE_disambiguation
+لادارة النفايات,noun+noun,إِدارَة نُفايَة,True,BOAT_RENTAL-P0148,real_CAMeL_MLE_disambiguation
+الالتزام باستخدام,noun+noun,ٱِلْتِزام ٱِسْتِخْدام,True,BOAT_RENTAL-P0148,real_CAMeL_MLE_disambiguation
+باستخدام نقاط,noun+noun,ٱِسْتِخْدام نُقْطَة,True,BOAT_RENTAL-P0148,real_CAMeL_MLE_disambiguation
+نقاط تجميع,noun+noun,نُقْطَة تَجْمِيع,True,BOAT_RENTAL-P0148,real_CAMeL_MLE_disambiguation
+تجميع المخلفات,noun+noun,تَجْمِيع مُخَلَّف,True,BOAT_RENTAL-P0148,real_CAMeL_MLE_disambiguation
+المخلفات المخصصة,noun+adj,مُخَلَّف مُخَصَّص,True,BOAT_RENTAL-P0148,real_CAMeL_MLE_disambiguation
+والمعتمدة وعدم,adj+noun,مُعْتَمَد عَدَم,True,BOAT_RENTAL-P0148,real_CAMeL_MLE_disambiguation
+وعدم التخلص,noun+noun,عَدَم تَخَلُّص,True,BOAT_RENTAL-P0148,real_CAMeL_MLE_disambiguation
+النفايات سواء,noun+noun,نُفايَة سَواء,True,BOAT_RENTAL-P0148,real_CAMeL_MLE_disambiguation
+سواء الصلبة,noun+adj,سَواء صُلْب,True,BOAT_RENTAL-P0148,real_CAMeL_MLE_disambiguation
+غير الاماكن,noun+noun,غَيْر مَكان,True,BOAT_RENTAL-P0148,real_CAMeL_MLE_disambiguation
+الاماكن المخصصة,noun+adj,مَكان مُخَصَّص,True,BOAT_RENTAL-P0148,real_CAMeL_MLE_disambiguation
+اعداد خطة لادارة,noun+noun+noun,إِعْداد خُطَّة إِدارَة,True,BOAT_RENTAL-P0148,real_CAMeL_MLE_disambiguation
+خطة لادارة النفايات,noun+noun+noun,خُطَّة إِدارَة نُفايَة,True,BOAT_RENTAL-P0148,real_CAMeL_MLE_disambiguation
+الالتزام باستخدام نقاط,noun+noun+noun,ٱِلْتِزام ٱِسْتِخْدام نُقْطَة,True,BOAT_RENTAL-P0148,real_CAMeL_MLE_disambiguation
+باستخدام نقاط تجميع,noun+noun+noun,ٱِسْتِخْدام نُقْطَة تَجْمِيع,True,BOAT_RENTAL-P0148,real_CAMeL_MLE_disambiguation
+نقاط تجميع المخلفات,noun+noun+noun,نُقْطَة تَجْمِيع مُخَلَّف,True,BOAT_RENTAL-P0148,real_CAMeL_MLE_disambiguation
+تجميع المخلفات المخصصة,noun+noun+adj,تَجْمِيع مُخَلَّف مُخَصَّص,True,BOAT_RENTAL-P0148,real_CAMeL_MLE_disambiguation
+المخلفات المخصصة والمعتمدة,noun+adj+adj,مُخَلَّف مُخَصَّص مُعْتَمَد,True,BOAT_RENTAL-P0148,real_CAMeL_MLE_disambiguation
+المخصصة والمعتمدة وعدم,adj+adj+noun,مُخَصَّص مُعْتَمَد عَدَم,True,BOAT_RENTAL-P0148,real_CAMeL_MLE_disambiguation
+والمعتمدة وعدم التخلص,adj+noun+noun,مُعْتَمَد عَدَم تَخَلُّص,True,BOAT_RENTAL-P0148,real_CAMeL_MLE_disambiguation
+النفايات سواء الصلبة,noun+noun+adj,نُفايَة سَواء صُلْب,True,BOAT_RENTAL-P0148,real_CAMeL_MLE_disambiguation
+غير الاماكن المخصصة,noun+noun+adj,غَيْر مَكان مُخَصَّص,True,BOAT_RENTAL-P0148,real_CAMeL_MLE_disambiguation
+اعداد خطة لادارة النفايات,noun+noun+noun+noun,إِعْداد خُطَّة إِدارَة نُفايَة,True,BOAT_RENTAL-P0148,real_CAMeL_MLE_disambiguation
+الالتزام باستخدام نقاط تجميع,noun+noun+noun+noun,ٱِلْتِزام ٱِسْتِخْدام نُقْطَة تَجْمِيع,True,BOAT_RENTAL-P0148,real_CAMeL_MLE_disambiguation
+باستخدام نقاط تجميع المخلفات,noun+noun+noun+noun,ٱِسْتِخْدام نُقْطَة تَجْمِيع مُخَلَّف,True,BOAT_RENTAL-P0148,real_CAMeL_MLE_disambiguation
+نقاط تجميع المخلفات المخصصة,noun+noun+noun+adj,نُقْطَة تَجْمِيع مُخَلَّف مُخَصَّص,True,BOAT_RENTAL-P0148,real_CAMeL_MLE_disambiguation
+تجميع المخلفات المخصصة والمعتمدة,noun+noun+adj+adj,تَجْمِيع مُخَلَّف مُخَصَّص مُعْتَمَد,True,BOAT_RENTAL-P0148,real_CAMeL_MLE_disambiguation
+المخلفات المخصصة والمعتمدة وعدم,noun+adj+adj+noun,مُخَلَّف مُخَصَّص مُعْتَمَد عَدَم,True,BOAT_RENTAL-P0148,real_CAMeL_MLE_disambiguation
+المخصصة والمعتمدة وعدم التخلص,adj+adj+noun+noun,مُخَصَّص مُعْتَمَد عَدَم تَخَلُّص,True,BOAT_RENTAL-P0148,real_CAMeL_MLE_disambiguation
+باستخدام المرساة,noun+noun,ٱِسْتِخْدام مَرْسَى,True,BOAT_RENTAL-P0149,real_CAMeL_MLE_disambiguation
+المواقع المحددة,noun+adj,مَوْقِع مُحَدَّد,True,BOAT_RENTAL-P0149,real_CAMeL_MLE_disambiguation
+المختصة والحصول,noun+noun,مُخْتَصّ حُصُول,True,BOAT_RENTAL-P0149,real_CAMeL_MLE_disambiguation
+اللازمة قبل,adj+noun,لازِم قِبَل,True,BOAT_RENTAL-P0149,real_CAMeL_MLE_disambiguation
+قبل الرسو,noun+noun_prop,قِبَل الرسو,True,BOAT_RENTAL-P0149,real_CAMeL_MLE_disambiguation
+الرسو ضمن,noun_prop+noun,الرسو ضِمْن,True,BOAT_RENTAL-P0149,real_CAMeL_MLE_disambiguation
+ضمن حدود,noun+noun,ضِمْن حَدّ,True,BOAT_RENTAL-P0149,real_CAMeL_MLE_disambiguation
+حدود المشاريع,noun+noun,حَدّ مَشْرُوع,True,BOAT_RENTAL-P0149,real_CAMeL_MLE_disambiguation
+المشاريع الخاصة,noun+adj,مَشْرُوع خاصّ,True,BOAT_RENTAL-P0149,real_CAMeL_MLE_disambiguation
+الخاصة بشركة,adj+noun,خاصّ شَرِكَة,True,BOAT_RENTAL-P0149,real_CAMeL_MLE_disambiguation
+بشركة البحر,noun+noun,شَرِكَة بَحْر,True,BOAT_RENTAL-P0149,real_CAMeL_MLE_disambiguation
+الالتزام باستخدام المرساة,noun+noun+noun,ٱِلْتِزام ٱِسْتِخْدام مَرْسَى,True,BOAT_RENTAL-P0149,real_CAMeL_MLE_disambiguation
+المواقع المحددة والمعتمدة,noun+adj+adj,مَوْقِع مُحَدَّد مُعْتَمَد,True,BOAT_RENTAL-P0149,real_CAMeL_MLE_disambiguation
+الجهات المختصة والحصول,noun+noun+noun,جِهَة مُخْتَصّ حُصُول,True,BOAT_RENTAL-P0149,real_CAMeL_MLE_disambiguation
+الموافقات اللازمة قبل,noun+adj+noun,مُوافَقَة لازِم قِبَل,True,BOAT_RENTAL-P0149,real_CAMeL_MLE_disambiguation
+اللازمة قبل الرسو,adj+noun+noun_prop,لازِم قِبَل الرسو,True,BOAT_RENTAL-P0149,real_CAMeL_MLE_disambiguation
+قبل الرسو ضمن,noun+noun_prop+noun,قِبَل الرسو ضِمْن,True,BOAT_RENTAL-P0149,real_CAMeL_MLE_disambiguation
+الرسو ضمن حدود,noun_prop+noun+noun,الرسو ضِمْن حَدّ,True,BOAT_RENTAL-P0149,real_CAMeL_MLE_disambiguation
+ضمن حدود المشاريع,noun+noun+noun,ضِمْن حَدّ مَشْرُوع,True,BOAT_RENTAL-P0149,real_CAMeL_MLE_disambiguation
+حدود المشاريع الخاصة,noun+noun+adj,حَدّ مَشْرُوع خاصّ,True,BOAT_RENTAL-P0149,real_CAMeL_MLE_disambiguation
+المشاريع الخاصة بشركة,noun+adj+noun,مَشْرُوع خاصّ شَرِكَة,True,BOAT_RENTAL-P0149,real_CAMeL_MLE_disambiguation
+الخاصة بشركة البحر,adj+noun+noun,خاصّ شَرِكَة بَحْر,True,BOAT_RENTAL-P0149,real_CAMeL_MLE_disambiguation
+بشركة البحر الاحمر,noun+noun+noun,شَرِكَة بَحْر أَحْمَر,True,BOAT_RENTAL-P0149,real_CAMeL_MLE_disambiguation
+الموافقات اللازمة قبل الرسو,noun+adj+noun+noun_prop,مُوافَقَة لازِم قِبَل الرسو,True,BOAT_RENTAL-P0149,real_CAMeL_MLE_disambiguation
+اللازمة قبل الرسو ضمن,adj+noun+noun_prop+noun,لازِم قِبَل الرسو ضِمْن,True,BOAT_RENTAL-P0149,real_CAMeL_MLE_disambiguation
+قبل الرسو ضمن حدود,noun+noun_prop+noun+noun,قِبَل الرسو ضِمْن حَدّ,True,BOAT_RENTAL-P0149,real_CAMeL_MLE_disambiguation
+الرسو ضمن حدود المشاريع,noun_prop+noun+noun+noun,الرسو ضِمْن حَدّ مَشْرُوع,True,BOAT_RENTAL-P0149,real_CAMeL_MLE_disambiguation
+ضمن حدود المشاريع الخاصة,noun+noun+noun+adj,ضِمْن حَدّ مَشْرُوع خاصّ,True,BOAT_RENTAL-P0149,real_CAMeL_MLE_disambiguation
+حدود المشاريع الخاصة بشركة,noun+noun+adj+noun,حَدّ مَشْرُوع خاصّ شَرِكَة,True,BOAT_RENTAL-P0149,real_CAMeL_MLE_disambiguation
+المشاريع الخاصة بشركة البحر,noun+adj+noun+noun,مَشْرُوع خاصّ شَرِكَة بَحْر,True,BOAT_RENTAL-P0149,real_CAMeL_MLE_disambiguation
+الخاصة بشركة البحر الاحمر,adj+noun+noun+noun,خاصّ شَرِكَة بَحْر أَحْمَر,True,BOAT_RENTAL-P0149,real_CAMeL_MLE_disambiguation
+بشركة البحر الاحمر الدولية,noun+noun+noun+adj,شَرِكَة بَحْر أَحْمَر دَوْلِيّ,True,BOAT_RENTAL-P0149,real_CAMeL_MLE_disambiguation
+تصريح رسمي,noun+adj,تَصْرِيح رَسْمِيّ,True,BOAT_RENTAL-P0150,real_CAMeL_MLE_disambiguation
+الجهة المعنية,noun+adj,جِهَة مَعْنِيّ,True,BOAT_RENTAL-P0150,real_CAMeL_MLE_disambiguation
+المعنية عند,adj+noun,مَعْنِيّ عِنْد,True,BOAT_RENTAL-P0150,real_CAMeL_MLE_disambiguation
+عند الرسو,noun+noun_prop,عِنْد الرسو,True,BOAT_RENTAL-P0150,real_CAMeL_MLE_disambiguation
+البحرية المحمية,noun+adj,بَحْرِيَّة مَحْمِيّ,True,BOAT_RENTAL-P0150,real_CAMeL_MLE_disambiguation
+الجهة المعنية عند,noun+adj+noun,جِهَة مَعْنِيّ عِنْد,True,BOAT_RENTAL-P0150,real_CAMeL_MLE_disambiguation
+المعنية عند الرسو,adj+noun+noun_prop,مَعْنِيّ عِنْد الرسو,True,BOAT_RENTAL-P0150,real_CAMeL_MLE_disambiguation
+المناطق البحرية المحمية,noun+noun+adj,مِنْطَقَة بَحْرِيَّة مَحْمِيّ,True,BOAT_RENTAL-P0150,real_CAMeL_MLE_disambiguation
+الجهة المعنية عند الرسو,noun+adj+noun+noun_prop,جِهَة مَعْنِيّ عِنْد الرسو,True,BOAT_RENTAL-P0150,real_CAMeL_MLE_disambiguation
+حظر استخدام,noun+noun,حَظْر ٱِسْتِخْدام,True,BOAT_RENTAL-P0151,real_CAMeL_MLE_disambiguation
+استخدام المرساة,noun+noun,ٱِسْتِخْدام مَرْسَى,True,BOAT_RENTAL-P0151,real_CAMeL_MLE_disambiguation
+المرساة بجميع,noun+noun,مَرْسَى جَمِيع,True,BOAT_RENTAL-P0151,real_CAMeL_MLE_disambiguation
+بجميع انواعها,noun+noun,جَمِيع نَوْع,True,BOAT_RENTAL-P0151,real_CAMeL_MLE_disambiguation
+الشعاب المرجانية,noun+adj,شُعْبَة مَرْجانِيّ,True,BOAT_RENTAL-P0151,real_CAMeL_MLE_disambiguation
+المرجانية والموائل,adj+noun_prop,مَرْجانِيّ والموائل,True,BOAT_RENTAL-P0151,real_CAMeL_MLE_disambiguation
+والموائل البحرية,noun_prop+noun,والموائل بَحْرِيَّة,True,BOAT_RENTAL-P0151,real_CAMeL_MLE_disambiguation
+استخدام عوامات,noun+noun,ٱِسْتِخْدام عَوّامَة,True,BOAT_RENTAL-P0151,real_CAMeL_MLE_disambiguation
+عوامات رسو,noun+noun_prop,عَوّامَة رسو,True,BOAT_RENTAL-P0151,real_CAMeL_MLE_disambiguation
+رسو صديقة,noun_prop+noun,رسو صَدِيق,True,BOAT_RENTAL-P0151,real_CAMeL_MLE_disambiguation
+صديقة للبيئة,noun+noun,صَدِيق بِيئَة,True,BOAT_RENTAL-P0151,real_CAMeL_MLE_disambiguation
+للبيئة للمحافظة,noun+noun,بِيئَة مُحافَظَة,True,BOAT_RENTAL-P0151,real_CAMeL_MLE_disambiguation
+حال توافرها,noun+noun,حال تَوافُر,True,BOAT_RENTAL-P0151,real_CAMeL_MLE_disambiguation
+حظر استخدام المرساة,noun+noun+noun,حَظْر ٱِسْتِخْدام مَرْسَى,True,BOAT_RENTAL-P0151,real_CAMeL_MLE_disambiguation
+استخدام المرساة بجميع,noun+noun+noun,ٱِسْتِخْدام مَرْسَى جَمِيع,True,BOAT_RENTAL-P0151,real_CAMeL_MLE_disambiguation
+المرساة بجميع انواعها,noun+noun+noun,مَرْسَى جَمِيع نَوْع,True,BOAT_RENTAL-P0151,real_CAMeL_MLE_disambiguation
+الشعاب المرجانية والموائل,noun+adj+noun_prop,شُعْبَة مَرْجانِيّ والموائل,True,BOAT_RENTAL-P0151,real_CAMeL_MLE_disambiguation
+المرجانية والموائل البحرية,adj+noun_prop+noun,مَرْجانِيّ والموائل بَحْرِيَّة,True,BOAT_RENTAL-P0151,real_CAMeL_MLE_disambiguation
+استخدام عوامات رسو,noun+noun+noun_prop,ٱِسْتِخْدام عَوّامَة رسو,True,BOAT_RENTAL-P0151,real_CAMeL_MLE_disambiguation
+عوامات رسو صديقة,noun+noun_prop+noun,عَوّامَة رسو صَدِيق,True,BOAT_RENTAL-P0151,real_CAMeL_MLE_disambiguation
+رسو صديقة للبيئة,noun_prop+noun+noun,رسو صَدِيق بِيئَة,True,BOAT_RENTAL-P0151,real_CAMeL_MLE_disambiguation
+صديقة للبيئة للمحافظة,noun+noun+noun,صَدِيق بِيئَة مُحافَظَة,True,BOAT_RENTAL-P0151,real_CAMeL_MLE_disambiguation
+حظر استخدام المرساة بجميع,noun+noun+noun+noun,حَظْر ٱِسْتِخْدام مَرْسَى جَمِيع,True,BOAT_RENTAL-P0151,real_CAMeL_MLE_disambiguation
+استخدام المرساة بجميع انواعها,noun+noun+noun+noun,ٱِسْتِخْدام مَرْسَى جَمِيع نَوْع,True,BOAT_RENTAL-P0151,real_CAMeL_MLE_disambiguation
+الشعاب المرجانية والموائل البحرية,noun+adj+noun_prop+noun,شُعْبَة مَرْجانِيّ والموائل بَحْرِيَّة,True,BOAT_RENTAL-P0151,real_CAMeL_MLE_disambiguation
+استخدام عوامات رسو صديقة,noun+noun+noun_prop+noun,ٱِسْتِخْدام عَوّامَة رسو صَدِيق,True,BOAT_RENTAL-P0151,real_CAMeL_MLE_disambiguation
+عوامات رسو صديقة للبيئة,noun+noun_prop+noun+noun,عَوّامَة رسو صَدِيق بِيئَة,True,BOAT_RENTAL-P0151,real_CAMeL_MLE_disambiguation
+رسو صديقة للبيئة للمحافظة,noun_prop+noun+noun+noun,رسو صَدِيق بِيئَة مُحافَظَة,True,BOAT_RENTAL-P0151,real_CAMeL_MLE_disambiguation
+رفع تقارير,noun+noun,رَفْع تَقْرِير,True,BOAT_RENTAL-P0152,real_CAMeL_MLE_disambiguation
+تقارير ادارة,noun+noun,تَقْرِير إِدارَة,True,BOAT_RENTAL-P0152,real_CAMeL_MLE_disambiguation
+ادارة النفايات,noun+noun,إِدارَة نُفايَة,True,BOAT_RENTAL-P0152,real_CAMeL_MLE_disambiguation
+النفايات والانسكابات,noun+noun,نُفايَة ٱِنْسِكاب,True,BOAT_RENTAL-P0152,real_CAMeL_MLE_disambiguation
+والانسكابات البيئية,noun+adj,ٱِنْسِكاب بِيئِيّ,True,BOAT_RENTAL-P0152,real_CAMeL_MLE_disambiguation
+البيئية والابلاغ,adj+noun,بِيئِيّ إِبْلاغ,True,BOAT_RENTAL-P0152,real_CAMeL_MLE_disambiguation
+والابلاغ فورا,noun+noun,إِبْلاغ فَوْر,True,BOAT_RENTAL-P0152,real_CAMeL_MLE_disambiguation
+حادث بيئي,noun+adj,حادِث بِيئِيّ,True,BOAT_RENTAL-P0152,real_CAMeL_MLE_disambiguation
+مخالفة لاحكام,adj+noun,مُخالِف حُكْم,True,BOAT_RENTAL-P0152,real_CAMeL_MLE_disambiguation
+لاحكام نظام,noun+noun,حُكْم نِظام,True,BOAT_RENTAL-P0152,real_CAMeL_MLE_disambiguation
+نظام البيئة,noun+noun,نِظام بِيئَة,True,BOAT_RENTAL-P0152,real_CAMeL_MLE_disambiguation
+البيئة ولوائحه,noun+noun,بِيئَة لائِحَة,True,BOAT_RENTAL-P0152,real_CAMeL_MLE_disambiguation
+ولوائحه التنفيذية,noun+adj,لائِحَة تَنْفِيذِيّ,True,BOAT_RENTAL-P0152,real_CAMeL_MLE_disambiguation
+التنفيذية عبر,adj+noun,تَنْفِيذِيّ عَبْر,True,BOAT_RENTAL-P0152,real_CAMeL_MLE_disambiguation
+عبر القنوات,noun+noun,عَبْر قَناة,True,BOAT_RENTAL-P0152,real_CAMeL_MLE_disambiguation
+القنوات الرسمية,noun+adj,قَناة رَسْمِيّ,True,BOAT_RENTAL-P0152,real_CAMeL_MLE_disambiguation
+المعتمدة لدي,adj+noun,مُعْتَمَد لَدَى,True,BOAT_RENTAL-P0152,real_CAMeL_MLE_disambiguation
+لدي المركز,noun+noun,لَدَى مَرْكَز,True,BOAT_RENTAL-P0152,real_CAMeL_MLE_disambiguation
+المركز الوطني,noun+adj,مَرْكَز وَطَنِيّ,True,BOAT_RENTAL-P0152,real_CAMeL_MLE_disambiguation
+الوطني للرقابة,adj+noun,وَطَنِيّ رَقابَة,True,BOAT_RENTAL-P0152,real_CAMeL_MLE_disambiguation
+الالتزام البيئي,noun+adj,ٱِلْتِزام بِيئِيّ,True,BOAT_RENTAL-P0152,real_CAMeL_MLE_disambiguation
+البيئي والالتزام,adj+noun,بِيئِيّ ٱِلْتِزام,True,BOAT_RENTAL-P0152,real_CAMeL_MLE_disambiguation
+متطلبات رقابية,noun+adj,مُتَطَلَّبات رَقابِيّ,True,BOAT_RENTAL-P0152,real_CAMeL_MLE_disambiguation
+واللوائح المعمول,noun+adj,لائِحَة مَعْمُول,True,BOAT_RENTAL-P0152,real_CAMeL_MLE_disambiguation
+رفع تقارير ادارة,noun+noun+noun,رَفْع تَقْرِير إِدارَة,True,BOAT_RENTAL-P0152,real_CAMeL_MLE_disambiguation
+تقارير ادارة النفايات,noun+noun+noun,تَقْرِير إِدارَة نُفايَة,True,BOAT_RENTAL-P0152,real_CAMeL_MLE_disambiguation
+ادارة النفايات والانسكابات,noun+noun+noun,إِدارَة نُفايَة ٱِنْسِكاب,True,BOAT_RENTAL-P0152,real_CAMeL_MLE_disambiguation
+النفايات والانسكابات البيئية,noun+noun+adj,نُفايَة ٱِنْسِكاب بِيئِيّ,True,BOAT_RENTAL-P0152,real_CAMeL_MLE_disambiguation
+والانسكابات البيئية والابلاغ,noun+adj+noun,ٱِنْسِكاب بِيئِيّ إِبْلاغ,True,BOAT_RENTAL-P0152,real_CAMeL_MLE_disambiguation
+البيئية والابلاغ فورا,adj+noun+noun,بِيئِيّ إِبْلاغ فَوْر,True,BOAT_RENTAL-P0152,real_CAMeL_MLE_disambiguation
+مخالفة لاحكام نظام,adj+noun+noun,مُخالِف حُكْم نِظام,True,BOAT_RENTAL-P0152,real_CAMeL_MLE_disambiguation
+لاحكام نظام البيئة,noun+noun+noun,حُكْم نِظام بِيئَة,True,BOAT_RENTAL-P0152,real_CAMeL_MLE_disambiguation
+نظام البيئة ولوائحه,noun+noun+noun,نِظام بِيئَة لائِحَة,True,BOAT_RENTAL-P0152,real_CAMeL_MLE_disambiguation
+البيئة ولوائحه التنفيذية,noun+noun+adj,بِيئَة لائِحَة تَنْفِيذِيّ,True,BOAT_RENTAL-P0152,real_CAMeL_MLE_disambiguation
+ولوائحه التنفيذية عبر,noun+adj+noun,لائِحَة تَنْفِيذِيّ عَبْر,True,BOAT_RENTAL-P0152,real_CAMeL_MLE_disambiguation
+التنفيذية عبر القنوات,adj+noun+noun,تَنْفِيذِيّ عَبْر قَناة,True,BOAT_RENTAL-P0152,real_CAMeL_MLE_disambiguation
+عبر القنوات الرسمية,noun+noun+adj,عَبْر قَناة رَسْمِيّ,True,BOAT_RENTAL-P0152,real_CAMeL_MLE_disambiguation
+القنوات الرسمية المعتمدة,noun+adj+adj,قَناة رَسْمِيّ مُعْتَمَد,True,BOAT_RENTAL-P0152,real_CAMeL_MLE_disambiguation
+الرسمية المعتمدة لدي,adj+adj+noun,رَسْمِيّ مُعْتَمَد لَدَى,True,BOAT_RENTAL-P0152,real_CAMeL_MLE_disambiguation
+المعتمدة لدي المركز,adj+noun+noun,مُعْتَمَد لَدَى مَرْكَز,True,BOAT_RENTAL-P0152,real_CAMeL_MLE_disambiguation
+لدي المركز الوطني,noun+noun+adj,لَدَى مَرْكَز وَطَنِيّ,True,BOAT_RENTAL-P0152,real_CAMeL_MLE_disambiguation
+المركز الوطني للرقابة,noun+adj+noun,مَرْكَز وَطَنِيّ رَقابَة,True,BOAT_RENTAL-P0152,real_CAMeL_MLE_disambiguation
+الالتزام البيئي والالتزام,noun+adj+noun,ٱِلْتِزام بِيئِيّ ٱِلْتِزام,True,BOAT_RENTAL-P0152,real_CAMeL_MLE_disambiguation
+الانظمة واللوائح المعمول,noun+noun+adj,نِظام لائِحَة مَعْمُول,True,BOAT_RENTAL-P0152,real_CAMeL_MLE_disambiguation
+رفع تقارير ادارة النفايات,noun+noun+noun+noun,رَفْع تَقْرِير إِدارَة نُفايَة,True,BOAT_RENTAL-P0152,real_CAMeL_MLE_disambiguation
+تقارير ادارة النفايات والانسكابات,noun+noun+noun+noun,تَقْرِير إِدارَة نُفايَة ٱِنْسِكاب,True,BOAT_RENTAL-P0152,real_CAMeL_MLE_disambiguation
+ادارة النفايات والانسكابات البيئية,noun+noun+noun+adj,إِدارَة نُفايَة ٱِنْسِكاب بِيئِيّ,True,BOAT_RENTAL-P0152,real_CAMeL_MLE_disambiguation
+النفايات والانسكابات البيئية والابلاغ,noun+noun+adj+noun,نُفايَة ٱِنْسِكاب بِيئِيّ إِبْلاغ,True,BOAT_RENTAL-P0152,real_CAMeL_MLE_disambiguation
+والانسكابات البيئية والابلاغ فورا,noun+adj+noun+noun,ٱِنْسِكاب بِيئِيّ إِبْلاغ فَوْر,True,BOAT_RENTAL-P0152,real_CAMeL_MLE_disambiguation
+مخالفة لاحكام نظام البيئة,adj+noun+noun+noun,مُخالِف حُكْم نِظام بِيئَة,True,BOAT_RENTAL-P0152,real_CAMeL_MLE_disambiguation
+لاحكام نظام البيئة ولوائحه,noun+noun+noun+noun,حُكْم نِظام بِيئَة لائِحَة,True,BOAT_RENTAL-P0152,real_CAMeL_MLE_disambiguation
+نظام البيئة ولوائحه التنفيذية,noun+noun+noun+adj,نِظام بِيئَة لائِحَة تَنْفِيذِيّ,True,BOAT_RENTAL-P0152,real_CAMeL_MLE_disambiguation
+البيئة ولوائحه التنفيذية عبر,noun+noun+adj+noun,بِيئَة لائِحَة تَنْفِيذِيّ عَبْر,True,BOAT_RENTAL-P0152,real_CAMeL_MLE_disambiguation
+ولوائحه التنفيذية عبر القنوات,noun+adj+noun+noun,لائِحَة تَنْفِيذِيّ عَبْر قَناة,True,BOAT_RENTAL-P0152,real_CAMeL_MLE_disambiguation
+التنفيذية عبر القنوات الرسمية,adj+noun+noun+adj,تَنْفِيذِيّ عَبْر قَناة رَسْمِيّ,True,BOAT_RENTAL-P0152,real_CAMeL_MLE_disambiguation
+عبر القنوات الرسمية المعتمدة,noun+noun+adj+adj,عَبْر قَناة رَسْمِيّ مُعْتَمَد,True,BOAT_RENTAL-P0152,real_CAMeL_MLE_disambiguation
+القنوات الرسمية المعتمدة لدي,noun+adj+adj+noun,قَناة رَسْمِيّ مُعْتَمَد لَدَى,True,BOAT_RENTAL-P0152,real_CAMeL_MLE_disambiguation
+الرسمية المعتمدة لدي المركز,adj+adj+noun+noun,رَسْمِيّ مُعْتَمَد لَدَى مَرْكَز,True,BOAT_RENTAL-P0152,real_CAMeL_MLE_disambiguation
+المعتمدة لدي المركز الوطني,adj+noun+noun+adj,مُعْتَمَد لَدَى مَرْكَز وَطَنِيّ,True,BOAT_RENTAL-P0152,real_CAMeL_MLE_disambiguation
+لدي المركز الوطني للرقابة,noun+noun+adj+noun,لَدَى مَرْكَز وَطَنِيّ رَقابَة,True,BOAT_RENTAL-P0152,real_CAMeL_MLE_disambiguation
+الالتزام باللائحة,noun+noun,ٱِلْتِزام لائِحَة,True,BOAT_RENTAL-P0153,real_CAMeL_MLE_disambiguation
+باللائحة التنفيذية,noun+adj,لائِحَة تَنْفِيذِيّ,True,BOAT_RENTAL-P0153,real_CAMeL_MLE_disambiguation
+التنفيذية للضوضاء,adj+noun,تَنْفِيذِيّ ضَوْضاء,True,BOAT_RENTAL-P0153,real_CAMeL_MLE_disambiguation
+للضوضاء الصادرة,noun+adj,ضَوْضاء صادِر,True,BOAT_RENTAL-P0153,real_CAMeL_MLE_disambiguation
+الامتثال لمعايير,noun+noun,ٱِمْتِثال مِعْيار,True,BOAT_RENTAL-P0153,real_CAMeL_MLE_disambiguation
+لمعايير التلوث,noun+noun,مِعْيار تَلَوُّث,True,BOAT_RENTAL-P0153,real_CAMeL_MLE_disambiguation
+التلوث الضوضائي,noun+noun_prop,تَلَوُّث الضوضائي,True,BOAT_RENTAL-P0153,real_CAMeL_MLE_disambiguation
+تجربة ممتعة,noun+adj,تَجْرِبَة مُمْتِع,True,BOAT_RENTAL-P0153,real_CAMeL_MLE_disambiguation
+ممتعة للركاب,adj+noun,مُمْتِع راكِب,True,BOAT_RENTAL-P0153,real_CAMeL_MLE_disambiguation
+الالتزام باللائحة التنفيذية,noun+noun+adj,ٱِلْتِزام لائِحَة تَنْفِيذِيّ,True,BOAT_RENTAL-P0153,real_CAMeL_MLE_disambiguation
+باللائحة التنفيذية للضوضاء,noun+adj+noun,لائِحَة تَنْفِيذِيّ ضَوْضاء,True,BOAT_RENTAL-P0153,real_CAMeL_MLE_disambiguation
+التنفيذية للضوضاء الصادرة,adj+noun+adj,تَنْفِيذِيّ ضَوْضاء صادِر,True,BOAT_RENTAL-P0153,real_CAMeL_MLE_disambiguation
+الامتثال لمعايير التلوث,noun+noun+noun,ٱِمْتِثال مِعْيار تَلَوُّث,True,BOAT_RENTAL-P0153,real_CAMeL_MLE_disambiguation
+لمعايير التلوث الضوضائي,noun+noun+noun_prop,مِعْيار تَلَوُّث الضوضائي,True,BOAT_RENTAL-P0153,real_CAMeL_MLE_disambiguation
+تجربة ممتعة للركاب,noun+adj+noun,تَجْرِبَة مُمْتِع راكِب,True,BOAT_RENTAL-P0153,real_CAMeL_MLE_disambiguation
+الالتزام باللائحة التنفيذية للضوضاء,noun+noun+adj+noun,ٱِلْتِزام لائِحَة تَنْفِيذِيّ ضَوْضاء,True,BOAT_RENTAL-P0153,real_CAMeL_MLE_disambiguation
+باللائحة التنفيذية للضوضاء الصادرة,noun+adj+noun+adj,لائِحَة تَنْفِيذِيّ ضَوْضاء صادِر,True,BOAT_RENTAL-P0153,real_CAMeL_MLE_disambiguation
+الامتثال لمعايير التلوث الضوضائي,noun+noun+noun+noun_prop,ٱِمْتِثال مِعْيار تَلَوُّث الضوضائي,True,BOAT_RENTAL-P0153,real_CAMeL_MLE_disambiguation
+سلامة البيئة,noun+noun,سَلامَة بِيئَة,True,BOAT_RENTAL-P0154,real_CAMeL_MLE_disambiguation
+البيئة والحياة,noun+noun,بِيئَة حَياة,True,BOAT_RENTAL-P0154,real_CAMeL_MLE_disambiguation
+والحياة الفطرية,noun+adj,حَياة فِطْرِيّ,True,BOAT_RENTAL-P0154,real_CAMeL_MLE_disambiguation
+الفطرية البحرية,adj+noun,فِطْرِيّ بَحْرِيَّة,True,BOAT_RENTAL-P0154,real_CAMeL_MLE_disambiguation
+البحرية وعدم,noun+noun,بَحْرِيَّة عَدَم,True,BOAT_RENTAL-P0154,real_CAMeL_MLE_disambiguation
+ضررا مباشرا,noun+noun,ضَرَر مُباشِر,True,BOAT_RENTAL-P0154,real_CAMeL_MLE_disambiguation
+غير مباشر,noun+noun,غَيْر مُباشِر,True,BOAT_RENTAL-P0154,real_CAMeL_MLE_disambiguation
+سلامة البيئة والحياة,noun+noun+noun,سَلامَة بِيئَة حَياة,True,BOAT_RENTAL-P0154,real_CAMeL_MLE_disambiguation
+البيئة والحياة الفطرية,noun+noun+adj,بِيئَة حَياة فِطْرِيّ,True,BOAT_RENTAL-P0154,real_CAMeL_MLE_disambiguation
+والحياة الفطرية البحرية,noun+adj+noun,حَياة فِطْرِيّ بَحْرِيَّة,True,BOAT_RENTAL-P0154,real_CAMeL_MLE_disambiguation
+الفطرية البحرية وعدم,adj+noun+noun,فِطْرِيّ بَحْرِيَّة عَدَم,True,BOAT_RENTAL-P0154,real_CAMeL_MLE_disambiguation
+البحرية وعدم القيام,noun+noun+noun,بَحْرِيَّة عَدَم قِيام,True,BOAT_RENTAL-P0154,real_CAMeL_MLE_disambiguation
+سلامة البيئة والحياة الفطرية,noun+noun+noun+adj,سَلامَة بِيئَة حَياة فِطْرِيّ,True,BOAT_RENTAL-P0154,real_CAMeL_MLE_disambiguation
+البيئة والحياة الفطرية البحرية,noun+noun+adj+noun,بِيئَة حَياة فِطْرِيّ بَحْرِيَّة,True,BOAT_RENTAL-P0154,real_CAMeL_MLE_disambiguation
+والحياة الفطرية البحرية وعدم,noun+adj+noun+noun,حَياة فِطْرِيّ بَحْرِيَّة عَدَم,True,BOAT_RENTAL-P0154,real_CAMeL_MLE_disambiguation
+الفطرية البحرية وعدم القيام,adj+noun+noun+noun,فِطْرِيّ بَحْرِيَّة عَدَم قِيام,True,BOAT_RENTAL-P0154,real_CAMeL_MLE_disambiguation
+خدمة سياحية,noun+adj,خِدْمَة سِياحِيّ,True,BOAT_RENTAL-P0156,real_CAMeL_MLE_disambiguation
+المتطلبات النظامية,noun+adj,مُتَطَلَّبات نِظامِيّ,True,BOAT_RENTAL-P0156,real_CAMeL_MLE_disambiguation
+الخاصة بالنشاط,adj+noun,خاصّ نَشاط,True,BOAT_RENTAL-P0156,real_CAMeL_MLE_disambiguation
+الخدمة ودون,noun+noun,خِدْمَة دُون,True,BOAT_RENTAL-P0156,real_CAMeL_MLE_disambiguation
+ودون الاخلال,noun+noun,دُون إِخْلال,True,BOAT_RENTAL-P0156,real_CAMeL_MLE_disambiguation
+الاخلال باختصاصات,noun+noun,إِخْلال ٱِخْتِصاص,True,BOAT_RENTAL-P0156,real_CAMeL_MLE_disambiguation
+باختصاصات الجهات,noun+noun,ٱِخْتِصاص جِهَة,True,BOAT_RENTAL-P0156,real_CAMeL_MLE_disambiguation
+استيفاء المتطلبات النظامية,noun+noun+adj,ٱِسْتِيفاء مُتَطَلَّبات نِظامِيّ,True,BOAT_RENTAL-P0156,real_CAMeL_MLE_disambiguation
+المتطلبات النظامية الخاصة,noun+adj+adj,مُتَطَلَّبات نِظامِيّ خاصّ,True,BOAT_RENTAL-P0156,real_CAMeL_MLE_disambiguation
+النظامية الخاصة بالنشاط,adj+adj+noun,نِظامِيّ خاصّ نَشاط,True,BOAT_RENTAL-P0156,real_CAMeL_MLE_disambiguation
+الخدمة ودون الاخلال,noun+noun+noun,خِدْمَة دُون إِخْلال,True,BOAT_RENTAL-P0156,real_CAMeL_MLE_disambiguation
+ودون الاخلال باختصاصات,noun+noun+noun,دُون إِخْلال ٱِخْتِصاص,True,BOAT_RENTAL-P0156,real_CAMeL_MLE_disambiguation
+الاخلال باختصاصات الجهات,noun+noun+noun,إِخْلال ٱِخْتِصاص جِهَة,True,BOAT_RENTAL-P0156,real_CAMeL_MLE_disambiguation
+باختصاصات الجهات المختصة,noun+noun+noun,ٱِخْتِصاص جِهَة مُخْتَصّ,True,BOAT_RENTAL-P0156,real_CAMeL_MLE_disambiguation
+استيفاء المتطلبات النظامية الخاصة,noun+noun+adj+adj,ٱِسْتِيفاء مُتَطَلَّبات نِظامِيّ خاصّ,True,BOAT_RENTAL-P0156,real_CAMeL_MLE_disambiguation
+المتطلبات النظامية الخاصة بالنشاط,noun+adj+adj+noun,مُتَطَلَّبات نِظامِيّ خاصّ نَشاط,True,BOAT_RENTAL-P0156,real_CAMeL_MLE_disambiguation
+الخدمة ودون الاخلال باختصاصات,noun+noun+noun+noun,خِدْمَة دُون إِخْلال ٱِخْتِصاص,True,BOAT_RENTAL-P0156,real_CAMeL_MLE_disambiguation
+ودون الاخلال باختصاصات الجهات,noun+noun+noun+noun,دُون إِخْلال ٱِخْتِصاص جِهَة,True,BOAT_RENTAL-P0156,real_CAMeL_MLE_disambiguation
+الاخلال باختصاصات الجهات المختصة,noun+noun+noun+noun,إِخْلال ٱِخْتِصاص جِهَة مُخْتَصّ,True,BOAT_RENTAL-P0156,real_CAMeL_MLE_disambiguation
+الالتزام بالقوائم,noun+noun,ٱِلْتِزام قائِمَة,True,BOAT_RENTAL-P0157,real_CAMeL_MLE_disambiguation
+بالقوائم المرجعية,noun+noun,قائِمَة مَرْجِعِيَّة,True,BOAT_RENTAL-P0157,real_CAMeL_MLE_disambiguation
+الهيئة للانشطة,noun+noun,هَيْئَة نَشاط,True,BOAT_RENTAL-P0157,real_CAMeL_MLE_disambiguation
+الالتزام بالقوائم المرجعية,noun+noun+noun,ٱِلْتِزام قائِمَة مَرْجِعِيَّة,True,BOAT_RENTAL-P0157,real_CAMeL_MLE_disambiguation
+الهيئة للانشطة والخدمات,noun+noun+noun,هَيْئَة نَشاط خِدْمَة,True,BOAT_RENTAL-P0157,real_CAMeL_MLE_disambiguation
+للانشطة والخدمات السياحية,noun+noun+adj,نَشاط خِدْمَة سِياحِيّ,True,BOAT_RENTAL-P0157,real_CAMeL_MLE_disambiguation
+الهيئة للانشطة والخدمات السياحية,noun+noun+noun+adj,هَيْئَة نَشاط خِدْمَة سِياحِيّ,True,BOAT_RENTAL-P0157,real_CAMeL_MLE_disambiguation
+ملاءمة القارب,noun+noun,مُلاءَمَة قارِب,True,BOAT_RENTAL-P0158,real_CAMeL_MLE_disambiguation
+القارب للانشطة,noun+noun,قارِب نَشاط,True,BOAT_RENTAL-P0158,real_CAMeL_MLE_disambiguation
+ملاءمة القارب للانشطة,noun+noun+noun,مُلاءَمَة قارِب نَشاط,True,BOAT_RENTAL-P0158,real_CAMeL_MLE_disambiguation
+القارب للانشطة والخدمات,noun+noun+noun,قارِب نَشاط خِدْمَة,True,BOAT_RENTAL-P0158,real_CAMeL_MLE_disambiguation
+ملاءمة القارب للانشطة والخدمات,noun+noun+noun+noun,مُلاءَمَة قارِب نَشاط خِدْمَة,True,BOAT_RENTAL-P0158,real_CAMeL_MLE_disambiguation
+القارب للانشطة والخدمات المعلن,noun+noun+noun+adj,قارِب نَشاط خِدْمَة مُعْلَن,True,BOAT_RENTAL-P0158,real_CAMeL_MLE_disambiguation
+المادة العاشرة,noun+noun,مادَّة عاشِر,True,BOAT_RENTAL-P0160,real_CAMeL_MLE_disambiguation
+العاشرة حقوق,noun+noun,عاشِر حَقّ,True,BOAT_RENTAL-P0160,real_CAMeL_MLE_disambiguation
+حقوق الاشخاص,noun+noun,حَقّ شَخْص,True,BOAT_RENTAL-P0160,real_CAMeL_MLE_disambiguation
+الاشخاص ذوي,noun+noun,شَخْص ذُو,True,BOAT_RENTAL-P0160,real_CAMeL_MLE_disambiguation
+ذوي الاعاقة,noun+noun,ذُو إِعاقَة,True,BOAT_RENTAL-P0160,real_CAMeL_MLE_disambiguation
+الاعاقة والافصاح,noun+noun,إِعاقَة إِفْصاح,True,BOAT_RENTAL-P0160,real_CAMeL_MLE_disambiguation
+ملاءمة الخدمة,noun+noun,مُلاءَمَة خِدْمَة,True,BOAT_RENTAL-P0160,real_CAMeL_MLE_disambiguation
+المادة العاشرة حقوق,noun+noun+noun,مادَّة عاشِر حَقّ,True,BOAT_RENTAL-P0160,real_CAMeL_MLE_disambiguation
+العاشرة حقوق الاشخاص,noun+noun+noun,عاشِر حَقّ شَخْص,True,BOAT_RENTAL-P0160,real_CAMeL_MLE_disambiguation
+حقوق الاشخاص ذوي,noun+noun+noun,حَقّ شَخْص ذُو,True,BOAT_RENTAL-P0160,real_CAMeL_MLE_disambiguation
+الاشخاص ذوي الاعاقة,noun+noun+noun,شَخْص ذُو إِعاقَة,True,BOAT_RENTAL-P0160,real_CAMeL_MLE_disambiguation
+ذوي الاعاقة والافصاح,noun+noun+noun,ذُو إِعاقَة إِفْصاح,True,BOAT_RENTAL-P0160,real_CAMeL_MLE_disambiguation
+المادة العاشرة حقوق الاشخاص,noun+noun+noun+noun,مادَّة عاشِر حَقّ شَخْص,True,BOAT_RENTAL-P0160,real_CAMeL_MLE_disambiguation
+العاشرة حقوق الاشخاص ذوي,noun+noun+noun+noun,عاشِر حَقّ شَخْص ذُو,True,BOAT_RENTAL-P0160,real_CAMeL_MLE_disambiguation
+حقوق الاشخاص ذوي الاعاقة,noun+noun+noun+noun,حَقّ شَخْص ذُو إِعاقَة,True,BOAT_RENTAL-P0160,real_CAMeL_MLE_disambiguation
+الاشخاص ذوي الاعاقة والافصاح,noun+noun+noun+noun,شَخْص ذُو إِعاقَة إِفْصاح,True,BOAT_RENTAL-P0160,real_CAMeL_MLE_disambiguation
+المشغل كل,noun+noun,مَشْغَل كُلّ,True,BOAT_RENTAL-P0161,real_CAMeL_MLE_disambiguation
+بحسب دوره,noun+noun,حَسَب دَوْر,True,BOAT_RENTAL-P0161,real_CAMeL_MLE_disambiguation
+دوره متطلبات,noun+noun,دَوْر مُتَطَلَّبات,True,BOAT_RENTAL-P0161,real_CAMeL_MLE_disambiguation
+متطلبات واحتياجات,noun+noun,مُتَطَلَّبات ٱِحْتِياج,True,BOAT_RENTAL-P0161,real_CAMeL_MLE_disambiguation
+واحتياجات الاشخاص,noun+noun,ٱِحْتِياج شَخْص,True,BOAT_RENTAL-P0161,real_CAMeL_MLE_disambiguation
+فئة القارب,noun+noun,فِئَة قارِب,True,BOAT_RENTAL-P0161,real_CAMeL_MLE_disambiguation
+القارب وطبيعته,noun+noun,قارِب طَبِيعَة,True,BOAT_RENTAL-P0161,real_CAMeL_MLE_disambiguation
+وطبيعته ومتطلبات,noun+noun,طَبِيعَة مُتَطَلَّبات,True,BOAT_RENTAL-P0161,real_CAMeL_MLE_disambiguation
+ومتطلبات الرحلة,noun+noun,مُتَطَلَّبات رِحْلَة,True,BOAT_RENTAL-P0161,real_CAMeL_MLE_disambiguation
+المشغل كل بحسب,noun+noun+noun,مَشْغَل كُلّ حَسَب,True,BOAT_RENTAL-P0161,real_CAMeL_MLE_disambiguation
+كل بحسب دوره,noun+noun+noun,كُلّ حَسَب دَوْر,True,BOAT_RENTAL-P0161,real_CAMeL_MLE_disambiguation
+بحسب دوره متطلبات,noun+noun+noun,حَسَب دَوْر مُتَطَلَّبات,True,BOAT_RENTAL-P0161,real_CAMeL_MLE_disambiguation
+دوره متطلبات واحتياجات,noun+noun+noun,دَوْر مُتَطَلَّبات ٱِحْتِياج,True,BOAT_RENTAL-P0161,real_CAMeL_MLE_disambiguation
+متطلبات واحتياجات الاشخاص,noun+noun+noun,مُتَطَلَّبات ٱِحْتِياج شَخْص,True,BOAT_RENTAL-P0161,real_CAMeL_MLE_disambiguation
+واحتياجات الاشخاص ذوي,noun+noun+noun,ٱِحْتِياج شَخْص ذُو,True,BOAT_RENTAL-P0161,real_CAMeL_MLE_disambiguation
+الانظمة واللوائح ذات,noun+noun+noun,نِظام لائِحَة ذات,True,BOAT_RENTAL-P0161,real_CAMeL_MLE_disambiguation
+فئة القارب وطبيعته,noun+noun+noun,فِئَة قارِب طَبِيعَة,True,BOAT_RENTAL-P0161,real_CAMeL_MLE_disambiguation
+القارب وطبيعته ومتطلبات,noun+noun+noun,قارِب طَبِيعَة مُتَطَلَّبات,True,BOAT_RENTAL-P0161,real_CAMeL_MLE_disambiguation
+وطبيعته ومتطلبات الرحلة,noun+noun+noun,طَبِيعَة مُتَطَلَّبات رِحْلَة,True,BOAT_RENTAL-P0161,real_CAMeL_MLE_disambiguation
+المشغل كل بحسب دوره,noun+noun+noun+noun,مَشْغَل كُلّ حَسَب دَوْر,True,BOAT_RENTAL-P0161,real_CAMeL_MLE_disambiguation
+كل بحسب دوره متطلبات,noun+noun+noun+noun,كُلّ حَسَب دَوْر مُتَطَلَّبات,True,BOAT_RENTAL-P0161,real_CAMeL_MLE_disambiguation
+بحسب دوره متطلبات واحتياجات,noun+noun+noun+noun,حَسَب دَوْر مُتَطَلَّبات ٱِحْتِياج,True,BOAT_RENTAL-P0161,real_CAMeL_MLE_disambiguation
+دوره متطلبات واحتياجات الاشخاص,noun+noun+noun+noun,دَوْر مُتَطَلَّبات ٱِحْتِياج شَخْص,True,BOAT_RENTAL-P0161,real_CAMeL_MLE_disambiguation
+متطلبات واحتياجات الاشخاص ذوي,noun+noun+noun+noun,مُتَطَلَّبات ٱِحْتِياج شَخْص ذُو,True,BOAT_RENTAL-P0161,real_CAMeL_MLE_disambiguation
+واحتياجات الاشخاص ذوي الاعاقة,noun+noun+noun+noun,ٱِحْتِياج شَخْص ذُو إِعاقَة,True,BOAT_RENTAL-P0161,real_CAMeL_MLE_disambiguation
+الانظمة واللوائح ذات العلاقة,noun+noun+noun+noun,نِظام لائِحَة ذات عَلاقَة,True,BOAT_RENTAL-P0161,real_CAMeL_MLE_disambiguation
+فئة القارب وطبيعته ومتطلبات,noun+noun+noun+noun,فِئَة قارِب طَبِيعَة مُتَطَلَّبات,True,BOAT_RENTAL-P0161,real_CAMeL_MLE_disambiguation
+القارب وطبيعته ومتطلبات الرحلة,noun+noun+noun+noun,قارِب طَبِيعَة مُتَطَلَّبات رِحْلَة,True,BOAT_RENTAL-P0161,real_CAMeL_MLE_disambiguation
+المشغل قبل,noun+noun,مَشْغَل قِبَل,True,BOAT_RENTAL-P0162,real_CAMeL_MLE_disambiguation
+الخدمة بالافصاح,noun+noun,خِدْمَة إِفْصاح,True,BOAT_RENTAL-P0162,real_CAMeL_MLE_disambiguation
+بالافصاح للمستفيد,noun+noun,إِفْصاح مُسْتَفِيد,True,BOAT_RENTAL-P0162,real_CAMeL_MLE_disambiguation
+مدي ملاءمة,noun+noun,مَدَى مُلاءَمَة,True,BOAT_RENTAL-P0162,real_CAMeL_MLE_disambiguation
+القارب والخدمة,noun+noun,قارِب خِدْمَة,True,BOAT_RENTAL-P0162,real_CAMeL_MLE_disambiguation
+والخدمة للاشخاص,noun+noun,خِدْمَة شَخْص,True,BOAT_RENTAL-P0162,real_CAMeL_MLE_disambiguation
+للاشخاص ذوي,noun+noun,شَخْص ذُو,True,BOAT_RENTAL-P0162,real_CAMeL_MLE_disambiguation
+الاعاقة وبيان,noun+noun,إِعاقَة بَيان,True,BOAT_RENTAL-P0162,real_CAMeL_MLE_disambiguation
+وبيان الخدمات,noun+noun,بَيان خِدْمَة,True,BOAT_RENTAL-P0162,real_CAMeL_MLE_disambiguation
+وسائل المساعدة,noun+noun,وَسِيلَة مُساعَدَة,True,BOAT_RENTAL-P0162,real_CAMeL_MLE_disambiguation
+المساعدة المتاحة,noun+noun,مُساعَدَة مُتاح,True,BOAT_RENTAL-P0162,real_CAMeL_MLE_disambiguation
+قيود مرتبطة,noun+adj,قَيْد مُرْتَبِط,True,BOAT_RENTAL-P0162,real_CAMeL_MLE_disambiguation
+مرتبطة بالسلامة,adj+noun,مُرْتَبِط سَلامَة,True,BOAT_RENTAL-P0162,real_CAMeL_MLE_disambiguation
+طبيعة القارب,noun+noun,طَبِيعَة قارِب,True,BOAT_RENTAL-P0162,real_CAMeL_MLE_disambiguation
+المشغل قبل اتمام,noun+noun+noun,مَشْغَل قِبَل إِتْمام,True,BOAT_RENTAL-P0162,real_CAMeL_MLE_disambiguation
+تقديم الخدمة بالافصاح,noun+noun+noun,تَقْدِيم خِدْمَة إِفْصاح,True,BOAT_RENTAL-P0162,real_CAMeL_MLE_disambiguation
+الخدمة بالافصاح للمستفيد,noun+noun+noun,خِدْمَة إِفْصاح مُسْتَفِيد,True,BOAT_RENTAL-P0162,real_CAMeL_MLE_disambiguation
+مدي ملاءمة القارب,noun+noun+noun,مَدَى مُلاءَمَة قارِب,True,BOAT_RENTAL-P0162,real_CAMeL_MLE_disambiguation
+ملاءمة القارب والخدمة,noun+noun+noun,مُلاءَمَة قارِب خِدْمَة,True,BOAT_RENTAL-P0162,real_CAMeL_MLE_disambiguation
+القارب والخدمة للاشخاص,noun+noun+noun,قارِب خِدْمَة شَخْص,True,BOAT_RENTAL-P0162,real_CAMeL_MLE_disambiguation
+والخدمة للاشخاص ذوي,noun+noun+noun,خِدْمَة شَخْص ذُو,True,BOAT_RENTAL-P0162,real_CAMeL_MLE_disambiguation
+للاشخاص ذوي الاعاقة,noun+noun+noun,شَخْص ذُو إِعاقَة,True,BOAT_RENTAL-P0162,real_CAMeL_MLE_disambiguation
+ذوي الاعاقة وبيان,noun+noun+noun,ذُو إِعاقَة بَيان,True,BOAT_RENTAL-P0162,real_CAMeL_MLE_disambiguation
+الاعاقة وبيان الخدمات,noun+noun+noun,إِعاقَة بَيان خِدْمَة,True,BOAT_RENTAL-P0162,real_CAMeL_MLE_disambiguation
+وسائل المساعدة المتاحة,noun+noun+noun,وَسِيلَة مُساعَدَة مُتاح,True,BOAT_RENTAL-P0162,real_CAMeL_MLE_disambiguation
+قيود مرتبطة بالسلامة,noun+adj+noun,قَيْد مُرْتَبِط سَلامَة,True,BOAT_RENTAL-P0162,real_CAMeL_MLE_disambiguation
+المشغل قبل اتمام الحجز,noun+noun+noun+noun,مَشْغَل قِبَل إِتْمام حَجْز,True,BOAT_RENTAL-P0162,real_CAMeL_MLE_disambiguation
+تقديم الخدمة بالافصاح للمستفيد,noun+noun+noun+noun,تَقْدِيم خِدْمَة إِفْصاح مُسْتَفِيد,True,BOAT_RENTAL-P0162,real_CAMeL_MLE_disambiguation
+مدي ملاءمة القارب والخدمة,noun+noun+noun+noun,مَدَى مُلاءَمَة قارِب خِدْمَة,True,BOAT_RENTAL-P0162,real_CAMeL_MLE_disambiguation
+ملاءمة القارب والخدمة للاشخاص,noun+noun+noun+noun,مُلاءَمَة قارِب خِدْمَة شَخْص,True,BOAT_RENTAL-P0162,real_CAMeL_MLE_disambiguation
+القارب والخدمة للاشخاص ذوي,noun+noun+noun+noun,قارِب خِدْمَة شَخْص ذُو,True,BOAT_RENTAL-P0162,real_CAMeL_MLE_disambiguation
+والخدمة للاشخاص ذوي الاعاقة,noun+noun+noun+noun,خِدْمَة شَخْص ذُو إِعاقَة,True,BOAT_RENTAL-P0162,real_CAMeL_MLE_disambiguation
+للاشخاص ذوي الاعاقة وبيان,noun+noun+noun+noun,شَخْص ذُو إِعاقَة بَيان,True,BOAT_RENTAL-P0162,real_CAMeL_MLE_disambiguation
+ذوي الاعاقة وبيان الخدمات,noun+noun+noun+noun,ذُو إِعاقَة بَيان خِدْمَة,True,BOAT_RENTAL-P0162,real_CAMeL_MLE_disambiguation
+المادة الحادية,noun+noun,مادَّة حادِي,True,BOAT_RENTAL-P0163,real_CAMeL_MLE_disambiguation
+الحادية عشرة,noun+noun,حادِي عَشَرَة,True,BOAT_RENTAL-P0163,real_CAMeL_MLE_disambiguation
+عشرة الادلة,noun+noun,عَشَرَة دَلِيل,True,BOAT_RENTAL-P0163,real_CAMeL_MLE_disambiguation
+الادلة والاجراءات,noun+noun,دَلِيل إِجْراء,True,BOAT_RENTAL-P0163,real_CAMeL_MLE_disambiguation
+والاجراءات والمستندات,noun+noun,إِجْراء مُسْتَنَدات,True,BOAT_RENTAL-P0163,real_CAMeL_MLE_disambiguation
+والمستندات الداعمة,noun+adj,مُسْتَنَدات داعِم,True,BOAT_RENTAL-P0163,real_CAMeL_MLE_disambiguation
+المادة الحادية عشرة,noun+noun+noun,مادَّة حادِي عَشَرَة,True,BOAT_RENTAL-P0163,real_CAMeL_MLE_disambiguation
+الحادية عشرة الادلة,noun+noun+noun,حادِي عَشَرَة دَلِيل,True,BOAT_RENTAL-P0163,real_CAMeL_MLE_disambiguation
+عشرة الادلة والاجراءات,noun+noun+noun,عَشَرَة دَلِيل إِجْراء,True,BOAT_RENTAL-P0163,real_CAMeL_MLE_disambiguation
+الادلة والاجراءات والمستندات,noun+noun+noun,دَلِيل إِجْراء مُسْتَنَدات,True,BOAT_RENTAL-P0163,real_CAMeL_MLE_disambiguation
+والاجراءات والمستندات الداعمة,noun+noun+adj,إِجْراء مُسْتَنَدات داعِم,True,BOAT_RENTAL-P0163,real_CAMeL_MLE_disambiguation
+المادة الحادية عشرة الادلة,noun+noun+noun+noun,مادَّة حادِي عَشَرَة دَلِيل,True,BOAT_RENTAL-P0163,real_CAMeL_MLE_disambiguation
+الحادية عشرة الادلة والاجراءات,noun+noun+noun+noun,حادِي عَشَرَة دَلِيل إِجْراء,True,BOAT_RENTAL-P0163,real_CAMeL_MLE_disambiguation
+عشرة الادلة والاجراءات والمستندات,noun+noun+noun+noun,عَشَرَة دَلِيل إِجْراء مُسْتَنَدات,True,BOAT_RENTAL-P0163,real_CAMeL_MLE_disambiguation
+الادلة والاجراءات والمستندات الداعمة,noun+noun+noun+adj,دَلِيل إِجْراء مُسْتَنَدات داعِم,True,BOAT_RENTAL-P0163,real_CAMeL_MLE_disambiguation
+والاجراءات والنماذج,noun+noun,إِجْراء نَمُوذَج,True,BOAT_RENTAL-P0164,real_CAMeL_MLE_disambiguation
+والنماذج والقوائم,noun+noun,نَمُوذَج قائِمَة,True,BOAT_RENTAL-P0164,real_CAMeL_MLE_disambiguation
+والقوائم والمستندات,noun+noun,قائِمَة مُسْتَنَدات,True,BOAT_RENTAL-P0164,real_CAMeL_MLE_disambiguation
+اللازمة لتطبيق,adj+noun,لازِم تَطْبِيق,True,BOAT_RENTAL-P0164,real_CAMeL_MLE_disambiguation
+الدليل الاسترشادي,noun+noun_prop,دَلِيل الاسترشادي,True,BOAT_RENTAL-P0164,real_CAMeL_MLE_disambiguation
+الاسترشادي لنشاط,noun_prop+noun,الاسترشادي نَشاط,True,BOAT_RENTAL-P0164,real_CAMeL_MLE_disambiguation
+النزهة ونماذج,noun+noun,نُزْهَة نَمُوذَج,True,BOAT_RENTAL-P0164,real_CAMeL_MLE_disambiguation
+ونماذج تقديم,noun+noun,نَمُوذَج تَقْدِيم,True,BOAT_RENTAL-P0164,real_CAMeL_MLE_disambiguation
+تقديم الطلبات,noun+noun,تَقْدِيم طَلَب,True,BOAT_RENTAL-P0164,real_CAMeL_MLE_disambiguation
+الطلبات والقوائم,noun+noun,طَلَب قائِمَة,True,BOAT_RENTAL-P0164,real_CAMeL_MLE_disambiguation
+والقوائم المرجعية,noun+noun,قائِمَة مَرْجِعِيَّة,True,BOAT_RENTAL-P0164,real_CAMeL_MLE_disambiguation
+المرجعية وقوائم,noun+noun,مَرْجِعِيَّة قائِمَة,True,BOAT_RENTAL-P0164,real_CAMeL_MLE_disambiguation
+وقوائم التحقق,noun+noun,قائِمَة تَحَقُّق,True,BOAT_RENTAL-P0164,real_CAMeL_MLE_disambiguation
+الادلة والاجراءات والنماذج,noun+noun+noun,دَلِيل إِجْراء نَمُوذَج,True,BOAT_RENTAL-P0164,real_CAMeL_MLE_disambiguation
+والاجراءات والنماذج والقوائم,noun+noun+noun,إِجْراء نَمُوذَج قائِمَة,True,BOAT_RENTAL-P0164,real_CAMeL_MLE_disambiguation
+والنماذج والقوائم والمستندات,noun+noun+noun,نَمُوذَج قائِمَة مُسْتَنَدات,True,BOAT_RENTAL-P0164,real_CAMeL_MLE_disambiguation
+والقوائم والمستندات الداعمة,noun+noun+adj,قائِمَة مُسْتَنَدات داعِم,True,BOAT_RENTAL-P0164,real_CAMeL_MLE_disambiguation
+والمستندات الداعمة اللازمة,noun+adj+adj,مُسْتَنَدات داعِم لازِم,True,BOAT_RENTAL-P0164,real_CAMeL_MLE_disambiguation
+الداعمة اللازمة لتطبيق,adj+adj+noun,داعِم لازِم تَطْبِيق,True,BOAT_RENTAL-P0164,real_CAMeL_MLE_disambiguation
+الدليل الاسترشادي لنشاط,noun+noun_prop+noun,دَلِيل الاسترشادي نَشاط,True,BOAT_RENTAL-P0164,real_CAMeL_MLE_disambiguation
+الاسترشادي لنشاط تاجير,noun_prop+noun+noun,الاسترشادي نَشاط تَأْجِير,True,BOAT_RENTAL-P0164,real_CAMeL_MLE_disambiguation
+قوارب النزهة ونماذج,noun+noun+noun,قارِب نُزْهَة نَمُوذَج,True,BOAT_RENTAL-P0164,real_CAMeL_MLE_disambiguation
+النزهة ونماذج تقديم,noun+noun+noun,نُزْهَة نَمُوذَج تَقْدِيم,True,BOAT_RENTAL-P0164,real_CAMeL_MLE_disambiguation
+ونماذج تقديم الطلبات,noun+noun+noun,نَمُوذَج تَقْدِيم طَلَب,True,BOAT_RENTAL-P0164,real_CAMeL_MLE_disambiguation
+تقديم الطلبات والقوائم,noun+noun+noun,تَقْدِيم طَلَب قائِمَة,True,BOAT_RENTAL-P0164,real_CAMeL_MLE_disambiguation
+الطلبات والقوائم المرجعية,noun+noun+noun,طَلَب قائِمَة مَرْجِعِيَّة,True,BOAT_RENTAL-P0164,real_CAMeL_MLE_disambiguation
+والقوائم المرجعية وقوائم,noun+noun+noun,قائِمَة مَرْجِعِيَّة قائِمَة,True,BOAT_RENTAL-P0164,real_CAMeL_MLE_disambiguation
+المرجعية وقوائم التحقق,noun+noun+noun,مَرْجِعِيَّة قائِمَة تَحَقُّق,True,BOAT_RENTAL-P0164,real_CAMeL_MLE_disambiguation
+الادلة والاجراءات والنماذج والقوائم,noun+noun+noun+noun,دَلِيل إِجْراء نَمُوذَج قائِمَة,True,BOAT_RENTAL-P0164,real_CAMeL_MLE_disambiguation
+والاجراءات والنماذج والقوائم والمستندات,noun+noun+noun+noun,إِجْراء نَمُوذَج قائِمَة مُسْتَنَدات,True,BOAT_RENTAL-P0164,real_CAMeL_MLE_disambiguation
+والنماذج والقوائم والمستندات الداعمة,noun+noun+noun+adj,نَمُوذَج قائِمَة مُسْتَنَدات داعِم,True,BOAT_RENTAL-P0164,real_CAMeL_MLE_disambiguation
+والقوائم والمستندات الداعمة اللازمة,noun+noun+adj+adj,قائِمَة مُسْتَنَدات داعِم لازِم,True,BOAT_RENTAL-P0164,real_CAMeL_MLE_disambiguation
+والمستندات الداعمة اللازمة لتطبيق,noun+adj+adj+noun,مُسْتَنَدات داعِم لازِم تَطْبِيق,True,BOAT_RENTAL-P0164,real_CAMeL_MLE_disambiguation
+الدليل الاسترشادي لنشاط تاجير,noun+noun_prop+noun+noun,دَلِيل الاسترشادي نَشاط تَأْجِير,True,BOAT_RENTAL-P0164,real_CAMeL_MLE_disambiguation
+الاسترشادي لنشاط تاجير قوارب,noun_prop+noun+noun+noun,الاسترشادي نَشاط تَأْجِير قارِب,True,BOAT_RENTAL-P0164,real_CAMeL_MLE_disambiguation
+تاجير قوارب النزهة ونماذج,noun+noun+noun+noun,تَأْجِير قارِب نُزْهَة نَمُوذَج,True,BOAT_RENTAL-P0164,real_CAMeL_MLE_disambiguation
+قوارب النزهة ونماذج تقديم,noun+noun+noun+noun,قارِب نُزْهَة نَمُوذَج تَقْدِيم,True,BOAT_RENTAL-P0164,real_CAMeL_MLE_disambiguation
+النزهة ونماذج تقديم الطلبات,noun+noun+noun+noun,نُزْهَة نَمُوذَج تَقْدِيم طَلَب,True,BOAT_RENTAL-P0164,real_CAMeL_MLE_disambiguation
+ونماذج تقديم الطلبات والقوائم,noun+noun+noun+noun,نَمُوذَج تَقْدِيم طَلَب قائِمَة,True,BOAT_RENTAL-P0164,real_CAMeL_MLE_disambiguation
+تقديم الطلبات والقوائم المرجعية,noun+noun+noun+noun,تَقْدِيم طَلَب قائِمَة مَرْجِعِيَّة,True,BOAT_RENTAL-P0164,real_CAMeL_MLE_disambiguation
+الطلبات والقوائم المرجعية وقوائم,noun+noun+noun+noun,طَلَب قائِمَة مَرْجِعِيَّة قائِمَة,True,BOAT_RENTAL-P0164,real_CAMeL_MLE_disambiguation
+والقوائم المرجعية وقوائم التحقق,noun+noun+noun+noun,قائِمَة مَرْجِعِيَّة قائِمَة تَحَقُّق,True,BOAT_RENTAL-P0164,real_CAMeL_MLE_disambiguation
+الاسترشادي للاستخدام,noun_prop+noun,الاسترشادي ٱِسْتِخْدام,True,BOAT_RENTAL-P0165,real_CAMeL_MLE_disambiguation
+الامن لقوارب,noun+noun,أَمْن قارِب,True,BOAT_RENTAL-P0165,real_CAMeL_MLE_disambiguation
+لقوارب النزهة,noun+noun,قارِب نُزْهَة,True,BOAT_RENTAL-P0165,real_CAMeL_MLE_disambiguation
+النزهة بموجب,noun+noun,نُزْهَة مُوجِب,True,BOAT_RENTAL-P0165,real_CAMeL_MLE_disambiguation
+بموجب قرار,noun+noun,مُوجِب قَرار,True,BOAT_RENTAL-P0165,real_CAMeL_MLE_disambiguation
+الدليل الاسترشادي للاستخدام,noun+noun_prop+noun,دَلِيل الاسترشادي ٱِسْتِخْدام,True,BOAT_RENTAL-P0165,real_CAMeL_MLE_disambiguation
+الاسترشادي للاستخدام الامن,noun_prop+noun+noun,الاسترشادي ٱِسْتِخْدام أَمْن,True,BOAT_RENTAL-P0165,real_CAMeL_MLE_disambiguation
+للاستخدام الامن لقوارب,noun+noun+noun,ٱِسْتِخْدام أَمْن قارِب,True,BOAT_RENTAL-P0165,real_CAMeL_MLE_disambiguation
+الامن لقوارب النزهة,noun+noun+noun,أَمْن قارِب نُزْهَة,True,BOAT_RENTAL-P0165,real_CAMeL_MLE_disambiguation
+لقوارب النزهة بموجب,noun+noun+noun,قارِب نُزْهَة مُوجِب,True,BOAT_RENTAL-P0165,real_CAMeL_MLE_disambiguation
+النزهة بموجب قرار,noun+noun+noun,نُزْهَة مُوجِب قَرار,True,BOAT_RENTAL-P0165,real_CAMeL_MLE_disambiguation
+الدليل الاسترشادي للاستخدام الامن,noun+noun_prop+noun+noun,دَلِيل الاسترشادي ٱِسْتِخْدام أَمْن,True,BOAT_RENTAL-P0165,real_CAMeL_MLE_disambiguation
+الاسترشادي للاستخدام الامن لقوارب,noun_prop+noun+noun+noun,الاسترشادي ٱِسْتِخْدام أَمْن قارِب,True,BOAT_RENTAL-P0165,real_CAMeL_MLE_disambiguation
+للاستخدام الامن لقوارب النزهة,noun+noun+noun+noun,ٱِسْتِخْدام أَمْن قارِب نُزْهَة,True,BOAT_RENTAL-P0165,real_CAMeL_MLE_disambiguation
+الامن لقوارب النزهة بموجب,noun+noun+noun+noun,أَمْن قارِب نُزْهَة مُوجِب,True,BOAT_RENTAL-P0165,real_CAMeL_MLE_disambiguation
+لقوارب النزهة بموجب قرار,noun+noun+noun+noun,قارِب نُزْهَة مُوجِب قَرار,True,BOAT_RENTAL-P0165,real_CAMeL_MLE_disambiguation
+الاجراءات والنماذج,noun+noun,إِجْراء نَمُوذَج,True,BOAT_RENTAL-P0166,real_CAMeL_MLE_disambiguation
+الالية المتبعة,noun+noun,آلِيَّة مُتَّبَع,True,BOAT_RENTAL-P0166,real_CAMeL_MLE_disambiguation
+الاجراءات والنماذج والقوائم,noun+noun+noun,إِجْراء نَمُوذَج قائِمَة,True,BOAT_RENTAL-P0166,real_CAMeL_MLE_disambiguation
+الاجراءات والنماذج والقوائم والمستندات,noun+noun+noun+noun,إِجْراء نَمُوذَج قائِمَة مُسْتَنَدات,True,BOAT_RENTAL-P0166,real_CAMeL_MLE_disambiguation
+الثانية عشرة,adj+noun,ثانِي عَشَرَة,True,BOAT_RENTAL-P0167,real_CAMeL_MLE_disambiguation
+عشرة تصحيح,noun+noun,عَشَرَة تَصْحِيح,True,BOAT_RENTAL-P0167,real_CAMeL_MLE_disambiguation
+تصحيح الاوضاع,noun+noun,تَصْحِيح وَضْع,True,BOAT_RENTAL-P0167,real_CAMeL_MLE_disambiguation
+المادة الثانية عشرة,noun+adj+noun,مادَّة ثانِي عَشَرَة,True,BOAT_RENTAL-P0167,real_CAMeL_MLE_disambiguation
+الثانية عشرة تصحيح,adj+noun+noun,ثانِي عَشَرَة تَصْحِيح,True,BOAT_RENTAL-P0167,real_CAMeL_MLE_disambiguation
+عشرة تصحيح الاوضاع,noun+noun+noun,عَشَرَة تَصْحِيح وَضْع,True,BOAT_RENTAL-P0167,real_CAMeL_MLE_disambiguation
+المادة الثانية عشرة تصحيح,noun+adj+noun+noun,مادَّة ثانِي عَشَرَة تَصْحِيح,True,BOAT_RENTAL-P0167,real_CAMeL_MLE_disambiguation
+الثانية عشرة تصحيح الاوضاع,adj+noun+noun+noun,ثانِي عَشَرَة تَصْحِيح وَضْع,True,BOAT_RENTAL-P0167,real_CAMeL_MLE_disambiguation
+المنشات وملاك,noun+noun,مُنْشَأَة مالِك,True,BOAT_RENTAL-P0168,real_CAMeL_MLE_disambiguation
+وملاك قوارب,noun+noun,مالِك قارِب,True,BOAT_RENTAL-P0168,real_CAMeL_MLE_disambiguation
+النزهة الحاصلون,noun+noun,نُزْهَة حاصِل,True,BOAT_RENTAL-P0168,real_CAMeL_MLE_disambiguation
+الحاصلون قبل,noun+noun,حاصِل قِبَل,True,BOAT_RENTAL-P0168,real_CAMeL_MLE_disambiguation
+قبل نفاذ,noun+noun,قِبَل نَفاذ,True,BOAT_RENTAL-P0168,real_CAMeL_MLE_disambiguation
+وثيقة سارية,noun+noun,وَثِيقَة سارِي,True,BOAT_RENTAL-P0168,real_CAMeL_MLE_disambiguation
+اوضاعهم القائمة,noun+adj,وَضْع قائِم,True,BOAT_RENTAL-P0168,real_CAMeL_MLE_disambiguation
+تاريخ النشر,noun+noun,تارِيخ نَشْر,True,BOAT_RENTAL-P0168,real_CAMeL_MLE_disambiguation
+المنشات وملاك قوارب,noun+noun+noun,مُنْشَأَة مالِك قارِب,True,BOAT_RENTAL-P0168,real_CAMeL_MLE_disambiguation
+وملاك قوارب النزهة,noun+noun+noun,مالِك قارِب نُزْهَة,True,BOAT_RENTAL-P0168,real_CAMeL_MLE_disambiguation
+قوارب النزهة الحاصلون,noun+noun+noun,قارِب نُزْهَة حاصِل,True,BOAT_RENTAL-P0168,real_CAMeL_MLE_disambiguation
+النزهة الحاصلون قبل,noun+noun+noun,نُزْهَة حاصِل قِبَل,True,BOAT_RENTAL-P0168,real_CAMeL_MLE_disambiguation
+الحاصلون قبل نفاذ,noun+noun+noun,حاصِل قِبَل نَفاذ,True,BOAT_RENTAL-P0168,real_CAMeL_MLE_disambiguation
+المنشات وملاك قوارب النزهة,noun+noun+noun+noun,مُنْشَأَة مالِك قارِب نُزْهَة,True,BOAT_RENTAL-P0168,real_CAMeL_MLE_disambiguation
+وملاك قوارب النزهة الحاصلون,noun+noun+noun+noun,مالِك قارِب نُزْهَة حاصِل,True,BOAT_RENTAL-P0168,real_CAMeL_MLE_disambiguation
+قوارب النزهة الحاصلون قبل,noun+noun+noun+noun,قارِب نُزْهَة حاصِل قِبَل,True,BOAT_RENTAL-P0168,real_CAMeL_MLE_disambiguation
+النزهة الحاصلون قبل نفاذ,noun+noun+noun+noun,نُزْهَة حاصِل قِبَل نَفاذ,True,BOAT_RENTAL-P0168,real_CAMeL_MLE_disambiguation
+الثالثة عشرة,adj+noun,ثالِث عَشَرَة,True,BOAT_RENTAL-P0169,real_CAMeL_MLE_disambiguation
+عشرة اعتماد,noun+noun,عَشَرَة ٱِعْتِماد,True,BOAT_RENTAL-P0169,real_CAMeL_MLE_disambiguation
+اعتماد المتطلبات,noun+noun,ٱِعْتِماد مُتَطَلَّبات,True,BOAT_RENTAL-P0169,real_CAMeL_MLE_disambiguation
+والاشتراطات والنفاذ,noun+noun,ٱِشْتِراط نَفاذ,True,BOAT_RENTAL-P0169,real_CAMeL_MLE_disambiguation
+المادة الثالثة عشرة,noun+adj+noun,مادَّة ثالِث عَشَرَة,True,BOAT_RENTAL-P0169,real_CAMeL_MLE_disambiguation
+الثالثة عشرة اعتماد,adj+noun+noun,ثالِث عَشَرَة ٱِعْتِماد,True,BOAT_RENTAL-P0169,real_CAMeL_MLE_disambiguation
+عشرة اعتماد المتطلبات,noun+noun+noun,عَشَرَة ٱِعْتِماد مُتَطَلَّبات,True,BOAT_RENTAL-P0169,real_CAMeL_MLE_disambiguation
+اعتماد المتطلبات والاشتراطات,noun+noun+noun,ٱِعْتِماد مُتَطَلَّبات ٱِشْتِراط,True,BOAT_RENTAL-P0169,real_CAMeL_MLE_disambiguation
+المتطلبات والاشتراطات والنفاذ,noun+noun+noun,مُتَطَلَّبات ٱِشْتِراط نَفاذ,True,BOAT_RENTAL-P0169,real_CAMeL_MLE_disambiguation
+المادة الثالثة عشرة اعتماد,noun+adj+noun+noun,مادَّة ثالِث عَشَرَة ٱِعْتِماد,True,BOAT_RENTAL-P0169,real_CAMeL_MLE_disambiguation
+الثالثة عشرة اعتماد المتطلبات,adj+noun+noun+noun,ثالِث عَشَرَة ٱِعْتِماد مُتَطَلَّبات,True,BOAT_RENTAL-P0169,real_CAMeL_MLE_disambiguation
+عشرة اعتماد المتطلبات والاشتراطات,noun+noun+noun+noun,عَشَرَة ٱِعْتِماد مُتَطَلَّبات ٱِشْتِراط,True,BOAT_RENTAL-P0169,real_CAMeL_MLE_disambiguation
+اعتماد المتطلبات والاشتراطات والنفاذ,noun+noun+noun+noun,ٱِعْتِماد مُتَطَلَّبات ٱِشْتِراط نَفاذ,True,BOAT_RENTAL-P0169,real_CAMeL_MLE_disambiguation
+والاشتراطات بقرار,noun+noun,ٱِشْتِراط قَرار,True,BOAT_RENTAL-P0170,real_CAMeL_MLE_disambiguation
+الجريدة الرسمية,noun+adj,جَرِيدَة رَسْمِيّ,True,BOAT_RENTAL-P0170,real_CAMeL_MLE_disambiguation
+حيز النفاذ,noun+noun,حَيِّز نَفاذ,True,BOAT_RENTAL-P0170,real_CAMeL_MLE_disambiguation
+النفاذ بعد,noun+noun,نَفاذ بُعْد,True,BOAT_RENTAL-P0170,real_CAMeL_MLE_disambiguation
+بعد مضي,noun+noun,بُعْد مُضِيّ,True,BOAT_RENTAL-P0170,real_CAMeL_MLE_disambiguation
+مضي يوما,noun+noun,مُضِيّ يَوْم,True,BOAT_RENTAL-P0170,real_CAMeL_MLE_disambiguation
+المتطلبات والاشتراطات بقرار,noun+noun+noun,مُتَطَلَّبات ٱِشْتِراط قَرار,True,BOAT_RENTAL-P0170,real_CAMeL_MLE_disambiguation
+حيز النفاذ بعد,noun+noun+noun,حَيِّز نَفاذ بُعْد,True,BOAT_RENTAL-P0170,real_CAMeL_MLE_disambiguation
+النفاذ بعد مضي,noun+noun+noun,نَفاذ بُعْد مُضِيّ,True,BOAT_RENTAL-P0170,real_CAMeL_MLE_disambiguation
+بعد مضي يوما,noun+noun+noun,بُعْد مُضِيّ يَوْم,True,BOAT_RENTAL-P0170,real_CAMeL_MLE_disambiguation
+حيز النفاذ بعد مضي,noun+noun+noun+noun,حَيِّز نَفاذ بُعْد مُضِيّ,True,BOAT_RENTAL-P0170,real_CAMeL_MLE_disambiguation
+النفاذ بعد مضي يوما,noun+noun+noun+noun,نَفاذ بُعْد مُضِيّ يَوْم,True,BOAT_RENTAL-P0170,real_CAMeL_MLE_disambiguation

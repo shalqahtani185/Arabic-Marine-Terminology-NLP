@@ -1,0 +1,9 @@
+{
+  "development_paragraphs": 110,
+  "token_analyses": 2047,
+  "candidate_types": 4684,
+  "nominal_candidates": 1811,
+  "model": "CAMeL MLE CALIMA MSA R13",
+  "test_used": false,
+  "precision_recall_f1": null
+}

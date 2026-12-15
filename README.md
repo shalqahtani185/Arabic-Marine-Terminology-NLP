@@ -413,65 +413,7 @@ The original proposal included broader lexicon validation and independent review
 
 Due to the limited scope and resources of this individual course project, the final experiment uses a single-researcher reference set.
 
-## 12. Project Presentation
-
-The file:
-
-```text
-presentation.pptx
-```
-
-contains the Week 13 project presentation.
-
-It covers:
-
-1. Research question
-2. Dataset
-3. Baseline methodology
-4. Enhanced methodology
-5. Experimental results
-6. Error analysis
-7. Limitations
-8. Conclusion
-
-## 13. Troubleshooting
-
-### Missing Data Files
-
-If Python reports:
-
-```text
-FileNotFoundError: data/development.csv
-```
-
-Make sure the terminal is opened in the project root directory.
-
-### Missing CAMeL Tools
-
-If Python reports:
-
-```text
-ModuleNotFoundError: No module named 'camel_tools'
-```
-
-Run:
-
-```bash
-python -m pip install -r requirements.txt
-```
-
-### Missing Morphological Model
-
-If the CALIMA model cannot be loaded, run:
-
-```bash
-camel_data -i light
-```
-
-### Only Baseline Results Appear
-
-Run the enhanced evaluation command:
-
+## Install in Google Colab (internet enabled)
 ```bash
 python run_evaluation.py --enhanced
 ```
